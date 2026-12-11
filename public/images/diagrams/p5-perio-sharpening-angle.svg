@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Instrument Sharpening Geometry (100–110° Stone-to-Face)">
+  <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
+  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
+  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Instrument Sharpening Geometry (100–110° Stone-to-Face)</text>
+  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">اصول تیزکردن کورت روی سنگ آرکانزاس (زاویه ۱۰۰ تا ۱۱۰ درجه)</text>
+  <g transform="translate(0,0)">
+    
+      <polygon points="290,220 430,220 405,275 315,275" fill="#94A3B8" stroke="#0F2544" stroke-width="2.5"/>
+      <polygon points="440,120 475,130 430,285 395,275" fill="#E2E8F0" stroke="#0F766E" stroke-width="2.5"/>
+      <path d="M405 220 A30 30 0 0 1 445 190" fill="none" stroke="#D97706" stroke-width="2.5"/>
+    
+  </g>
+  
+    <g transform="translate(360,210)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    </g>
+    <g transform="translate(480,175)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+    </g>
+  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(30,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Horizontal Blade Face (12:00) — صفحه تیغه افقی (ساعت ۱۲)</text>
+    </g><g transform="translate(415,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">100–110° Stone-to-Face Angle — زاویه سنگ ۱۰۰–۱۱۰° با صورت تیغه</text>
+    </g>
+</svg>

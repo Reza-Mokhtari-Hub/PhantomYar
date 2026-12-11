@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Edentulous Mandibular Landmarks & Primary Stress Area">
+  <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
+  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
+  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Edentulous Mandibular Landmarks & Primary Stress Area</text>
+  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">لندمارک‌های آناتومیک فک پایین بی‌دندان (Buccal Shelf & Retromolar Pad)</text>
+  <g transform="translate(0,0)">
+    
+      <path d="M210 340 Q215 120 400 95 Q585 120 590 340 L525 345 Q505 180 400 170 Q295 180 275 345 Z" fill="#FFE4E6" stroke="#0F2544" stroke-width="2.5"/>
+      <ellipse cx="235" cy="315" rx="26" ry="22" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+      <ellipse cx="565" cy="315" rx="26" ry="22" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+      <rect x="218" y="210" width="24" height="70" rx="10" fill="#BFDBFE" stroke="#0F2544" stroke-width="1.5"/>
+    
+  </g>
+  
+    <g transform="translate(240,240)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    </g>
+    <g transform="translate(216,320)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+    </g>
+    <g transform="translate(512,250)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+    </g>
+    <g transform="translate(400,140)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+    </g>
+  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(30,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Buccal Shelf (Primary Support) — باکال شلف (Buccal Shelf)</text>
+    </g><g transform="translate(415,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Retromolar Pad — رترامولار پد (Retromolar Pad)</text>
+    </g><g transform="translate(30,439)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Mylohyoid Ridge — خط میلوهایوئید (Mylohyoid Ridge)</text>
+    </g><g transform="translate(415,439)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Lingual / Labial Frenum Clearance — فرنوم لینگوال و لبیال</text>
+    </g>
+</svg>

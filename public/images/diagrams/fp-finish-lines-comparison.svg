@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Fixed Prosthodontics Finish Line Designs Comparison">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; rx: 14; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.5; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="44" text-anchor="end" class="h1">مقایسه انواع خط پایان تراش در پروتز ثابت (Finish Line Profiles)</text>
+  <text x="922" y="65" text-anchor="end" class="sub">Fixed Prosthodontics Finish Line Designs Comparison</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+      <rect class="panel" x="24" y="100" width="218" height="410"/>
+      <text x="133" y="130" text-anchor="middle" class="lbl">۱. چمفر (Chamfer)</text>
+      <path d="M 85 180 L 180 180 L 180 390 L 85 390 Z" class="dentin"/>
+      <path d="M 110 180 L 110 315 Q 110 340 85 340" stroke="#0D9488" stroke-width="5" fill="none"/>
+      <text x="133" y="425" text-anchor="middle" class="lbl-sm">زاویه داخلی مدور بدون استرس</text>
+      <text x="133" y="447" text-anchor="middle" class="lbl-sm">فرز: Round-end Taper / Torpedo</text>
+      <text x="133" y="469" text-anchor="middle" class="en">Cast Metal / PFM Lingual / Zirconia</text>
+
+      <rect class="panel" x="256" y="100" width="218" height="410"/>
+      <text x="365" y="130" text-anchor="middle" class="lbl">۲. چمفر عمیق (Deep Chamfer)</text>
+      <path d="M 317 180 L 412 180 L 412 390 L 317 390 Z" class="dentin"/>
+      <path d="M 355 180 L 355 305 Q 355 340 317 340" stroke="#0D9488" stroke-width="5" fill="none"/>
+      <text x="365" y="425" text-anchor="middle" class="lbl-sm">ضخامت بیشتر در مارجین</text>
+      <text x="365" y="447" text-anchor="middle" class="lbl-sm">تراش عمودی با ۹۰ درجه خروجی</text>
+      <text x="365" y="469" text-anchor="middle" class="en">All-Ceramic / Lithium Disilicate</text>
+
+      <rect class="panel" x="488" y="100" width="218" height="410"/>
+      <text x="597" y="130" text-anchor="middle" class="lbl">۳. شولدر (90° Shoulder)</text>
+      <path d="M 549 180 L 644 180 L 644 390 L 549 390 Z" class="dentin"/>
+      <path d="M 592 180 L 592 340 L 549 340" stroke="#0F2544" stroke-width="5" fill="none"/>
+      <text x="597" y="425" text-anchor="middle" class="lbl-sm">دیواره افقی عمود بر محور تراش</text>
+      <text x="597" y="447" text-anchor="middle" class="lbl-sm">فرز: Flat-end Tapered Diamond</text>
+      <text x="597" y="469" text-anchor="middle" class="en">PFM Facial Collarless</text>
+
+      <rect class="panel" x="720" y="100" width="218" height="410"/>
+      <text x="829" y="130" text-anchor="middle" class="lbl">۴. شولدر گردشده (Rounded Shoulder)</text>
+      <path d="M 781 180 L 876 180 L 876 390 L 781 390 Z" class="dentin"/>
+      <path d="M 824 180 L 824 328 Q 824 340 812 340 L 781 340" stroke="#0D9488" stroke-width="5" fill="none"/>
+      <text x="829" y="425" text-anchor="middle" class="lbl-sm">کاهش تمرکز تنش در لبه سرامیک</text>
+      <text x="829" y="447" text-anchor="middle" class="lbl-sm">انتخاب استاندارد روکش تمام‌سرامیک</text>
+      <text x="829" y="469" text-anchor="middle" class="en">All-Ceramic (Rounded Internal Angle)</text>
+    
+  <text x="480" y="544" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

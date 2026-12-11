@@ -1,0 +1,1436 @@
+import type { PracticalTask } from '@/src/types/content';
+
+/**
+ * Phase 4 Expansion — Practical phantom exercises:
+ * - 05. Removable Partial Denture (پروتز پارسیل): 5 new exercises (total 8 in category)
+ * - 06. Periodontics (پریودانتیکس): 5 new exercises (total 8 in category)
+ */
+export const TASKS_RPD_PERIO_P4: PracticalTask[] = [
+  // =========================================================================
+  // 05. REMOVABLE PARTIAL DENTURE (+5)
+  // =========================================================================
+  {
+    id: 'rpd-major-connectors-selection',
+    slug: 'rpd-major-connectors-selection-and-relief-design',
+    categoryId: 'cat-removable-partial-denture',
+    titleFa: 'انتخاب و طراحی رابط‌های اصلی بالا و پایین (Major Connectors)، فاصله از حاشیه لثه و بییدینگ کام',
+    titleEn: 'Maxillary & Mandibular Major Connector Selection, Gingival Clearance & Beading',
+    shortDescription:
+      'انتخاب رابط اصلی صلب متناسب با آناتومی کام و کف دهان (لینگوال بار، لینگوال پلیت، نوار کامی، نعل‌اسبی یا کامل پالاتال)، رعایت حداقل ۳-۴ م‌م فاصله پایین یا ۶ م‌م بالا از لبه لثه و طراحی حکاکی بییدینگ روی کست ماگزیلا.',
+    fullIntroduction:
+      'رابط اصلی اسکلت (Framework) باید از استحکام و صلبیت کافی برخوردار باشد تا نیروهای جویدن را در هر دو سمت قوس توزیع کند، بدون آن‌که حاشیه لثه دندان‌های باقیمانده را تحت فشار قرار دهد یا برای زبان مزاحمت ایجاد کند.',
+    educationalRelevance:
+      'تخمین نادرست فاصله بین حاشیه لثه تا کف دهان عملکردی برای لینگوال بار (حداقل ۸ میلی‌متر موردنیاز) یکی از متداول‌ترین اشتباهات دانشجویان در طراحی کست آزمایشگاهی RPD است.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۷۵ دقیقه',
+    modelRequirement: 'کست‌های گچی مطالعاتی بالا و پایین کلاس I و II کندی همراه با پروب میلی‌متری مدرج و مداد طراحی رنگی',
+    toothSpecification: 'قوس‌های نیمه‌بی‌دندان ماگزیلا و مندیبل (کلاس I، II و III کندی)',
+    learningObjectives: [
+      'اندازه‌گیری ارتفاع کف دهان (Lingual Sulcus Depth) روی کست پایین جهت تصمیم بین Lingual Bar و Lingual Plate',
+      'رعایت قانون فاصله از حاشیه لثه: حداقل ۳ م‌م در مندیبل و ۶ م‌م در ماگزیلا در بخش بدون پوشش لثه',
+      'انتخاب رابط‌های کامی متناسب با وسعت بی‌دندانی، توروس پالاتینوس و نیاز به ساپورت کام',
+      'رسم دقیق خط بییدینگ (Beading) ۰٫۵ م‌م روی مرز قدامی و خلفی رابط اصلی ماگزیلا (بدون ورود به حاشیه لثه)',
+    ],
+    prerequisites: ['rpd-kennedy-surveying', 'rpd-components-design'],
+    requiredInstruments: ['پروب میلی‌متری پریو، مداد رنگی آبی و قرمز طراحی کست، اسکریپر کوچک و کالیپر موم/فلز'],
+    requiredMaterials: ['دو کست گچی مطالعه فک بالا و پایین (ساخته‌شده در تمرین قبلی) و موم رلیف'],
+    instrumentIds: ['inst-dental-surveyor', 'inst-periodontal-probe', 'inst-wax-carving-kit'],
+    materialIds: ['mat-dental-gypsum', 'mat-baseplate-modeling-wax'],
+    preparation: [
+      'تکمیل نقشه خط‌کشی سروی (Height of Contour) روی کست‌ها قبل از انتخاب رابط اصلی.',
+      'آماده‌سازی پروب مدرج میلی‌متری برای اندازه‌گیری دقیق عمق لینگوالی مندیبل.',
+    ],
+    sections: [
+      {
+        id: 'rpd-mc-sec-1',
+        titleFa: 'قاعده ۸ میلی‌متر برای انتخاب لینگوال بار یا لینگوال پلیت',
+        titleEn: 'The 8-mm Rule: Lingual Bar vs Lingual Plate',
+        content:
+          'لینگوال بار استاندارد دارای عرض ۴ تا ۵ میلی‌متر و فاصله الزامی ۳ میلی‌متر از حاشیه لثه است؛ لذا حداقل ۸ میلی‌متر فضای عمودی بین لبه لثه و کف دهان نیاز دارد. اگر این فضا کمتر از ۸ میلی‌متر باشد یا توروس مندیبولار/فرنوم بالا مانع شود، یا دندان‌های قدامی نیازمند اسپلینت باشند، Lingual Plate انتخاب می‌شود.',
+        referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+      },
+    ],
+    steps: [
+      {
+        id: 'rpd-mc-step-1',
+        order: 1,
+        titleFa: 'اندازه‌گیری فضای لینگوالی مندیبل و ترسیم طرح Lingual Bar / Plate',
+        titleEn: 'Mandibular Lingual Space Measurement & Connector Mapping',
+        explanation:
+          'با پروب میلی‌متری فاصله عمق وستیبول لینگوالی تا حاشیه لثه هر یک از شش دندان قدامی پایین را اندازه گرفته، ۳ میلی‌متر فاصله ایمنی از حاشیه لثه علامت بزنید و اگر ۵ میلی‌متر فضا باقی ماند، Lingual Bar و اگر نماند Lingual Plate را روی کست رسم کنید.',
+        substeps: [
+          'بررسی عبور لبه پایینی لینگوال بار بدون تماس با فرنوم لینگوالی.',
+          'طراحی رلیف لازم زیر رابط اصلی پایین با زاویه ملایم.',
+        ],
+        importantNotes: ['در صورت استفاده از لینگوال پلیت، لبه بالایی باید روی سینگولوم قدامی‌ها بنشیند و دارای رست‌های انتهایی (Terminal Rests) باشد.'],
+        qualityChecks: ['فاصله ۳ میلی‌متری در حالت Lingual Bar دقیقاً روی کست حفظ شده و اندازه‌ها ثبت شده است.'],
+        imageIds: ['img-p4-rpd-major-connectors-map'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+      {
+        id: 'rpd-mc-step-2',
+        order: 2,
+        titleFa: 'انتخاب رابط اصلی ماگزیلا و رعایت ۶ میلی‌متر فاصله از طوق دندان‌ها',
+        titleEn: 'Maxillary Major Connector Design & 6-mm Gingival Clearance',
+        explanation:
+          'بر اساس الگوی بی‌دندانی (کلاس I-IV) و حضور یا نبود توروس کامی، رابط مناسب (Posterior Palatal Strap، Anteroposterior Palatal Strap یا U-Shaped فقط در توروس غیرقابل اجتناب) را انتخاب کرده و مرز آن را حداقل ۶ میلی‌متر دورتر از حاشیه لثه بکشید.',
+        substeps: [
+          'طراحی عبور با زاویه ۹۰ درجه هنگام عبور از حاشیه لثه دندان پایه به جای زاویه حاده (پیشگیری از گیرافتادن غذا).',
+          'متقارن‌سازی فرم طرفین کام نسبت به خط میانی.',
+        ],
+        importantNotes: ['هرگز بدون دلیل قانع‌کننده رابط اصلی ماگزیلا را به شکل باریک نعل‌اسبی انتخاب نکنید زیرا انعطاف‌پذیرترین و ضعیف‌ترین رابط کامی است.'],
+        qualityChecks: ['طراحی ماگزیلا صلب، دارای ۶ م‌م فاصله از طوق و عبور عمود بر خط لثه است.'],
+        imageIds: ['img-p4-rpd-major-connectors-map', 'img-rpd-metal-framework'],
+        referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+      },
+      {
+        id: 'rpd-mc-step-3',
+        order: 3,
+        titleFa: 'طراحی خط بییدینگ (Beading) ماگزیلا با عمق ۰٫۵ میلی‌متر روی کست',
+        titleEn: 'Maxillary Beading Line Placement on Cast',
+        explanation:
+          'در امتداد مرزهای قدامی و خلفی رابط اصلی ماگزیلا یک خط پیوسته به عمق و عرض ۰٫۵ م‌م روی کست ایجاد کنید و ۳ تا ۵ میلی‌متر مانده به حاشیه لثه دندان‌ها و روی رافه سخت میانی عمق آن را به صفر محو نمایید.',
+        substeps: [
+          'تمیزکردن گرد گچ از شیار بییدینگ.',
+          'مستندسازی نوع رابط و دلایل انتخاب روی برگه لابراتوار RPD.',
+        ],
+        importantNotes: ['در فک پایین به دلیل نازکی مخاط، بییدینگ انجام نمی‌شود.'],
+        qualityChecks: ['شیار بییدینگ ۰٫۵ م‌م یکنواخت بوده و پیش از رسیدن به حاشیه لثه کاملاً محو شده است.'],
+        imageIds: ['img-p4-rpd-major-connectors-map'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    clinicalLabNotes: ['برگه سفارش لابراتوار باید نوع دقیق رابط اصلی، محل بییدینگ و نواحی رلیف را به وضوح به تکنیسین منتقل کند.'],
+    checkpoints: [
+      {
+        id: 'rpd-mc-cp-1',
+        title: 'رعایت استاندارد فواصل لثه‌ای (۳ م‌م پایین و ۶ م‌م بالا) و خط بییدینگ ماگزیلا',
+        description: 'نقشه کست‌ها دارای رابط اصلی صلب و متناسب با آناتومی بی‌دندانی است.',
+        relatedStepIds: ['rpd-mc-step-1', 'rpd-mc-step-2', 'rpd-mc-step-3'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'rpd-mc-mk-1',
+        title: 'تلفیق لینگوال بار خیلی باریک در عمق کمتر از ۸ میلی‌متر یا گذاشتن بییدینگ کنار لثه',
+        cause: 'عدم اندازه‌گیری عمودی قبل از کشیدن طرح.',
+        whyItMatters: 'باعث بریدن فرنوم، فشار روی حاشیه لثه یا از دست رفتن صلبیت فریم‌ورک می‌شود.',
+        prevention: 'پیش از هر خطی با پروب عمق لینگوالی را اندازه بگیرید و بییدینگ را ۶ م‌م پیش از لثه محو کنید.',
+        relatedStepIds: ['rpd-mc-step-1', 'rpd-mc-step-3'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'rpd-mc-ev-1',
+        title: 'صلبیت طرح، اندازه‌گیری فاصله لثه و صحت انتخاب رابط اصلی',
+        acceptanceThreshold: 'انتخاب علمی رابط، فاصله دقیق ۳ م‌م/۶ م‌م و بییدینگ بدون آسیب به طوق لثه.',
+        rejectionCriteria: 'رابط نعل‌اسبی غیرموجه، پوشش بدون ساپورت لثه یا ورود بییدینگ به رافه و طوق.',
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'rpd-mc-del-1',
+        title: 'کست‌های بالا و پایین با طرح کامل رابط اصلی، بییدینگ و دستورکار لابراتواری',
+        description: 'تحویل هر دو کست طراحی‌شده با مداد رنگی و فرم انتخاب رابط.',
+        requiredCount: 1,
+        criteria: ['دقت اندازه‌ها و فاصله لثه‌ای', 'بییدینگ تمیز ماگزیلا', 'توجیه مکتوب انتخاب رابط'],
+        isMandatory: true,
+        relatedStepIds: ['rpd-mc-step-1', 'rpd-mc-step-2', 'rpd-mc-step-3'],
+      },
+    ],
+    keywords: ['رابط اصلی', 'Major Connector', 'لینگوال بار', 'لینگوال پلیت', 'بییدینگ', 'RPD'],
+    images: ['img-p4-rpd-major-connectors-map', 'img-rpd-metal-framework'],
+    referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+    relatedTaskIds: ['rpd-kennedy-surveying', 'rpd-rest-seat-preparation', 'rpd-components-design'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'rpd-rest-seat-preparation',
+    slug: 'rpd-occlusal-cingulum-incisal-rest-seat-preparation',
+    categoryId: 'cat-removable-partial-denture',
+    titleFa: 'تراش جایگاه رست اکلوزال (Occlusal Rest Seat) و رست سینگولوم روی دندان‌های پایه تایپودونت',
+    titleEn: 'RPD Occlusal & Cingulum Rest Seat Preparation on Typodont Abutments',
+    shortDescription:
+      'تراش جایگاه رست اکلوزال قاشقی‌شکل روی پرمولر/مولر (عرض یک‌سوم باکولینگوال، عمق حداقل ۱ تا ۱٫۵ م‌م روی ریدج مارجینال، زاویه کمتر از ۹۰ درجه با محور طولی دندان) و رست V شکل/هلالی سینگولوم روی کانین.',
+    fullIntroduction:
+      'رست (Rest) تنها جز ساپورت‌کننده عمودی در پروتز پارسیل است که نیروهای جویدن را در امتداد محور طولی دندان‌های پایه منتقل می‌کند و از فرو رفتن پروتز داخل بافت لثه (Tissue Impingement) جلوگیری می‌نماید. اگر زاویه کف رست بیشتر از ۹۰ درجه باشد، پروتز به جای انتقال محوری نیرو، دندان پایه را به سمت خارج هل می‌دهد.',
+    educationalRelevance:
+      'شایع‌ترین خطای دانشجویان در پره‌کلینیک تراش «جعبه مستطیلی لبه تیز» یا کم‌تراشی روی ریدج مارجینال است که موجب شکست فلز در محل تلاقی رست و رابط فرعی می‌شود.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۹۰ دقیقه',
+    modelRequirement: 'تایپودونت نیمه‌بی‌دندان با دندان‌های پرمولر/مولر و کانین رزینی قابل تراش',
+    toothSpecification: 'پرمولر دوم پایین (#45)، مولر دوم پایین (#47) و کانین بالا/پایین (#13/#43)',
+    learningObjectives: [
+      'تراش فرم مثلثی با راس گرد (قاشقی‌شکل) رست اکلوزال: طول و عرض یک‌سوم عرض باکولینگوال (و نصف فاصله بین نوک کاسپ‌ها)',
+      'ایجاد عمق ۱ تا ۱٫۵ میلی‌متری روی ریدج مارجینال کاهش‌یافته تا تلاقی رابط فرعی نشکند و با دندان مقابل تداخل نداشته باشد',
+      'ایجاد زاویه کمتر از ۹۰ درجه بین کف رست و دیواره محوری (عمیق‌تربودن مرکز فوسا نسبت به لبه ریدج مارجینال)',
+      'تراش رست سینگولوم V شکل معکوس یا هلالی روی کانین کاملاً درون مینا یا مدل، با کف عمود به محور دندان',
+    ],
+    prerequisites: ['rpd-kennedy-surveying', 'rpd-major-connectors-selection'],
+    requiredInstruments: ['توربین، فرز الماسی گرد سایز #4 و #6، فرز مخروطی انتهاصاف و مخروط معکوس کوچک برای سینگولوم، موم بایت برای تست ضخامت، پروب مدرج'],
+    requiredMaterials: ['دندان‌های رزینی تایپودونت، نوار موم قرمز ۲۸ یا موم بایت جهت سنجش عمق تراش در اکلوژن'],
+    instrumentIds: ['inst-crown-prep-burs', 'inst-high-low-handpiece', 'inst-periodontal-probe'],
+    materialIds: ['mat-typodont-resin-teeth', 'mat-baseplate-modeling-wax'],
+    preparation: [
+      'تست اکلوژن پیش از تراش با کاغذ آرتیکولیشن برای دیدن نقاط تماس فوسا و ریدج مارجینال.',
+      'تعیین جهت قرارگیری رست (مزیال یا دیستال) بر اساس طرح سروی‌شده RPD.',
+    ],
+    sections: [
+      {
+        id: 'rpd-rest-sec-1',
+        titleFa: 'منطق زاویه کمتر از ۹۰ درجه و شکل قاشقی کف رست',
+        titleEn: 'Less-than-90° Angle & Spoon-Shaped Floor Rationale',
+        content:
+          'کف رست اکلوزال باید مثل کف یک قاشق به سمت مرکز دندان شیب داشته باشد تا زاویه میان کف رست و رابط فرعی عمودی کوچک‌تر از ۹۰ درجه بماند؛ این هندسه باعث قفل‌شدن مکانیکی نیرو به مرکز ریشه و عدم لغزش کلاسپ به طرف فضای بی‌دندانی می‌شود.',
+        referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+      },
+    ],
+    steps: [
+      {
+        id: 'rpd-rest-step-1',
+        order: 1,
+        titleFa: 'طراحی و تراش رست اکلوزال قاشقی با فرز الماسی گرد #4 یا #6',
+        titleEn: 'Spoon-Shaped Occlusal Rest Seat Preparation',
+        explanation:
+          'ابتدا ریدج مارجینال را حدود ۱ تا ۱٫۵ میلی‌متر پایین بیاورید، سپس شکل مثلثی با قاعده در ریدج و راس گرد به سمت فوسای مرکزی بتراشید به گونه‌ای که عمیق‌ترین نقطه کف داخل فوسا (۱٫۵ م‌م) و شیب آن به سمت مرکز دندان باشد (زاویه < 90 درجه).',
+        substeps: [
+          'گرد کردن کامل زاویه بین ریدج مارجینال و دیواره محوری (عدم وجود لبه تیز برش‌دهنده فلز).',
+          'چک عرض باکولینگوال به میزان تقریباً یک‌سوم تا نصف فاصله بین نوک کاسپ‌ها.',
+        ],
+        importantNotes: ['در دندان‌های دارای ریدج تیز، زاویه خطی لبه ریدج مارجینال محل تمرکز شکست کروم-کبالت است؛ حتماً لبه را گرد کنید.'],
+        qualityChecks: ['شکل قاشقی واضح، کف بدون لبه تیز و عمق کافی در محل عبور از ریدج مارجینال فراهم است.'],
+        imageIds: ['img-p4-rpd-rest-seat-designs'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+      {
+        id: 'rpd-rest-step-2',
+        order: 2,
+        titleFa: 'تست ضخامت اکلوزال با موم قرمز (Bite Wax Thickness Check)',
+        titleEn: 'Occlusal Clearance Verification with Modeling Wax',
+        explanation:
+          'یک تکه موم نرم‌شدۀ قرمز را روی رست آماده قرار داده و دو فک تایپودونت را در اکلوژن ببندید؛ سپس با خارج‌کردن موم و اندازه‌گیری آن با گیج یا نگاه در برابر نور مطمئن شوید حداقل ۱ تا ۱٫۵ میلی‌متر ضخامت در محل عبور رست وجود دارد.',
+        substeps: [
+          'اصلاح نقاط نازک‌شدۀ شفاف موم در اکلوژن در صورت وجود تماس با کاسپ مقابل.',
+          'تست مشابه در حرکات طرفی آرتیکولاتور/تایپودونت.',
+        ],
+        importantNotes: ['اگر فضای ۱ تا ۱٫۵ میلی‌متری در محل ریدج وجود نداشته باشد، تکنیسین ناچار به نازک‌کردن فلز شده و رست به زودی می‌شکند.'],
+        qualityChecks: ['ورقه موم بایت حداقل ۱ تا ۱٫۵ م‌م ضخامت بدون سوراخ‌شدگی دارد.'],
+        imageIds: ['img-p4-rpd-rest-seat-designs'],
+        referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+      },
+      {
+        id: 'rpd-rest-step-3',
+        order: 3,
+        titleFa: 'تراش رست سینگولوم روی کانین و پرداخت سطوح تراش',
+        titleEn: 'Canine Cingulum Rest Seat Prep & Final Polishing',
+        explanation:
+          'در یک‌سوم سرویکال سطح پالاتال/لینگوال کانین بالای سینگولوم، با فرز انتهاصاف مخروطی-استوانه‌ای (با حفظ موازی‌بودن محور فرز با محور دندان) یک جایگاه V معکوس یا هلالی با پهنای ۲٫۵ تا ۳ م‌م، عمق ۱٫۵ م‌م و عرض ۱ م‌م بتراشید؛ سپس تمام رست‌ها را با فرز پرداخت قرمز یا لاستیک پالیش صاف کنید.',
+        substeps: [
+          'پرهیز از ایجاد دیواره شیب‌دار رو به خارج؛ کف داخلی باید کمی عمیق‌تر از لبه لینگوالی باشد (شکل V).',
+          'کنترل نبود آندرکات دیواره و صافی کامل سطح.',
+        ],
+        importantNotes: ['نگه‌داشتن فرز عمود بر سطح شیب‌دار لینگوال کانین خطا است و باعث ایجاد شیار بدون گیر می‌شود؛ فرز باید موازی محور طولی دندان باشد.'],
+        qualityChecks: ['رست سینگولوم هلالی واضح بدون لبه تیز، عمیق‌تر در دیواره دندان و کاملاً صیقل‌یافته است.'],
+        imageIds: ['img-p4-rpd-rest-seat-designs'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی دندان‌های قدامی فک پایین به دلیل ضخامت ناچیز مینای لینگوال، اغلب به جای رست سینگولوم تراش‌خورده داخل مینا از رست انسیزال یا باندینگ کامپوزیت رزین برای ساخت سینگولوم استفاده می‌شود.'],
+    checkpoints: [
+      {
+        id: 'rpd-rest-cp-1',
+        title: 'تایید هندسه قاشقی، زاویه < 90 درجه و فضای ۱٫۵ میلی‌متری موم',
+        description: 'رست اکلوزال و سینگولوم بدون تیزبودن لبه ریدج و با ضخامت موم تاییدشده آماده هستند.',
+        relatedStepIds: ['rpd-rest-step-1', 'rpd-rest-step-2', 'rpd-rest-step-3'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'rpd-rest-mk-1',
+        title: 'تراش رست با کف مسطح و لبه تیز ریدج یا زاویه بالای ۹۰ درجه',
+        cause: 'استفاده از فرز فیشور استوانه‌ای تیز و عدم تعمیق بخش مرکزی در فوسا.',
+        whyItMatters: 'باعث تمرکز تنش در اسکلت فلزی و واردشدن نیروی افقی مضر به دندان پایه می‌شود.',
+        prevention: 'همواره از فرز الماسی گرد برای تراش قاشقی استفاده کنید و بخش نزدیک مرکز دندان را عمیق‌تر بتراشید.',
+        relatedStepIds: ['rpd-rest-step-1'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'rpd-rest-ev-1',
+        title: 'دقت هندسه، ابعاد، فضای اکلوژنی و پالیش رست سیت‌ها',
+        acceptanceThreshold: 'عرض یک‌سوم، عمق ۱-۱٫۵ م‌م روی ریدج، زاویه < 90 درجه، لبه گرد و سطح پالیش‌شده.',
+        rejectionCriteria: 'ایجاد جعبه تیز، عمق زیر ۱ م‌م در ریدج یا تخریب بیش‌ازحد کاسپ دندان پایه.',
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'rpd-rest-del-1',
+        title: 'تایپودونت دارای رست اکلوزال و سینگولوم تراش‌خورده به همراه ایندکس موم کنترل ضخامت',
+        description: 'تحویل مدل دندان‌های پایه به همراه تکه موم بایت برای کنترل عمق.',
+        requiredCount: 1,
+        criteria: ['شکل قاشقی استاندارد', 'فضای موم ۱–۱٫۵ م‌م', 'سلامت و پالیش کامل رست سینگولوم'],
+        isMandatory: true,
+        relatedStepIds: ['rpd-rest-step-1', 'rpd-rest-step-2', 'rpd-rest-step-3'],
+      },
+    ],
+    keywords: ['رست سیت', 'Rest Seat', 'رست اکلوزال', 'رست سینگولوم', 'زاویه ۹۰ درجه', 'RPD'],
+    images: ['img-p4-rpd-rest-seat-designs'],
+    referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+    relatedTaskIds: ['rpd-kennedy-surveying', 'rpd-clasp-assembly-selection', 'rpd-major-connectors-selection'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'rpd-clasp-assembly-selection',
+    slug: 'rpd-clasp-assembly-selection-circumferential-vs-rpi-bar',
+    categoryId: 'cat-removable-partial-denture',
+    titleFa: 'انتخاب مجموعه کلاسپ متناسب با کست سروی‌شده (آکر محاطی در برابر کلاسپ میله‌ای RPI و گیره دوطرفه)',
+    titleEn: 'Clasp Assembly Selection: Circumferential (Akers), Wrought Wire & RPI/Bar Systems',
+    shortDescription:
+      'شناخت چهار جز مجموعه کلاسپ (رست، رابط فرعی، بازوی گیرنده انعطاف‌پذیر، بازوی متقابل‌کننده صلب) و تصمیم‌گیری علمی بین کلاسپ محاطی (Tooth-supported کلاس III) و سیستم‌های کاهش‌دهنده تنش مانند RPI در بی‌دندانی انتهای آزاد (کلاس I و II).',
+    fullIntroduction:
+      'بازوی گیرنده کلاسپ باید در زمان ورود و خروج پروتز از روی خط سروی خم شده و بدون آسیب به دندان یا لیگامان پریودنتال در آندرکات بنشیند، در حالی که بازوی متقابل‌کننده (Reciprocal Arm) پیش از رسیدن بازوی گیرنده به برجستگی تاج بر دیواره موازی مماس است تا نیروی جانبی را خنثی کند.',
+    educationalRelevance:
+      'قرار دادن کلاسپ آکر (Cast Circumferential) با آندرکات دیستال روی دندان انتهایی قوس کلاس I یا II باعث اهرم‌شدن و لقی دندان پایه در حین جویدن می‌شود؛ درک دلیل تغییر به رست مزیالی و کلاسپ I-Bar هسته طراحی RPD است.',
+    difficulty: 'advanced',
+    estimatedDuration: '۹۰ دقیقه',
+    modelRequirement: 'کست سروی‌شده کلاس I/II و کلاس III کندی، گیج آندرکات ۰٫۰۱ و ۰٫۰۲ اینچ روی سرویور و مداد طراحی',
+    toothSpecification: 'دندان‌های پایه پرمولر و مولر در کست‌های سروی‌شده کلاس I و III',
+    learningObjectives: [
+      'تفکیک عملکرد ۶ اصل کلاسپ (Retention, Stability, Support, Reciprocation, Encirclement > 180°, Passivity)',
+      'تعیین عمق آندرکات استاندارد ۰٫۰۱ اینچ برای آلیاژ کروم-کبالت و ۰٫۰۲ اینچ برای سیم تافته‌شده (Wrought Wire)',
+      'انتخاب مجموعه کلاسپ RPI (رست مزیال، صفحه راهنمای دیستال، I-Bar) یا RPA برای دندان مجاور ناحیه انتهای آزاد',
+      'رسم دقیق محل تماس بازوی گیرنده و متقابل‌کننده با رعایت پوشش بیش از ۱۸۰ درجه تاج روی کست سروی‌شده',
+    ],
+    prerequisites: ['rpd-kennedy-surveying', 'rpd-rest-seat-preparation'],
+    requiredInstruments: ['سرویور دندانی همراه با ابزار تحلیل و گیج‌های ۰٫۰۱ و ۰٫۰۲ اینچ، مداد رنگی قرمز و آبی'],
+    requiredMaterials: ['دو کست مطالعاتی سروی‌شده (یک کلاس III دندانی‌متکی و یک کلاس I انتهای آزاد)'],
+    instrumentIds: ['inst-dental-surveyor', 'inst-periodontal-probe'],
+    materialIds: ['mat-dental-gypsum'],
+    preparation: [
+      'رسم خط سروی (Height of Contour) روی کل دندان‌های پایه در شیب منتخب (۰ درجه یا تیلت قدامی/خلفی تاییدشده).',
+      'نصب گیج ۰٫۰۱ اینچ روی بازوی سرویور برای علامت‌گذاری نقطه نوک کلاسپ.',
+    ],
+    sections: [
+      {
+        id: 'rpd-clasp-sec-1',
+        titleFa: 'بیومکانیک کلاسپ RPI در برابر کلاسپ محاطی کلاسیک (Akers)',
+        titleEn: 'Stress-Breaking Biomechanics of RPI System',
+        content:
+          'هنگامی که زین انتهای آزاد در کلاس I تحت فشار غذا به داخل مخاط فرومی‌رود، اگر رست در دیستال و بازوی گیرنده در آندرکات دیستوباکال باشد، سیستم شبیه اهرم نوع اول دندان پایه را به سمت دیستال می‌پیچاند. در سیستم RPI، رست روی مزیال قرار می‌گیرد، صفحه راهنما در دیستال از آندرکات آزاد می‌شود و I-Bar به سمت مزیو-جینجیوال حرکت کرده و کاملاً از روی دندان رها می‌گردد (Stress Release).',
+        referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+      },
+    ],
+    steps: [
+      {
+        id: 'rpd-clasp-step-1',
+        order: 1,
+        titleFa: 'سنجش عمق آندرکات با گیج‌های ۰٫۰۱ و ۰٫۰۲ اینچ و علامت‌گذاری نقطه نوک کلاسپ',
+        titleEn: 'Undercut Gauge Calibration & Tip Marking',
+        explanation:
+          'تیغه گیج ۰٫۰۱ اینچ را در سرویور ببندید و روی سطح باکال هر دندان پایه پایین بیاورید تا هم‌زمان میله به خط سروی و لبه دیسک به زیر برجستگی مماس شود؛ محل تماس دیسک را با علامت قرمز مشخص کنید.',
+        substeps: [
+          'چک آندرکات ۰٫۰۲ اینچ برای احتمال کاربرد سیم انعطاف‌پذیر Wrought Wire روی دندان‌های حساس.',
+          'اجتناب از گذاشتن کلاسپ در عمق ۰٫۰۳ اینچ مگر در شرایط خاص با آلیاژ بسیار انعطاف‌پذیر.',
+        ],
+        importantNotes: ['در کلاسپ ریختگی کروم-کبالت، آندرکات عمیق‌تر از ۰٫۰۱ اینچ موجب تغییر شکل دائم کلاسپ یا شکستن آن و آسیب به دندان می‌شود.'],
+        qualityChecks: ['نقطه ۰٫۰۱ اینچ با گیج در مکان مورد نظر به وضوح با مداد علامت‌گذاری شده است.'],
+        imageIds: ['img-p4-rpd-clasp-components-function', 'img-p4-rpd-occlusal-view-clasp-742'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+      {
+        id: 'rpd-clasp-step-2',
+        order: 2,
+        titleFa: 'ترسیم کلاسپ محاطی (Akers / Ring / Embrasure) روی کست کلاس III کندی',
+        titleEn: 'Circumferential Clasp Design on Class III Cast',
+        explanation:
+          'در کست کلاس III، روی دندان‌های پایه با خط سروی معمولی، مجموعه کامل آکر را رسم کنید: بازوی متقابل‌کننده صلب کاملاً بالای خط سروی در لینگوال (با عرض یکنواخت)، و بازوی گیرنده در باکال که دوسوم فوقانی آن بالای خط سروی و تنها یک‌سوم انتهایی نوک به نقطه ۰٫۰۱ اینچ زیر خط سروی می‌لغزد.',
+        substeps: [
+          'بررسی اصل Encirclement: پوشش بیش از ۱۸۰ درجه محیط تاج در مجموع دو بازو یا سه نقطه تماس.',
+          'اطمینان از وجود سطح راهنمای موازی (Guiding Plane) متناظر با بازوی متقابل‌کننده.',
+        ],
+        importantNotes: ['بازوی متقابل‌کننده هرگز نباید به زیر خط سروی وارد شود؛ زیرا خاصیت صلب داشته و مانع نشستن یا موجب تروما به دندان می‌شود.'],
+        qualityChecks: ['فقط یک‌سوم انتهایی بازوی گیرنده زیر خط سروی و مابقی بالای آن طراحی شده است.'],
+        imageIds: ['img-p4-rpd-clasp-components-function', 'img-rpd-wax-pattern'],
+        referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+      },
+      {
+        id: 'rpd-clasp-step-3',
+        order: 3,
+        titleFa: 'ترسیم سیستم RPI و طراحی کلاسپ‌های میله‌ای روی کست کلاس I انتهای آزاد',
+        titleEn: 'RPI Clasp Assembly Design for Distal Extension Bases',
+        explanation:
+          'روی دندان پایه پرمولر مجاور زین انتهای آزاد کلاس I، رست را روی فوسای مزیال، صفحه راهنمای دیستال (Proximal Plate روی یک‌سوم کرونالی سطح دیستال) و I-Bar را از پایه فلزی به شکل منحنی با نزدیک‌شدن ملایم به آندرکات ۰٫۰۱ اینچ وسط یا کمی مزیالی باکال (نه دیستوباکال!) ترسیم کنید.',
+        substeps: [
+          'بررسی عدم تداخل I-Bar با آندرکات بافتی عمیق لثه یا عمق کم وستیبول (در نبود عمق کافی، جایگزینی با RPA یا Wrought Wire).',
+          'ترسیم گیر غیرمستقیم (Indirect Retainer) در قدام پرمولر/کانین برای مقابله با بلندشدن زین.',
+        ],
+        importantNotes: ['در کلاسپ I-Bar، راس میله هرگز نباید دیستالی‌تر از بیشترین برجستگی مدیولبیا‌ل قرار گیرد، وگرنه در حین فرورفتن زین درگیر شده و نیروی گشتاور وارد می‌کند.'],
+        qualityChecks: ['هر سه جز R-P-I همراه با رلیف مومی لثه زیر بازو روی کست به درستی طراحی و توجیه شده‌اند.'],
+        imageIds: ['img-p4-rpd-clasp-components-function', 'img-rpd-kennedy-svg'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    clinicalLabNotes: ['بررسی عمق وستیبول باکال و خط لبخند در محیط بالینی تعیین‌کننده امکان استفاده زیبایی‌شناختی از I-Bar است.'],
+    checkpoints: [
+      {
+        id: 'rpd-clasp-cp-1',
+        title: 'رعایت دقیق آندرکات ۰٫۰۱ اینچ، پوشش ۱۸۰ درجه و طراحی بیومکانیکی RPI',
+        description: 'طراحی مجموعه کلاسپ‌ها در هر دو کست با قوانین سروی و بیومکانیک مک‌کراکن همخوانی دارد.',
+        relatedStepIds: ['rpd-clasp-step-1', 'rpd-clasp-step-2', 'rpd-clasp-step-3'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'rpd-clasp-mk-1',
+        title: 'قراردادن کل بازوی گیرنده زیر خط سروی یا انتخاب کلاسپ آکر دیستال‌رست در کلاس I',
+        cause: 'بی‌توجهی به مسیر خط سروی و محور چرخش زین انتهای آزاد.',
+        whyItMatters: 'باعث ناتوانی پروتز در نشستن یا اعمال گشتاور اهرمی مخرب به دندان پایه می‌شود.',
+        prevention: 'همواره شانه بازوی گیرنده را بالای خط سروی و فقط یک‌سوم نوک را در نقطه ۰٫۰۱ اینچی علامت بزنید.',
+        relatedStepIds: ['rpd-clasp-step-2', 'rpd-clasp-step-3'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'rpd-clasp-ev-1',
+        title: 'دقت استفاده از گیج آندرکات و تطبیق نوع کلاسپ با کلاس کندی',
+        acceptanceThreshold: 'نقطه دقیق ۰٫۰۱ اینچ، صلبیت بازوی متقابل‌کننده بالای خط سروی و طرح صحیح RPI در انتهای آزاد.',
+        rejectionCriteria: 'بازوی متقابل‌کننده زیر خط سروی، آندرکات نامتناسب یا نبود گیر غیرمستقیم در کلاس I.',
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'rpd-clasp-del-1',
+        title: 'دو کست سروی‌شده و خط‌کشی‌شده با مجموعه کلاسپ‌های کلاس III و کلاس I (RPI)',
+        description: 'تحویل کست‌ها همراه با کارنمای انتخاب نوع کلاسپ و نقاط ۰٫۰۱ اینچ.',
+        requiredCount: 1,
+        criteria: ['دقت خط سروی و آندرکات', 'تمایز صحیح کلاسپ آکر و RPI', 'پوشش بالای ۱۸۰ درجه'],
+        isMandatory: true,
+        relatedStepIds: ['rpd-clasp-step-1', 'rpd-clasp-step-2', 'rpd-clasp-step-3'],
+      },
+    ],
+    keywords: ['کلاسپ RPD', 'RPI', 'کلاسپ آکر', 'گیج آندرکات', 'خط سروی', 'بازوی متقابل کننده'],
+    images: ['img-p4-rpd-clasp-components-function', 'img-p4-rpd-occlusal-view-clasp-742', 'img-rpd-wax-pattern'],
+    referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+    relatedTaskIds: ['rpd-kennedy-surveying', 'rpd-rest-seat-preparation', 'rpd-wax-pattern-evaluation'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'rpd-acrylic-interim-partial',
+    slug: 'rpd-interim-acrylic-partial-denture-wire-clasps-and-processing',
+    categoryId: 'cat-removable-partial-denture',
+    titleFa: 'ساخت پروتز پارسیل موقت آکریلی (Flipper / Interim RPD) با کلاسپ سیمی و چیدمان دندان‌ها',
+    titleEn: 'Interim Acrylic Partial Denture: Wrought Wire Clasp Bending, Tooth Setup & Self-Cured Processing',
+    shortDescription:
+      'خم‌کردن کلاسپ‌های سیمی از جنس استنلس‌استیل ۰٫۷/۰٫۸ میلی‌متری با دم گیر مکانیکی (Retentive Tag)، مسدودکردن آندرکات‌های بین‌دندانی با موم بلاک‌اوت، چیدمان دندان‌های جایگزین و پخت آکریل خودسخت‌شونده داخل دیگ فشار.',
+    fullIntroduction:
+      'پروتزهای پارسیل آکریلی موقت (Interim / Transitional RPD) در دوران ترمیم لثه پس از کشیدن دندان، حفظ فضا یا فاز ارزیابی پروتز به وفور استفاده می‌شوند. برخلاف پروتز کروم-کبالت، گیر آن‌ها با سیم‌های استیل خم‌شده دستی و تکیه بر سطوح کام یا لثه تامین می‌شود.',
+    educationalRelevance:
+      'اگر آندرکات‌های بین‌دندانی روی کست پیش از ریختن آکریل خودسخت‌شونده مسدود (Blockout) نشوند، پروتز پس از پلیمریزاسیون روی کست قفل شده و بدون شکستن گچ جدا نمی‌شود.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۱۰۰ دقیقه',
+    modelRequirement: 'کست گچی فک بالا یا پایین دارای فضای بی‌دندانی قدامی یا خلفی همراه با سیم استنلس‌استیل ۰٫۷–۰٫۸ م‌م و دندان آکریلی',
+    toothSpecification: 'فقدان ۱ تا ۳ دندان در یک یا دو کوادرانت روی کست گچی',
+    learningObjectives: [
+      'بلاک‌اوت استاندارد آندرکات‌های نامطلوب بافتی و فضای بین‌دندانی با موم بیس‌پلیت پیش از پک آکریل',
+      'خم‌کردن بدون آسیب و بدون تاب‌خوردگی سیم C-Clasp یا Adams روی دندان پایه با دم مواج گیر (Retentive Tag) کمی بالاتر از کست',
+      'تطبیق دندان‌های آکریلی داخل فضای بی‌دندانی و موم‌کاری نگهدارنده آن‌ها در موقعیت اکلوزالی مناسب',
+      'پخت آکریل خودسخت‌شونده با روش Sprinkle-On (پودر و مایع پاششی) در دیگ فشار و پرداخت و پالیش کامل',
+    ],
+    prerequisites: ['ortho-wire-bending-appliances', 'mat-acrylic-resin-manipulation'],
+    requiredInstruments: ['انبردست خم‌کن سیم ارتودنسی (Three-prong، Bird-beak)، سیم‌چین، کست گچی، کارور موم و فرز آکریل'],
+    requiredMaterials: ['سیم استیل ارتودنسی/لابراتواری ۰٫۷ و ۰٫۸ م‌م، دندان مصنوعی آکریلی متناسب، آکریل پخت‌سرد شفاف یا صورتی، جداکننده و موم بلاک‌اوت'],
+    instrumentIds: ['inst-ortho-pliers', 'inst-lab-spatula-knives', 'inst-wax-carving-kit'],
+    materialIds: ['mat-ortho-ss-wire', 'mat-acrylic-self-heat', 'mat-separating-medium', 'mat-dental-gypsum'],
+    preparation: [
+      'خیساندن کوتاه کست گچی و سپس مالیدن دو لایه جداکننده (Separating Medium) روی سطح خشک کست پس از بلاک‌اوت موم.',
+      'تایید سلامت و بدون پله بودن خطوط تماس و خط سروی روی دندان‌های پایه.',
+    ],
+    sections: [
+      {
+        id: 'rpd-int-sec-1',
+        titleFa: 'بلاک‌اوت آندرکات‌ها و ارتفاع دم گیر سیم درون آکریل',
+        titleEn: 'Blockout & Wire Retentive Tag Spacing',
+        content:
+          'دم گیر انتهای سیم نباید مستقیم روی گچ بچسبد؛ باید بین ۰٫۵ تا ۱ میلی‌متر از سطح کست فاصله داشته باشد تا رزین آکریلی زیر و روی سیم جریان یافته و سیم را کاملاً در آغوش بگیرد.',
+        referenceIds: ['ref-mccracken-13e', 'ref-phillips-13e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'rpd-int-step-1',
+        order: 1,
+        titleFa: 'بلاک‌اوت مومی آندرکات‌ها و خم‌کردن کلاسپ سیمی با دم مواج گیر',
+        titleEn: 'Cast Wax Blockout & Wrought Wire Clasp Bending',
+        explanation:
+          'فضاهای امبراژور تنگ و آندرکات‌های عمیق را با موم مسدود کنید؛ سپس کلاسپ C-Clasp از سیم ۰٫۸ م‌م خم کنید به گونه‌ای که نوک آن در آندرکات ۰٫۰۲ اینچ باکال بنشیند، بدون فشار به لثه از امبراژور عبور کند و دم مواج آن ۰٫۵ م‌م بالاتر از گچ کام قرار گیرد.',
+        substeps: [
+          'صاف‌کردن لبه بریده نوک سیم با سنگ یا دیسک برای پرهیز از خراشیدن بافت.',
+          'تثبیت موقت قسمت باکال کلاسپ با کمی موم چسب در سمت بیرونی کست پیش از آکریل‌گذاری.',
+        ],
+        importantNotes: ['در صورت نبود فاصله بین دم سیم و گچ، آکریل از زیر سیم عبور نمی‌کند و سیم در استفاده اول لق شده و می‌افتد.'],
+        qualityChecks: ['کلاسپ باکال بدون فشار روی لثه نشسته و دم گیر کاملاً با گچ حدود ۱ میلی‌متر فاصله دارد.'],
+        imageIds: ['img-p4-rpd-acrylic-partial-base-741', 'img-p4-rpd-occlusal-view-clasp-742'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+      {
+        id: 'rpd-int-step-2',
+        order: 2,
+        titleFa: 'چیدمان دندان‌های آکریلی با ماتریکس مومی یا سیلیکونی و آماده‌سازی برای پک رزین',
+        titleEn: 'Replacement Tooth Alignment & Separating Medium Application',
+        explanation:
+          'دندان مصنوعی را با تراش لبه طوقی متناسب با ریدج تنظیم و با کمی موم چسب در موقعیت دقیق نگه دارید؛ کل سطح کست را به جز پایه آندرکات‌دار دندان مصنوعی با جداکننده آغشته کرده و خشک کنید.',
+        substeps: [
+          'ساخت یک کلید ایندکس پوتی یا گچی از سطح لیبیال دندان‌ها در صورت نیاز به تثبیت دقیق حین پاشش آکریل.',
+          'بررسی اکلوژن با فک مقابل.',
+        ],
+        importantNotes: ['مواظب باشید ماده جداکننده زیر پایه دندان مصنوعی نریزد و پیوند رزین با دندان را مختل نکند.'],
+        qualityChecks: ['دندان متناسب با قوس، اکلوژن درست و کست آماده آکریل‌گذاری است.'],
+        imageIds: ['img-p4-rpd-acrylic-partial-base-741', 'img-p4-rpd-tissue-fitting-surface-744'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+      {
+        id: 'rpd-int-step-3',
+        order: 3,
+        titleFa: 'پاشش آکریل خودسخت‌شونده (Salt-and-Pepper)، پخت تحت فشار و پالیش نهایی',
+        titleEn: 'Sprinkle-On Acrylic Application, Pressure Pot Curing & Polishing',
+        explanation:
+          'با روش متناوب پودر و مایع (Sprinkle-On / Salt-and-Pepper) بدون حبس حباب ضخامت ۲ تا ۲٫۵ م‌م کام و زین را پوشش دهید، کست را در دیگ فشار حاوی آب گرم (حدود ۴۰ تا ۴۵ درجه و فشار ۲۰-۳۰ psi به مدت ۱۵-۲۰ دقیقه مطابق IFU) قرار دهید و در نهایت اضافات را پرداخت و پالیش کنید.',
+        substeps: [
+          'پاکسازی کامل موم بلاک‌اوت از سطح بافتی پس از خروج از دیگ فشار و حفظ سلامت سطح بافتی.',
+          'تست قرارگیری روان پروتز روی کست مرجع بدون لق‌زدن و فشار روی طوق دندان‌ها.',
+        ],
+        importantNotes: ['پخت آکریل خودپخت در هوای آزاد بدون دیگ فشار (Pressure Pot) منجر به تخلخل شدید، تغییر رنگ و بوی مونومر باقی‌مانده می‌شود.'],
+        qualityChecks: ['پایه شفاف/صورتی کاملاً متراکم، سیم محکم مدفون و سطح بافتی بدون تیزی یا پله است.'],
+        imageIds: ['img-p4-rpd-acrylic-partial-base-741', 'img-p4-rpd-tissue-fitting-surface-744'],
+        referenceIds: ['ref-phillips-13e', 'ref-mccracken-13e'],
+      },
+    ],
+    clinicalLabNotes: ['برنامه زمان و فشار دقیق داخل Pressure Pot بر اساس دستور کارخانه سازنده رزین خودپخت اجرا می‌گردد.'],
+    checkpoints: [
+      {
+        id: 'rpd-int-cp-1',
+        title: 'جداسازی روان از کست بدون شکستگی، تراکم بدون حباب آکریل و نشست کلاسپ سیمی',
+        description: 'پروتز موقت به نرمی وارد و خارج می‌شود، سیم محکم و سطح بافتی تمیز و بدون تیزی است.',
+        relatedStepIds: ['rpd-int-step-1', 'rpd-int-step-2', 'rpd-int-step-3'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'rpd-int-mk-1',
+        title: 'بلاک‌اوت نکردن آندرکات امبراژورها یا پلیمریزاسیون بدون دیگ فشار',
+        cause: 'پاشیدن سریع رزین روی کست خام.',
+        whyItMatters: 'باعث گیرکردن دائم و شکستن کست یا دندان‌های گچی هنگام بیرون کشیدن پروتز و ایجاد سطح پر از حباب می‌شود.',
+        prevention: 'همیشه امبراژورها را موم‌گیری کرده، جداکننده بزنید و از دیگ فشار آبی استفاده کنید.',
+        relatedStepIds: ['rpd-int-step-1', 'rpd-int-step-3'],
+        referenceIds: ['ref-phillips-13e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'rpd-int-ev-1',
+        title: 'کیفیت کلاسپ سیمی، تراکم آکریل و تطابق بدون فشار با کست',
+        acceptanceThreshold: 'آکریل بدون تخلخل، نشست کامل روی کست، دندان با اکلوژن هماهنگ و پالیش صاف.',
+        rejectionCriteria: 'قفل‌شدن روی کست، آکریل پرحباب، یا سیم شل و تیز.',
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'rpd-int-del-1',
+        title: 'پروتز پارسیل موقت آکریلی کامل‌پالیش‌شده روی کست مرجع',
+        description: 'تحویل پروتز همراه با بررسی نشستن روی کست.',
+        requiredCount: 1,
+        criteria: ['چیدمان صحیح دندان', 'عدم تخلخل در بیس', 'سلامت سیم کلاسپ'],
+        isMandatory: true,
+        relatedStepIds: ['rpd-int-step-1', 'rpd-int-step-2', 'rpd-int-step-3'],
+      },
+    ],
+    keywords: ['پروتز موقت', 'Flipper', 'آکریل خودپخت', 'دیگ فشار', 'کلاسپ سیمی', 'بلاک اوت'],
+    images: ['img-p4-rpd-acrylic-partial-base-741', 'img-p4-rpd-occlusal-view-clasp-742', 'img-p4-rpd-tissue-fitting-surface-744'],
+    referenceIds: ['ref-mccracken-13e', 'ref-phillips-13e'],
+    relatedTaskIds: ['rpd-clasp-assembly-selection', 'mat-acrylic-resin-manipulation', 'ortho-hawley-appliance-design'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'rpd-altered-cast-lab-concept',
+    slug: 'rpd-altered-cast-impression-concept-and-sectional-pouring',
+    categoryId: 'cat-removable-partial-denture',
+    titleFa: 'مفهوم و مراحل آزمایشگاهی تکنیک کست اصلاح‌شده (Altered Cast Technique) در بی‌دندانی انتهای آزاد مندیبل',
+    titleEn: 'Altered Cast Impression Technique: Framework Try-in, Cast Sectioning & Secondary Pouring',
+    shortDescription:
+      'شبیه‌سازی آزمایشگاهی برش بخش انتهای آزاد کست اصلی (Sectioning)، ساخت بیس آکریلی متصل به مش فریم‌ورک فلزی، قالب‌گیری فانکشنال ریدج بدون جابه‌جایی فریم‌ورک و ریختن مجدد گچ (Secondary Pour) با اتصال مکانیکی دم‌چلچله‌ای.',
+    fullIntroduction:
+      'در پروتز پارسیل کلاس I و II فک پایین، دو بافت با تراکم‌پذیری کاملاً متفاوت درگیرند: دندان‌های پایه که به طور عملی حرکت ناچیز دارند (~۰٫۱ م‌م) و مخاط پوشاننده ریدج خلفی که تحت فشار می‌تواند تا حدود ۱ م‌م فشرده شود. تکنیک کست اصلاح‌شده (Altered Cast) با ثبت ریدج در حالت شکل‌یافته تحت فشار فیزیولوژیک، تعادل حمایت بین دندان و مخاط را حداکثر می‌سازد.',
+    educationalRelevance:
+      'این مهارت آزمایشگاهی-کلینیکی مهم‌ترین روش استاندارد کتاب مک‌کراکن برای کاهش حرکت چرخشی زین‌های انتهای آزاد مندیبل و پیشگیری از ریلین زودرس است.',
+    difficulty: 'advanced',
+    estimatedDuration: '۹۰ دقیقه',
+    modelRequirement: 'فریم‌ورک فلزی RPD آزمایشگاهی با مش نگه‌دارنده، کست اصلی گچی کلاس I/II پایین، اره گچ‌بری و تری آکریلی',
+    toothSpecification: 'قوس بی‌دندان انتهای آزاد مندیبل (کلاس I یا II کندی)',
+    learningObjectives: [
+      'ساخت تری‌های آکریلی دقیق روی شبکه نگهدارنده (Meshwork) فریم‌ورک فلزی بدون تماس با لبه مش',
+      'برش اصولی ناحیه بی‌دندان خلفی کست اصلی ۱ م‌م پشت آخرین دندان باقی‌مانده و ایجاد شیارهای کلید دم‌چلچله‌ای (Dovetail Keys)',
+      'تست نشستن بی‌نقص فریم‌ورک روی دندان‌ها حین فشردن قالب ثانویه (بررسی عدم جابه‌جایی رست‌ها و گیر غیرمستقیم)',
+      'باکسینگ و ریختن مجدد گچ با رنگ متفاوت برای نمایش ناحیه اصلاح‌شده بدون نفوذ به دندان‌ها',
+    ],
+    prerequisites: ['rpd-wax-pattern-evaluation', 'rpd-clasp-assembly-selection'],
+    requiredInstruments: ['اره گچ‌بری دقیق، کست گچی و فریم‌ورک فلزی آزمایشگاهی، فرز آکریل، چاقوی گچ و موم باکسینگ'],
+    requiredMaterials: ['رزین آکریل خودپخت برای زین تری، کامپاند/پلی‌اتر یا سیلیکون برای شبیه‌سازی قالب ثانویه، گچ Type IV رنگ متضاد و موم'],
+    instrumentIds: ['inst-dental-surveyor', 'inst-lab-spatula-knives', 'inst-model-trimmer-lab'],
+    materialIds: ['mat-dental-gypsum', 'mat-acrylic-self-heat', 'mat-elastomer-pvs', 'mat-baseplate-modeling-wax'],
+    preparation: [
+      'بازبینی نشست کامل فریم‌ورک فلزی روی دندان‌های کست اصلی پیش از هر تغییری.',
+      'قراردادن رلیف مومی ۰٫۵ تا ۱ م‌م زیر شبکه مش فریم‌ورک پیش از ساخت تری آکریلی.',
+    ],
+    sections: [
+      {
+        id: 'rpd-ac-sec-1',
+        titleFa: 'شرط حیاتی فشار انگشتی حین قالب‌گیری Altered Cast',
+        titleEn: 'Finger Pressure Position Rule in Altered Cast Impression',
+        content:
+          'در زمان قالب‌گیری ثانویه با فریم‌ورک، فشار انگشت نباید روی زین و تری آکریلی وارد شود! بلکه انگشتان باید دقیقاً روی رست‌ها و گیر غیرمستقیم (Indirect Retainers) قرار بگیرند تا فریم‌ورک کاملاً در موقعیت ساکن خود روی دندان‌ها بنشیند و تنها جریان قالب بافت نرم را شکل دهد.',
+        referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+      },
+    ],
+    steps: [
+      {
+        id: 'rpd-ac-step-1',
+        order: 1,
+        titleFa: 'ساخت بیس آکریلی ثانویه روی شبکه مش فریم‌ورک و کوتاهی ۲ م‌م لبه',
+        titleEn: 'Acrylic Resin Impression Tray Adaptation on Framework Mesh',
+        explanation:
+          'زیر مش فلزی روی کست را با یک ورق موم رلیف بپوشانید؛ آکریل خودپخت را روی مش و برآمدگی ریدج سازگار کنید به گونه‌ای که لبه تری ۲ م‌م کوتاه‌تر از عمق وستیبول باشد و از سطح زین تمیز به راحتی جدا شود.',
+        substeps: [
+          'پالیش و هموارکردن لبه‌های تری آکریلی.',
+          'ایجاد شیارهای سوراخ‌شده داخل تری در صورت استفاده از قالب الاستومری بدون چسب ضخیم.',
+        ],
+        importantNotes: ['آکریل نباید روی قسمت‌های اتصالی یا سطح فلز نزدیک رست‌ها بریزد و مانع نشست فریم‌ورک شود.'],
+        qualityChecks: ['فریم‌ورک با تری متصل روی دندان‌های کست بدون هیچ لقی و فاصله‌ای در رست‌ها می‌نشیند.'],
+        imageIds: ['img-rpd-metal-framework', 'img-p4-rpd-tissue-fitting-surface-744'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+      {
+        id: 'rpd-ac-step-2',
+        order: 2,
+        titleFa: 'قالب‌گیری شبیه‌سازی‌شده با نشست کامل رست‌ها و برش دم‌چلچله‌ای کست اصلی',
+        titleEn: 'Simulated Functional Impression & Master Cast Sectioning',
+        explanation:
+          'لایه نازک ماده قالب‌گیری را زیر زین تری قرار داده و با فشار انحصاری روی رست‌ها و گیر غیرمستقیم فریم‌ورک را روی مدل مرجع بنشانید؛ سپس بخش انتهای آزاد گچی کست اصلی را به فاصله ۱ میلی‌متری دیستال آخرین دندان اره کرده و در دیواره برش گچ شیارهای V/دم‌چلچله‌ای (Undercut Dovetail Keys) برای قفل شدن گچ جدید بتراشید.',
+        substeps: [
+          'تمیزکردن کامل ماده قالب‌گیری اضافی از زیر رابط اصلی و روی دندان‌ها.',
+          'حفظ یکپارچگی تمام دندان‌های باقی‌مانده و پایه مرکزی کست حین اره کردن.',
+        ],
+        importantNotes: ['هرگز خط اره را از داخل طوق یا تاج آخرین دندان باقی‌مانده عبور ندهید؛ ۱ م‌م فاصله دیستال حفظ شود.'],
+        qualityChecks: ['بخش خلفی کست جدا شده، شیارهای قفل‌کننده دم‌چلچله‌ای ایجاد شده و فریم‌ورک کاملاً روی کست تثبیت است.'],
+        imageIds: ['img-rpd-metal-framework'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+      {
+        id: 'rpd-ac-step-3',
+        order: 3,
+        titleFa: 'فیکس‌کردن فریم‌ورک روی کست برش‌خورده، بیدینگ و ریختن بخش اصلاح‌شده با گچ رنگ متضاد',
+        titleEn: 'Beading, Boxing & Secondary Cast Pouring',
+        explanation:
+          'فریم‌ورک دارای قالب ثانویه را با موم چسب در موقعیت دقیق روی دندان‌های کست برش‌خورده فیکس کنید؛ لبه قالب را بیدینگ و با موم باکسینگ بپوشانید، بخش برش‌خورده گچ را کمی مرطوب (در آب زلال اشباع‌شده) کرده و گچ سنگ با رنگ متمایز در بخش اصلاح‌شده بریزید.',
+        substeps: [
+          'بررسی تداوم دقیق مرز گچ قدیم و گچ جدید بدون هیچ فاصله و جداشدگی.',
+          'جداکردن موم و ماده قالب‌گیری پس از ست کامل گچ و کنترل سطح نهایی.',
+        ],
+        importantNotes: ['قراردادن موم مسدودکننده در بخش لینگوال مانع سرازیرشدن گچ جدید بر روی دندان‌های جلو یا موم‌بایت می‌شود.'],
+        qualityChecks: ['کست دو-رنگ اصلاح‌شده یکپارچه، بدون حباب، ریدج بازسازی‌شده و فریم‌ورک کاملاً بر دندان‌ها نشسته است.'],
+        imageIds: ['img-rpd-metal-framework', 'img-p4-rpd-tissue-fitting-surface-744'],
+        referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+      },
+    ],
+    clinicalLabNotes: ['در دنیای دیجیتال امروزی اسکن داخل دهانی بافت مخاطی بدون فشار نیز می‌تواند با تکنیک‌های ترکیب اسکن با فشار کنترل‌شده جایگزین برخی مراحل سنتی شود.'],
+    checkpoints: [
+      {
+        id: 'rpd-ac-cp-1',
+        title: 'نشیمن بی‌نقص رست‌ها پیش و پس از برش کست و استحکام قفل گچ ثانویه',
+        description: 'بخش جدید گچ به کمک شیارهای دم‌چلچله‌ای محکم قفل شده و فریم‌ورک در اکلوژن و پایه دندان تغییر موقعیت نداده است.',
+        relatedStepIds: ['rpd-ac-step-1', 'rpd-ac-step-2', 'rpd-ac-step-3'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'rpd-ac-mk-1',
+        title: 'فشردن روی زین تری حین نشستن فریم‌ورک یا نداشتن شیار قفل‌کننده در برش کست',
+        cause: 'تلاش برای فشردن قالب مثل قالب‌گیری مستقل بدون توجه به اهرم شدن فریم‌ورک.',
+        whyItMatters: 'موجب بلندشدن گیر غیرمستقیم و ثبت خطای موقعیت فریم‌ورک و در نتیجه بازشدن بایت یا کج‌شدن کست ثانویه می‌شود.',
+        prevention: 'هنگام گرفتن قالب، فقط روی رست‌ها فشار دهید و قبل از ریختن گچ، شیارهای متقاطع دم‌چلچله‌ای بتراشید.',
+        relatedStepIds: ['rpd-ac-step-2', 'rpd-ac-step-3'],
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'rpd-ac-ev-1',
+        title: 'دقت برش کست، نشستن رست‌ها و یکپارچگی گچ ثانویه Altered Cast',
+        acceptanceThreshold: 'عدم تکان‌خوردن رست‌ها، قفل کامل گچ دو-رنگ، نبود حباب روی ریدج و باکسینگ تمیز.',
+        rejectionCriteria: 'جداشدگی گچ جدید، شکستگی دندان مجاور هنگام اره یا تغییر نشست فریم‌ورک.',
+        referenceIds: ['ref-mccracken-13e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'rpd-ac-del-1',
+        title: 'کست اصلاح‌شده دو-رنگ (Altered Cast) تکمیل‌شده با فریم‌ورک مستقر',
+        description: 'تحویل کست با زین گچ جدید برای تایید استحکام اتصال و بازتاب دقیق ریدج.',
+        requiredCount: 1,
+        criteria: ['اتصال محکم دو گچ', 'ثبت کامل لندمارک‌های ریدج خلفی', 'نشست کامل تمام رست‌های فریم‌ورک'],
+        isMandatory: true,
+        relatedStepIds: ['rpd-ac-step-1', 'rpd-ac-step-2', 'rpd-ac-step-3'],
+      },
+    ],
+    keywords: ['کست اصلاح شده', 'Altered Cast', 'فریم ورک', 'بلاک اوت', 'انتهای آزاد', 'Dovetail'],
+    images: ['img-rpd-metal-framework', 'img-p4-rpd-tissue-fitting-surface-744'],
+    referenceIds: ['ref-mccracken-13e', 'ref-finlay-sutton'],
+    relatedTaskIds: ['rpd-wax-pattern-evaluation', 'rpd-clasp-assembly-selection', 'cd-custom-tray-final-cast'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+
+  // =========================================================================
+  // 06. PERIODONTICS (+5)
+  // =========================================================================
+  {
+    id: 'perio-calculus-detection-explorer',
+    slug: 'periodontics-subgingival-calculus-detection-with-odu-11-12-explorer',
+    categoryId: 'cat-periodontics',
+    titleFa: 'تشخیص لمسی جرم زیرلثه‌ای و بی‌نظمی سطح ریشه با اکسپلورر پریودنتال (ODU 11/12)',
+    titleEn: 'Subgingival Calculus & Root Morphology Detection Using ODU 11/12 Explorer',
+    shortDescription:
+      'استفاده از تکنیک گرفتن قلمی اصلاح‌شده (Modified Pen Grasp)، تکیه‌گاه داخل دهانی و حرکات کاوش عمودی-مورب با اکسپلورر کمانی ODU 11/12 برای کشف جرم زیرلثه‌ای شبیه‌سازی‌شده، مارجین اورهنگ ترمیم و عیب‌یابی پالایش ریشه روی مدل تایپودونت.',
+    fullIntroduction:
+      'کشف جرم و کنترل کامل پاکسازی پس از جرم‌گیری بدون استفاده از اکسپلورر بسیار دقیق (Explorer ODU 11/12) امکان‌پذیر نیست؛ زیرا پروب پریودنتال برای اندازه‌گیری عمق شیار ساخته شده و نوک ضخیم‌تر آن حساسیت لمسی لازم برای تشخیص ذرات ریز جرم را ندارد.',
+    educationalRelevance:
+      'حفظ فشار بسیار سبک و انطباق مداوم ۱-۲ میلی‌متر انتهایی نوک کناری اکسپلورر (Leading Third) با انحنای ریشه در آزمایشگاه، مانع افتادن در شیار کاذب و افزایش حساسیت لامسه دانشجو می‌شود.',
+    difficulty: 'introductory',
+    estimatedDuration: '۶۰ دقیقه',
+    modelRequirement: 'تایپودونت پریودنتال دارای لثه لاستیکی نیمه‌شفاف و جرم مصنوعی زیرلثه‌ای رنگی در سطوح مزیال، دیستال، باکال و لینگوال',
+    toothSpecification: 'چهار کوادرانت تایپودونت پریودنتال (قدامی، پرمولر و مولر)',
+    learningObjectives: [
+      'تفکیک کاربرد اکسپلورر #11/12 (برای عمق شیار و فورکیشن کل دهان) از اکسپلورر #23 قلاب‌چوپانی (محدود به پوسیدگی تاج و شیار سطحی)',
+      'حفظ فشار سبک معادل «نگه‌داشتن پرنده یا سکه» در Modified Pen Grasp برای حداکثر انتقال ارتعاش لمسی به انگشت میانی',
+      'اجرای حرکات ارزیابی کوتاه، هم‌پوشان و هم‌چسب به ریشه به صورت عمودی، مایل و افقی تا قاعده پاکت',
+      'افتراق لمسی بین جرم زیرلثه‌ای (برجستگی زبر و پله‌دار)، لبه اورهنگ ترمیم و لبه سمنتوم-مینا (CEJ)',
+    ],
+    prerequisites: ['perio-anatomy-charting'],
+    requiredInstruments: ['اکسپلورر ODU 11/12، پروب ویلیامز یا UNC-15، آینه دهانی و پنس'],
+    requiredMaterials: ['تایپودونت پریودنتال با جرم مصنوعی زیرلثه‌ای (Artificial Subgingival Calculus)'],
+    instrumentIds: ['inst-explorer', 'inst-periodontal-probe', 'inst-dental-mirror'],
+    materialIds: ['mat-typodont-resin-teeth'],
+    preparation: [
+      'چک‌کردن توازن انتهایی ODU 11/12: انتخاب سر صحیح به طوری که شفت پایینی (Terminal Shank) موازی محور طولی دندان قرار گیرد.',
+      'خشک‌کردن سطوح تاج و تثبیت پوزیشن ارگونومیک روی ساعت کاری صحیح.',
+    ],
+    sections: [
+      {
+        id: 'perio-exp-sec-1',
+        titleFa: 'اصول حس لامسه (Tactile Sensitivity) در تشخیص جرم vs CEJ',
+        titleEn: 'Tactile Differentiation: Calculus vs CEJ vs Overhang',
+        content:
+          'لبه سمنتوم-مینا (CEJ) یک فرورفتگی یا پله خطی پیوسته است که تمام دور طوق دندان را می‌چرخد و در سطح مینا نرم است؛ در مقابل، جرم زیرلثه‌ای به صورت توده‌های گرانولار نقطه‌ای یا طوقی نامنظم با زبری مشخص است که ارتعاش واضح به شفت اکسپلورر منتقل می‌کند.',
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'perio-exp-step-1',
+        order: 1,
+        titleFa: 'انتخاب سر صحیح اکسپلورر ODU 11/12 و تنظیم تکیه‌گاه انگشتی',
+        titleEn: 'Correct Working-End Selection & Intraoral Fulcrum',
+        explanation:
+          'نوک اکسپلورر را روبروی سطح باکال یا دیستال دندان نگه دارید: سر صحیح سری است که شفت انتهایی آن تقریباً موازی محور طولی دندان باشد و نوک خمیده آن رو به سمت سطح کار (به آغوش دندان) بچرخد، نه به بیرون داخل لثه.',
+        substeps: [
+          'برقراری Modified Pen Grasp با تماس نرم نوک انگشت میانی روی شفت برای دریافت ارتعاشات.',
+          'قراردادن انگشت حلقه به عنوان تکیه‌گاه محکم نزدیک دندان مورد بررسی.',
+        ],
+        importantNotes: ['در صورت انتخاب سر اشتباه، نوک تیز مستقیم در بافت نرم لثه فرو می‌رود و بخش صاف پشت قوس اصلاً ریشه را لمس نمی‌کند.'],
+        qualityChecks: ['در همه کوادرانت‌ها انتهای صحیح ابزار انتخاب شده و شفت موازی دندان است.'],
+        imageIds: ['img-p4-inst-explorer-perio-probe-pair'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+      {
+        id: 'perio-exp-step-2',
+        order: 2,
+        titleFa: 'کاوش سیستماتیک زیرلثه‌ای سطوح پروگزیمال تا خط تماس (کال)',
+        titleEn: 'Systematic Subgingival Exploration Past the Line Angle',
+        explanation:
+          'فقط ۱ تا ۲ میلی‌متر کناری نوک را به سطح دندان تکیه دهید (هرگز نوک تیز را عمود به ریشه نگیرید) و با حرکات کوتاه هم‌پوشان بالا و پایین تا قاعده شیار لثه پیش بروید و در سطوح مزیال و دیستال تا مرکز سطح زیر ناحیه تماس عبور کنید.',
+        substeps: [
+          'ثبت مکان دقیق تمام رسوبات جرم کشف‌شده (سطح/عمق) روی نمودار پریودنتال بدون نگاه‌کردن زیر لثه.',
+          'چرخاندن دسته ابزار با غلتش انگشت شست و اشاره در عبور از زاویه‌های خطی دندان (Line Angles).',
+        ],
+        importantNotes: ['فشار زیاد دست بر اکسپلورر باعث بی‌حسی گیرنده‌های لمسی انگشت شده و جرم‌های ریز حس نمی‌شوند.'],
+        qualityChecks: ['نقشه جرم‌های پنهان ثبت‌شده پس از بلندکردن لثه مصنوعی با واقعیت مدل بالای ۸۵٪ منطبق است.'],
+        imageIds: ['img-p4-inst-explorer-perio-probe-pair', 'img-perio-anatomy-svg'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+      {
+        id: 'perio-exp-step-3',
+        order: 3,
+        titleFa: 'بررسی تطابق نقشه لمسی با مشاهده مستقیم پس از جرم‌گیری و ارزیابی مجدد',
+        titleEn: 'Visual Verification & Post-Instrumentation Assessment',
+        explanation:
+          'پس از ثبت کامل چارت جرم زیرلثه‌ای، لثه سیلیکونی تایپودونت را با احتیاط کنار بزنید تا صحت تشخیص لمسی و توده‌های جرم جامانده در نواحی کناری بررسی و مجدداً پس از حذف با اکسپلورر تست شود.',
+        substeps: [
+          'تحلیل علل خطا در مناطقی که جرم نادیده گرفته شده (معمولاً زیر کانتاکت یا زاویه دیستوباکال مولرها).',
+          'ثبت چک‌لیست نقاط صیقلی نهایی.',
+        ],
+        importantNotes: ['بررسی با ODU 11/12 در پایان جلسه جرم‌گیری به منزله کنترل کیفیت نهایی صاف‌بودن ریشه است.'],
+        qualityChecks: ['دندان‌های جرم‌گیری‌شده زیر لثه از نظر لمسی با اکسپلورر کاملاً صاف (Glass-Smooth) هستند.'],
+        imageIds: ['img-p4-inst-explorer-perio-probe-pair'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی مدل‌های تایپودونت از آسیب به لثه سیلیکونی با نوک تیز اکسپلورر هنگام عبور از خط تماس خودداری نمایید.'],
+    checkpoints: [
+      {
+        id: 'perio-exp-cp-1',
+        title: 'تطابق چارت تشخیص لمسی جرم با مشاهدات واقعی زیر لثه مدل',
+        description: 'اکسپلورر با زاویه کناری صحیح به کار رفته و محل توده‌های جرم زیرلثه‌ای به درستی گزارش شده است.',
+        relatedStepIds: ['perio-exp-step-1', 'perio-exp-step-2', 'perio-exp-step-3'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'perio-exp-mk-1',
+        title: 'فشردن محکم دسته اکسپلورر و برخورد مستقیم نوک تیز به بافت نرم یا دیواره',
+        cause: 'گرفتن قلم با فشار زیاد یا عدم غلتش دسته در عبور از گوشه‌های تاج.',
+        whyItMatters: 'موجب افتادن حساسیت لامسه، پاره کردن لثه مدل و جا انداختن رسوبات عمیق پروگزیمال می‌شود.',
+        prevention: 'از حداقل فشار (Feather-light grasp) و غلتش هم‌زمان دسته روی تکیه‌گاه پایدار استفاده کنید.',
+        relatedStepIds: ['perio-exp-step-2'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'perio-exp-ev-1',
+        title: 'دقت انتخاب سر صحیح ابزار، غلتش دسته و کشف جرم زیرلثه‌ای',
+        acceptanceThreshold: 'انطباق کامل Modified Pen Grasp، انتخاب درست سر کار، و کشف حداقل ۸۵٪ رسوبات پنهان مدل.',
+        rejectionCriteria: 'فشار زیاد روی لثه، انتخاب سر معکوس ابزار یا عدم ورود به ناحیه زیر کانتاکت پروگزیمال.',
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'perio-exp-del-1',
+        title: 'برگه ثبت‌شده نقشه جرم زیرلثه‌ای به همراه ارزیابی عملی تایپودونت',
+        description: 'تحویل چارت پریو تکمیل‌شده و نمایش عملی کار با اکسپلورر ۱/۱۲ به استاد.',
+        requiredCount: 1,
+        criteria: ['صحت نقشه لمسی جرم', 'تکنیک صحیح گرفتن و غلتش ابزار'],
+        isMandatory: true,
+        relatedStepIds: ['perio-exp-step-1', 'perio-exp-step-2', 'perio-exp-step-3'],
+      },
+    ],
+    keywords: ['اکسپلورر پریو', 'ODU 11/12', 'جرم زیرلثه ای', 'حس لامسه', 'CEJ'],
+    images: ['img-p4-inst-explorer-perio-probe-pair', 'img-perio-anatomy-svg'],
+    referenceIds: ['ref-carranza-13e'],
+    relatedTaskIds: ['perio-anatomy-charting', 'perio-subgingival-root-planing', 'perio-furcation-mobility-assessment'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'perio-furcation-mobility-assessment',
+    slug: 'periodontics-nabers-furcation-probing-and-mobility-grading',
+    categoryId: 'cat-periodontics',
+    titleFa: 'ارزیابی درگیری فورکیشن با پروب خمیده نیبرز (Nabers Probe) و درجه‌بندی لقی دندان‌ها',
+    titleEn: 'Furcation Involvement Assessment with Nabers Probe & Tooth Mobility Grading Simulation',
+    shortDescription:
+      'تشخیص دهانه ورودی فورکیشن در مولرها و پرمولر اول بالا با پروب مدرج خمیده Nabers (کلاس I تا IV هامپ / گیلیکمن) و اجرای استاندارد سنجش لقی با دو دسته آینه/ابزار فلزی بر روی تایپودونت تحلیل‌یافته پریودنتال.',
+    fullIntroduction:
+      'بسیاری از تحلیل‌های استخوانی در محل انشعاب ریشه‌های مولرها (Furcation) با پروب مستقیم معمولی قابل ردیابی نیستند زیرا مسیر دسترسی زیر تاج و میان ریشه‌ها قوس‌دار است. پروب نیبرز (با کد ۳-۶-۹-۱۲ میلی‌متری) ابزار تشخیصی انحصاری برای ورود افقی و طبقه‌بندی دقیق فورکیشن است.',
+    educationalRelevance:
+      'آزمون لقی دندان هرگز نباید با دو انگشت دست انجام شود؛ نرمی بافت نرم نوک انگشت خطای لقی کاذب ایجاد می‌کند و استاندارد کارانزا استفاده از دو انتهای فلزی صاف (مانند دو دسته آینه) است.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۶۰ دقیقه',
+    modelRequirement: 'تایپودونت پریودنتال دارای ضایعات استخوانی فورکیشن در مولرهای بالا و پایین و دندان‌های دارای لقی شبیه‌سازی‌شده',
+    toothSpecification: 'مولرهای اول و دوم بالا (سه ورودی: باکال، مزیوپالاتال، دیستوپالاتال)، مولرهای پایین (۲ ورودی: باکال، لینگوال) و پرمولر اول بالا',
+    learningObjectives: [
+      'شناخت آناتومی محل‌های ورودی فورکیشن در مولرهای پایین (باکال و لینگوال) و بالا (باکال، مزیوپالاتال، دیستوپالاتال)',
+      'واردکردن ملایم پروب خمیده نیبرز با نوک موازی محور قوس تاج و پیشروی افقی در انشعاب ریشه',
+      'درجه‌بندی فورکیشن بر اساس طبقه‌بندی گیلیکمن (درجه I تا IV) و هامپ (بر حسب میلی‌متر: ≤3 م‌م، >3 م‌م غیرعبوری، عبوری کامل)',
+      'اندازه‌گیری لقی دندان با دو دسته فلزی سفت در جهت باکولینگوال و عمودی (درجه ۰، I، II، III)',
+    ],
+    prerequisites: ['perio-anatomy-charting', 'perio-calculus-detection-explorer'],
+    requiredInstruments: ['پروب نیبرز (Nabers #2N مدرج یا ساده)، دو عدد آینه دهانی دارای دسته فلزی سفت، پروب UNC-15'],
+    requiredMaterials: ['تایپودونت تحلیل‌یافته پریو (Periodontal Pathology Model) و فرم چارت پریودنتال'],
+    instrumentIds: ['inst-nabers-furcation-probe', 'inst-periodontal-probe', 'inst-dental-mirror'],
+    materialIds: ['mat-typodont-resin-teeth'],
+    preparation: [
+      'مرور آناتومی ریشه‌های مولر بالا (معمولاً دسترسی مزیوپالاتال از سمت پالاتال آسان‌تر و مستقیم‌تر است تا از باکال).',
+      'اطمینان از خشک و تمیز بودن مدل و آماده بودن جدول ثبت فورکیشن با علائم استاندارد.',
+    ],
+    sections: [
+      {
+        id: 'perio-furc-sec-1',
+        titleFa: 'راهنمای طبقه‌بندی گیلیکمن (Glickman) و هامپ (Hamp)',
+        titleEn: 'Glickman & Hamp Furcation Classification',
+        content:
+          'در درجه I فرورفتگی لبه ورودی حس می‌شود اما استخوان بین‌ریشه‌ای سالم است؛ درجه II نفوذ افقی بیش از ۳ م‌م یا ناکامل است بدون خروج از طرف مقابل؛ درجه III عبور کامل پروب به سمت مقابل (Through-and-Through) زیر بافت لثه است و درجه IV زمانی است که به دلیل تحلیل شدید لثه، تونل عبوری با چشم نیز نمایان باشد.',
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'perio-furc-step-1',
+        order: 1,
+        titleFa: 'معاینه و ورود پروب نیبرز در مولرهای پایین (باکال و لینگوال)',
+        titleEn: 'Mandibular Molar Furcation Probing with Nabers',
+        explanation:
+          'انحنای پروب نیبرز را در حالت موازی با لبه تاج از شیار باکال مولر پایین وارد کرده و نوک آن را با لغزش نرم افقی زیر سمنتوم-مینا به سمت فضای بین دو ریشه هدایت کنید؛ سپس عمل را در سمت لینگوال تکرار نمایید تا امکان عبور کامل (درجه III) بررسی شود.',
+        substeps: [
+          'اندازه‌گیری نفوذ افقی برحسب علائم ۳، ۶ و ۹ میلی‌متری روی پروب.',
+          'ثبت درجه I تا IV در جدول چارت روی کادر مولرها.',
+        ],
+        importantNotes: ['هرگز پروب نیبرز را بدون زاویه قوس وارد نکنید؛ محور قوس باید هم‌راستا با خط تاج بچرخد تا زیر سقف فورکیشن بلغزد.'],
+        qualityChecks: ['نقاط ورودی باکال و لینگوال مولرهای پایین با صحت درجه ثبت شده‌اند.'],
+        imageIds: ['img-p4-perio-furcation-mobility-chart'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+      {
+        id: 'perio-furc-step-2',
+        order: 2,
+        titleFa: 'کاوش سه ورودی فورکیشن در مولرهای بالا و پرمولر اول بالا',
+        titleEn: 'Maxillary Molar Tri-Furcation & First Premolar Bi-Furcation Probing',
+        explanation:
+          'در مولر بالا علاوه بر ورودی باکال، از سمت پالاتال (کمی مزیالی‌تر در سطح مزیوپالاتال به خاطر پهن‌بودن ریشه مزیوباکال و کمی دیستالی‌تر در دیستوپالاتال) پروب نیبرز را به داخل برانید و در پرمولر اول بالا نیز ورودی مزیال و دیستال را چک کنید.',
+        substeps: [
+          'بررسی جهت ورود از پالاتال برای هر دو فورکیشن مزیال و دیستال مولر بالا.',
+          'اجتناب از تلاش برای عبور مزیال از سمت باکال که به دلیل ریشه پهن مزیوباکال مسدود می‌شود.',
+        ],
+        importantNotes: ['فراموش نکنید ورودی مزیوپالاتال مولر بالا نزدیک‌تر به پالاتال است؛ از سمت پالاتال دسترسی مستقیم‌تری خواهید داشت.'],
+        qualityChecks: ['هر سه فورکیشن مولر بالا دقیقاً بررسی و درجه‌بندی شدند.'],
+        imageIds: ['img-p4-perio-furcation-mobility-chart'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+      {
+        id: 'perio-furc-step-3',
+        order: 3,
+        titleFa: 'سنجش استاندارد لقی دندان‌ها با دو دسته فلزی (Bidigital Instrument Test)',
+        titleEn: 'Standardized Tooth Mobility Assessment',
+        explanation:
+          'انتهای صاف دو دسته آینه فلزی را یکی در باکال و دیگری در لینگوال تاج دندان قرار دهید و به نوبت نیروی ملایم افقی اعمال کنید؛ برای تست درجه III (لقی عمودی)، یک دسته را بر لبه انسیزال/اکلوزال به سمت آپیکال بفشارید و بر حسب میلی‌متر (۰، ۱، ۲، ۳) ثبت نمایید.',
+        substeps: [
+          'تفکیک لقی کمتر از ۱ م‌م (درجه I)، بیش از ۱ م‌م افقی (درجه II) و حرکت عمودی فشردنی داخل ساکت (درجه III).',
+          'ثبت هم‌زمان چارت فورکیشن و لقی برای کل فک.',
+        ],
+        importantNotes: ['در شبیه‌سازی تایپودونت نیز استفاده از نوک انگشت برای فشاردادن دندان ممنوع است تا عادت حرفه‌ای صحیح کلینیکی نهادینه شود.'],
+        qualityChecks: ['تمام درجات لقی و فورکیشن مدل تایپودونت با صحت کامل در برگه معاینه پریو ثبت شده است.'],
+        imageIds: ['img-p4-perio-furcation-mobility-chart'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی مدل‌های فانتوم، برخی دندان‌ها توسط پیچ پایینی سفت شده‌اند و پیچ شل برای شبیه‌سازی لقی درجه II و III تنظیم می‌گردد.'],
+    checkpoints: [
+      {
+        id: 'perio-furc-cp-1',
+        title: 'کاربرد صحیح پروب نیبرز در ورودی‌های سه-گانه مولر بالا و تست دو دسته آینه',
+        description: 'درجات فورکیشن و لقی بدون اشتباه چرخشی در کل تایپودونت ثبت شده‌اند.',
+        relatedStepIds: ['perio-furc-step-1', 'perio-furc-step-2', 'perio-furc-step-3'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'perio-furc-mk-1',
+        title: 'اندازه‌گیری لقی با نوک انگشتان یا تلاش برای کاوش فورکیشن مزیال مولر بالا از سمت باکال',
+        cause: 'ناآشنایی با آناتومی پهن ریشه مزیوباکال و عادت دست خالی.',
+        whyItMatters: 'باعث ثبت غلط میزان لقی (نرمی پوست انگشت) و نادیده گرفتن ضایعه مزیال مولر بالا می‌شود.',
+        prevention: 'همیشه از دو دسته ابزار سفت استفاده کرده و فورکیشن مزیال مولر بالا را از مسیر پالاتال معاینه نمایید.',
+        relatedStepIds: ['perio-furc-step-2', 'perio-furc-step-3'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'perio-furc-ev-1',
+        title: 'دقت دسترسی نیبرز و صحت طبقه‌بندی فورکیشن و لقی',
+        acceptanceThreshold: 'انتخاب زاویه صحیح نیبرز، تفکیک ۳ ورودی مولر بالا و سنجش بی‌نقص لقی با دو دسته فلزی.',
+        rejectionCriteria: 'استفاده از انگشتان برای لقی، یا خطای بیش از یک درجه در چارت فورکیشن.',
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'perio-furc-del-1',
+        title: 'چارت کامل درجات فورکیشن (گیلیکمن/هامپ) و لقی تایپودونت پریودنتال',
+        description: 'تحویل برگه چارت تکمیل‌شده همراه با نمایش عملی تست نیبرز به استاد.',
+        requiredCount: 1,
+        criteria: ['ثبت سه ورودی مولر بالا', 'کاربرد صحیح دو دسته فلزی', 'صحت درجات ثبت‌شده'],
+        isMandatory: true,
+        relatedStepIds: ['perio-furc-step-1', 'perio-furc-step-2', 'perio-furc-step-3'],
+      },
+    ],
+    keywords: ['پروب نیبرز', 'Nabers', 'فورکیشن', 'لقی دندان', 'گیلیکمن', 'هامپ'],
+    images: ['img-p4-perio-furcation-mobility-chart'],
+    referenceIds: ['ref-carranza-13e'],
+    relatedTaskIds: ['perio-anatomy-charting', 'perio-calculus-detection-explorer', 'perio-subgingival-root-planing'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'perio-instrument-sharpening',
+    slug: 'periodontics-curette-and-scaler-sharpening-on-arkansas-stone',
+    categoryId: 'cat-periodontics',
+    titleFa: 'تیزکردن اصولی کورت‌های گریسی و اسکیلرها روی سنگ آرکانزاس (تکنیک ساعت، زاویه ۱۰۰–۱۱۰ و تست پلاستیک)',
+    titleEn: 'Periodontal Curette & Sickle Scaler Sharpening Using Arkansas Stone & Test Stick',
+    shortDescription:
+      'بازگرداندن زاویه داخلی استاندارد ۷۰–۸۰ درجه لبه برنده در کورت گریسی و اسکیلر داسی با سنگ روغنی/خشک آرکانزاس (ساعت ۱۲ به ساعت ۱ یا ۱۱)، حفظ انحنای نوک گرد کورت و ارزیابی تیزی با میله آکریلی آزمایشی (Plastic Test Stick).',
+    fullIntroduction:
+      'کار با اسکیلر یا کورت کند به جای برداشت تمیز جرم فقط سطح جرم را صیقل می‌دهد (Burnishing Calculus)، نیروی انگشت اپراتور را چندین برابر کرده و خطر لغزش خطرناک ابزار داخل بافت نرم را بالا می‌برد. تیزکردن صحیح با حفظ فرم اصلی تیغه (نه باریک‌کردن افراطی) رکن ماندگاری ابزارهای پریودنتال است.',
+    educationalRelevance:
+      'اگر کورت گریسی با زاویه نادرست نسبت به شفت پایینی تیز شود، زاویه ۷۰ درجه ذاتی تیغه از بین رفته یا نوک گرد کورت تبدیل به یک خنجر تیز می‌شود که کف پاکت را سوراخ می‌کند.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۷۵ دقیقه',
+    modelRequirement: 'ایستگاه تیزکردن ابزار شامل کورت‌های گریسی (#11/12 و #13/14)، اسکیلر داسی، سنگ آرکانزاس و میله تست پلاستیکی',
+    toothSpecification: 'بدون مداخله روی دندان؛ تمرکز بر بازسازی لبه برنده ابزارهای دستی پریودنتال',
+    learningObjectives: [
+      'ارزیابی اولیۀ تیزی با نور بازتابی (Glare Test: لبه تیز خط نور بازتاب نمی‌دهد) و میله تست آکریلی (صدای پینگ/تراش بدون لغزش)',
+      'برقراری زاویه استاندارد ۱۰۰ تا ۱۱۰ درجه میان سنگ و سطح بالایی تیغه (Face) برای کورت یونیورسال/اسکیلر و انطباق شیب ۷۰ درجه برای کورت گریسی',
+      'اجرای حرکات کوتاه بالا-به-پایین سنگ با انتهای ضربه رو به پایین (Downstroke Finish) برای جلوگیری از ایجاد پلیسه (Wire Edge)',
+      'گردکردن انتهای تیغه (Toe Rounding) در کورت گریسی تا شکل نیم‌دایره‌ای ایمن حفظ شود',
+    ],
+    prerequisites: ['perio-hand-scaling-curettes'],
+    requiredInstruments: ['سنگ آرکانزاس تخت یا گوهی (یا سرامیکی/هندی)، کورت گریسی (#11/12 و #13/14)، اسکیلر داسی، میله تست آکریلی (Plastic Test Stick)'],
+    requiredMaterials: ['روغن روانکار سنگ (یا آب طبق دستور سنگ) و دستمال بدون پرز، لوپ/عینک محافظ'],
+    instrumentIds: ['inst-arkansas-sharpening-stone', 'inst-gracey-area-curettes', 'inst-sickle-curette'],
+    materialIds: ['mat-typodont-resin-teeth'],
+    preparation: [
+      'آغشته‌کردن سطح سنگ آرکانزاس طبیعی به ۲ قطره روغن سبک (در صورت عدم استفاده از سنگ خشک سرامیکی).',
+      'تست ابزار پیش از کار زیر چراغ پرنور: خط سفید براق روی لبه تیغه نشانه کندبودن است.',
+    ],
+    sections: [
+      {
+        id: 'perio-shp-sec-1',
+        titleFa: 'منطق زاویه ۱۰۰–۱۱۰ درجه سنگ با Face در تکنیک ساعت',
+        titleEn: 'Clock-Position Technique (12 to 1 / 11) & 100–110° Angle',
+        content:
+          'وقتی سطح رویی تیغه (Face) به موازات میز و در جهت ساعت ۱۲ تراز می‌شود (۹۰ درجه روی صفحه میز)، قراردادن سنگ عمود بر میز زاویه ۹۰ درجه ایجاد می‌کند و زاویه دادن به بالای سنگ به میزان ۱۵ تا ۲۰ درجه به بیرون (ساعت ۱ برای سمت راست یا ۱۱ برای سمت چپ) زاویه داخلی دقیق ۷۰ تا ۸۰ درجه بین Face و Lateral Surface می‌سازد.',
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'perio-shp-step-1',
+        order: 1,
+        titleFa: 'تنظیم ساعت ۱۲ سطح رویی (Face) کورت گریسی بر اساس لبه برنده فعال',
+        titleEn: 'Blade Orientation for Area-Specific Gracey Curettes',
+        explanation:
+          'در کورت گریسی که دارای یک لبه برنده پایینی (Lower Cutting Edge) است، دسته را طوری بچرخانید که لبه پایینی در پایین و سطح رویی تیغه با زاویه ۷۰ درجه خود کاملاً افقی (ساعت ۱۲ روی میز) دیده شود؛ سپس از پاشنه تیغه به سمت نوک با زاویه ۱۰۰–۱۱۰ درجه سنگ را حرکت دهید.',
+        substeps: [
+          'نگه‌داشتن سنگ روی لبه جانبی به گونه‌ای که لبه برنده زیر زاویه درست بماند.',
+          'انجام ۳ تا ۵ ضربه بالا و پایین کوتاه و اتمام حتماً با حرکت رو به پایین (Downstroke).',
+        ],
+        importantNotes: ['در کورت گریسی هرگز لبه بالایی (غیرفعال) را تیز نکنید و شیب ذاتی تیغه را به ۹۰ درجه تغییر ندهید.'],
+        qualityChecks: ['زاویه ۷۰ درجه بین سطح رویی و دیواره جانبی بدون تغییر فرم حفظ شده است.'],
+        imageIds: ['img-p4-perio-gracey-areas-sharpening'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+      {
+        id: 'perio-shp-step-2',
+        order: 2,
+        titleFa: 'گردسازی بخش نوک (Toe) در کورت‌ها و تیزکردن دو لبه اسکیلر داسی',
+        titleEn: 'Rounding the Curette Toe & Bilateral Sickle Sharpening',
+        explanation:
+          'در کورت، هنگام رسیدن ضربه سنگ به یک‌سوم انتهایی تیغه، سنگ را به آرامی به دور قوس نوک (Toe) بچرخانید تا گردی ایمن آن حفظ شود؛ سپس در اسکیلر داسی هر دو دیواره جانبی را در زاویه ۱۰۰–۱۱۰ درجه تیز کنید.',
+        substeps: [
+          'در اسکیلر، تیزکردن هر دو لبه راست (ساعت ۱) و چپ (ساعت ۱۱).',
+          'نگاه زیر نور مستقیم برای بررسی ناپدید شدن خط بازتاب سفید (No Glare Line).',
+        ],
+        importantNotes: ['رهایی کامل از حرکت در امتداد قوس انتهایی کورت باعث تشکیل گوشه تیز در نوک و برش بافت لثه می‌شود.'],
+        qualityChecks: ['در تست نوری هیچ خط سفید بازتابی در تمام طول لبه برنده دیده نمی‌شود و نوک کورت گرد است.'],
+        imageIds: ['img-p4-perio-gracey-areas-sharpening'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+      {
+        id: 'perio-shp-step-3',
+        order: 3,
+        titleFa: 'آزمون تیزی روی میله آکریلی آزمایشی (Plastic Test Stick) و پاکسازی ابزار',
+        titleEn: 'Plastic Test Stick Bite Evaluation & Instrument Cleaning',
+        explanation:
+          'لبه تیزشده را با زاویه ۷۰ درجه روی میله پلاستیکی-آکریلی قرار دهید و یک فشار ملایم رو به پایین وارد کنید؛ ابزار تیز بدون سر خوردن در پلاستیک گیر کرده و با حرکت برش براده نازکی برمی‌دارد و صدای تیک (Ping) می‌دهد.',
+        substeps: [
+          'آزمایش هر سه ناحیه لبه برنده (پاشنه، میانه، یک‌سوم نوک).',
+          'شستشوی کامل روغن یا براده فلز از روی سنگ و ابزار پیش از بسته‌بندی اتوکلاو.',
+        ],
+        importantNotes: ['پاک‌نکردن براده‌های ریز روغن و فلز از لبه کورت پیش از ورود به کار با مدل، سطح ریشه را سیاه و آلوده می‌کند.'],
+        qualityChecks: ['میله تست بدون لغزش تراش برمی‌دارد و نوک کورت بدون تیزی خنجری است.'],
+        imageIds: ['img-p4-perio-gracey-areas-sharpening'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    clinicalLabNotes: ['در کلینیک، استفاده از سنگ‌های استریل‌پذیر پیش از یا بین جلسات نیازمند رعایت کامل زنجیره استریلیزاسیون است.'],
+    checkpoints: [
+      {
+        id: 'perio-shp-cp-1',
+        title: 'ناپدیدشدن خط بازتاب نور (Glare) و تراش‌برداری فوری از میله تست',
+        description: 'هر دو لبه اسکیلر و کورت‌های گریسی با زاویه درست تیز شده و تست پلاستیک را با موفقیت گذرانده‌اند.',
+        relatedStepIds: ['perio-shp-step-1', 'perio-shp-step-2', 'perio-shp-step-3'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'perio-shp-mk-1',
+        title: 'اتمام حرکت سنگ به سمت بالا (Upstroke Finish) یا ایجاد نوک نیزه‌ای در کورت',
+        cause: 'بالا-پایین کردن سریع سنگ بدون کنترل حرکت آخر و نچرخاندن سنگ دور قوس Toe.',
+        whyItMatters: 'باعث تشکیل پلیسه دندانه-اره‌ای (Wire Edge) در لبه که ریشه را می‌خراشد، یا تیزشدن خطرناک نوک کورت می‌شود.',
+        prevention: 'ضربه آخر همیشه رو به پایین (به سمت پشت تیغه) باشد و حول قوس نوک کورت بچرخید.',
+        relatedStepIds: ['perio-shp-step-1', 'perio-shp-step-2'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'perio-shp-ev-1',
+        title: 'زاویه صحیح تیزشدن، تست میله پلاستیکی و حفظ آناتومی تیغه',
+        acceptanceThreshold: 'فقدان خط سفید بازتاب نور، گیر فوری روی میله تست پلاستیک و گردبودن نوک و پشت کورت.',
+        rejectionCriteria: 'ایجاد پلیسه، پهن یا کج‌شدن شکل تیغه، یا نوک نیزه‌ای‌شدن کورت.',
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'perio-shp-del-1',
+        title: 'ست ابزار تیزشده (۱ اسکیلر داسی و ۲ کورت گریسی) همراه با نمایش تست آکریلی',
+        description: 'تحویل ابزارها در محیط کار همراه با برش آزمایشی روی میله تست زیر نظر استاد.',
+        requiredCount: 1,
+        criteria: ['تیزی یکنواخت از پاشنه تا نوک', 'نداشتن خط انعکاس نور', 'حفظ قوس گرد Toe'],
+        isMandatory: true,
+        relatedStepIds: ['perio-shp-step-1', 'perio-shp-step-2', 'perio-shp-step-3'],
+      },
+    ],
+    keywords: ['تیزکردن کورت', 'سنگ آرکانزاس', 'کورت گریسی', 'زاویه ۱۱۰', 'تست پلاستیک', 'Wire Edge'],
+    images: ['img-p4-perio-gracey-areas-sharpening'],
+    referenceIds: ['ref-carranza-13e'],
+    relatedTaskIds: ['perio-hand-scaling-curettes', 'perio-subgingival-root-planing', 'perio-ultrasonic-maintenance'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'perio-subgingival-root-planing',
+    slug: 'periodontics-subgingival-scaling-and-root-planing-with-gracey-curettes',
+    categoryId: 'cat-periodontics',
+    titleFa: 'جرم‌گیری زیرلثه‌ای و تسطیح سطح ریشه (Root Planing) با ست کورت‌های اختصاصی ناحیه (Gracey 1/2, 11/12, 13/14)',
+    titleEn: 'Area-Specific Subgingival Scaling & Root Planing with Gracey Curettes',
+    shortDescription:
+      'استفاده هدفمند از کورت‌های اختصاصی ناحیه (۵/۶ و ۱/۲ برای قدام، ۷/۸ برای سطوح باکال/لینگوال خلفی، ۱۱/۱۲ برای سطوح مزیال خلفی، ۱۳/۱۴ برای سطوح دیستال خلفی)، تنظیم زاویه بسته ورود و زاویه کار ۷۰ درجه و اجرای ضربات جرم‌گیری و تسطیح.',
+    fullIntroduction:
+      'پاکسازی پاکت‌های عمیق زیرلثه‌ای نیازمند ابزارهایی است که انحنای شفت آن‌ها با دسترسی دشوار سطوح مزیال و دیستال مولرها سازگار باشد. برخلاف کورت یونیورسال، کورت گریسی فقط یک لبه برنده فعال دارد که با زاویه ۶۰-۷۰ درجه خود به طور خودکار هنگام موازی‌کردن شفت پایینی (Terminal Shank) با سطح دندان در موقعیت کاری ایده‌آل قرار می‌گیرد.',
+    educationalRelevance:
+      'شناخت فرق بین لبه بالایی و پایینی کورت گریسی و تبدیل صحیح از ضربه محکم جرم‌گیری (Scaling Stroke) به ضربه سبک و طولانی تسطیح ریشه (Root Planing Stroke) از آسیب به بافت لثه و شیاردار شدن سمنتوم جلوگیری می‌کند.',
+    difficulty: 'advanced',
+    estimatedDuration: '۹۰ دقیقه',
+    modelRequirement: 'تایپودونت پریودنتال دارای پاکت‌های ۴ تا ۶ میلی‌متری و جرم شبیه‌سازی‌شده زیرلثه‌ای روی مولرها و پرمولرها',
+    toothSpecification: 'چهار کوادرانت مدل پریودنتال (تمرکز بر سطوح مزیال و دیستال مولر #16 و #46)',
+    learningObjectives: [
+      'انتخاب دقیق شماره گریسی و تشخیص لبه پایینی فعال با تست نوری (لبه نزدیک‌تر به زمین وقتی شفت پایینی عمودی است)',
+      'ورود غیرتهاجمی زیرلثه‌ای با زاویه صفر درجه بسته (Closed Face-to-Tooth Angle) تا رسیدن به کف پاکت زیر جرم',
+      'بازکردن تیغه به زاویه کاری ۴۵ تا ۹۰ درجه (بهینه ۷۰ درجه) و اعمال فشار جانبی کنترل‌شده در حرکت کششی کرونالی',
+      'اجرای متناوب ضربات کوتاه و قوی Scaling برای کندن توده‌های جرم و ضربات بلندتر و سبک Root Planing در جهات متقاطع برای صیقل سطح ریشه',
+    ],
+    prerequisites: ['perio-hand-scaling-curettes', 'perio-instrument-sharpening', 'perio-calculus-detection-explorer'],
+    requiredInstruments: ['ست کامل کورت‌های گریسی (#1/2 یا #5/6، #7/8، #11/12، #13/14)، اکسپلورر ODU 11/12 و آینه'],
+    requiredMaterials: ['تایپودونت پریودنتال با لثه نرم و جرم زیرلثه‌ای مصنوعی، گاز تمیز'],
+    instrumentIds: ['inst-gracey-area-curettes', 'inst-explorer', 'inst-dental-mirror'],
+    materialIds: ['mat-typodont-resin-teeth'],
+    preparation: [
+      'چک تیزی کورت‌های گریسی پیش از شروع کار روی مدل.',
+      'تنظیم ارگونومیک ساعت کار برای کوادرانت هدف و تکیه‌گاه انگشتی محکم داخل‌دهانی.',
+    ],
+    sections: [
+      {
+        id: 'perio-rp-sec-1',
+        titleFa: 'منطق لبه پایینی و موازی‌بودن شفت در کورت گریسی',
+        titleEn: 'Lower Cutting Edge & Terminal Shank Parallelism',
+        content:
+          'در کورت گریسی، اگر شفت پایینی (Terminal Shank) را دقیقاً موازی با سطح دندانی که قصد جرم‌گیری آن را دارید بگیرید، لبه‌ای که در موقعیت پایین‌تر و چسبیده به سطح دندان قرار دارد خودکار در زاویه ۷۰ درجه فعال است؛ اگر لبه رو به شما در شیار لثه باشد، سر مخالف ابزار انتخابی درست است.',
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'perio-rp-step-1',
+        order: 1,
+        titleFa: 'کاربرد کورت #11/12 روی سطوح مزیال خلفی و #13/14 روی سطوح دیستال خلفی',
+        titleEn: 'Mesial (#11/12) & Distal (#13/14) Posterior Adaptation',
+        explanation:
+          'شفت پایینی گریسی #11/12 را موازی سطح مزیال مولر بنشانید، با زاویه صفر وارد زیر جرم شوید، در کف پاکت زاویه را به حدود ۷۰ درجه باز کرده و با فشار جانبی تکیه‌گاه‌محور (Wrist-Forearm Motion) جرم را از زیر با ضربات کوتاه رو به بالا جدا کنید؛ همین روند را با زاویه دوگانه #13/14 در سطح دیستال اجرا نمایید.',
+        substeps: [
+          'غلتاندن دسته ابزار هنگام ورود به خط زاویه مزیوباکال/مزیولینگوال تا ۱–۲ م‌م انتهایی تیغه همواره مماس دندان بماند.',
+          'پاک‌کردن جرم روی گاز بدون پخش‌کردن مجدد داخل شیار.',
+        ],
+        importantNotes: ['در سطح دیستال مولر با کورت #13/14، استفاده از تکیه‌گاه تقویتی یا آن سوی قوس دقت حرکت عمودی را بسیار افزایش می‌دهد.'],
+        qualityChecks: ['شفت پایینی کاملاً موازی سطح هدف است و هیچ شکافی بین لثه مصنوعی و پشت تیغه ایجاد نشده است.'],
+        imageIds: ['img-p4-perio-gracey-areas-sharpening', 'img-perio-angulation-svg'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+      {
+        id: 'perio-rp-step-2',
+        order: 2,
+        titleFa: 'پاکسازی سطوح قدامی (#1/2 یا #5/6) و باکال/لینگوال (#7/8)',
+        titleEn: 'Anterior & Buccal/Lingual Gracey Instrumentation',
+        explanation:
+          'با گریسی #1/2 روی دندان‌های قدامی و #7/8 روی باکال و لینگوال خلفی با حرکات متقاطع عمودی، مورب و افقی (Cross-hatching) کل توده‌های جرم را پاکسازی کنید.',
+        substeps: [
+          'حفظ تماس مداوم تکیه‌گاه انگشتی در طول ضربه بدون کشیدن صرف با انگشتان.',
+          'اجتناب از حرکت ناگهانی به داخل فضای بین‌دندانی که لثه بین‌دندانی را پاره کند.',
+        ],
+        importantNotes: ['حرکت قدرت واقعی جرم‌گیری باید از مچ و ساعد به عنوان یک واحد صلب حول تکیه‌گاه (Wrist-Arm Activation) ایجاد شود نه فقط خم‌کردن انگشتان.'],
+        qualityChecks: ['سطوح قدامی و باکولینگوال از توده رنگی جرم پاک شده‌اند.'],
+        imageIds: ['img-perio-angulation-svg'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+      {
+        id: 'perio-rp-step-3',
+        order: 3,
+        titleFa: 'اجرای ضربات تسطیح ریشه (Root Planing) و آزمون نهایی با اکسپلورر ODU 11/12',
+        titleEn: 'Root Planing Finishing Strokes & Explorer Re-evaluation',
+        explanation:
+          'پس از برداشت کل توده‌های درشت، با فشار سبک‌تر و ضربات بلندتر هم‌پوشان (شبیه تراشیدن ریز صابون)، کل ریشه زیرلثه‌ای را صیقل دهید و سپس با اکسپلورر ۱/۱۲ از تمام ۳۶۰ درجه زیرلثه‌ای عبور کرده و صافی شیشه‌ای سطح ریشه را تایید نمایید.',
+        substeps: [
+          'شستشوی ذرات از داخل پاکت با سرنگ آب یا هوا-آب.',
+          'تست نبود لبه جرم جا مانده زیر خط تماس مزیال و دیستال و زوایای خطی.',
+        ],
+        importantNotes: ['برداشتن بیش از حد سطح سالم رزین یا عاج مدل با فشار سنگین ایجاد گودی (Grooving / Gouging) می‌کند؛ پس از تمیزی کامل رها کنید.'],
+        qualityChecks: ['اکسپلورر ۱/۱۲ بر تمام سطوح ریشه بدون حس زبری یا گیر حرکت می‌کند و لثه مصنوعی مدل سالم است.'],
+        imageIds: ['img-p4-perio-gracey-areas-sharpening', 'img-p4-inst-explorer-perio-probe-pair'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    clinicalLabNotes: ['در شبیه‌سازی تایپودونت توجه به سلامت لثه لاستیکی معادل حفاظت از بافت نرم اپیتلیوم جانکشنال در محیط واقعی است.'],
+    checkpoints: [
+      {
+        id: 'perio-rp-cp-1',
+        title: 'حذف ۱۰۰٪ جرم زیرلثه‌ای مدل در آزمون ODU 11/12 و سلامت لثه مصنوعی',
+        description: 'هر چهار گروه دندانی با شماره صحیح گریسی پاک و صیقل داده شده‌اند و لثه مدل آسیب ندیده است.',
+        relatedStepIds: ['perio-rp-step-1', 'perio-rp-step-2', 'perio-rp-step-3'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'perio-rp-mk-1',
+        title: 'کاربرد سر اشتباه گریسی (بریدن لثه با لبه برنده به سمت بافت) یا عدم رسیدن به کف جرم',
+        cause: 'انتخاب بدون بررسی موازی‌بودن شفت یا حرکت فقط روی قسمت تاجی جرم (Burnishing).',
+        whyItMatters: 'موجب آسیب بافتی و باقی‌ماندن جرم در قعر پاکت و تداوم التهاب می‌شود.',
+        prevention: 'همیشه ابتدا شفت پایینی را موازی با سطح دندان تراز کنید تا سر درست ابزار قطعی شود.',
+        relatedStepIds: ['perio-rp-step-1'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'perio-rp-ev-1',
+        title: 'تطبیق ابزار، ارگونومی، پاکی زیرلثه‌ای و نبود آسیب لثه یا خراش عمیق ریشه',
+        acceptanceThreshold: 'پاکسازی کامل جرم زیرلثه‌ای تاییدشده با اکسپلورر و بدون برش در لثه مدل.',
+        rejectionCriteria: 'برجای‌ماندن جرم مشخص در لاین‌انگل یا زیر کانتاکت، یا خراشیدگی پله‌دار روی ریشه.',
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'perio-rp-del-1',
+        title: 'تایپودونت پریودنتال جرم‌گیری و روت‌پلنینگ‌شده در کوادرانت مشخص',
+        description: 'تحویل مدل تایپودونت جهت تست لمسی با اکسپلورر ۱/۱۲ و بازبینی زیر لثه توسط استاد.',
+        requiredCount: 1,
+        criteria: ['نبود جرم زیرلثه‌ای باقی‌مانده', 'سلامت کامل لثه مدل', 'عدم خط‌افتادگی عمیق روی ریشه‌ها'],
+        isMandatory: true,
+        relatedStepIds: ['perio-rp-step-1', 'perio-rp-step-2', 'perio-rp-step-3'],
+      },
+    ],
+    keywords: ['روت پلنینگ', 'Root Planing', 'کورت گریسی', 'Gracey', 'جرم گیری زیرلثه ای', 'زاویه کار'],
+    images: ['img-p4-perio-gracey-areas-sharpening', 'img-perio-angulation-svg', 'img-p4-inst-explorer-perio-probe-pair'],
+    referenceIds: ['ref-carranza-13e'],
+    relatedTaskIds: ['perio-hand-scaling-curettes', 'perio-instrument-sharpening', 'perio-calculus-detection-explorer'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'perio-plaque-index-oral-hygiene',
+    slug: 'periodontics-plaque-index-disclosing-and-bass-brushing-instruction',
+    categoryId: 'cat-periodontics',
+    titleFa: 'شاخص پلاک اولیری (O’Leary Plaque Index)، رنگ‌آمیزی آشکارساز و آموزش عملی تکنیک مسواک‌زدن مودیفاید باس و نخ',
+    titleEn: 'O’Leary Plaque Control Record, Disclosing Agent & Modified Bass / Flossing Simulation',
+    shortDescription:
+      'رنگ‌آمیزی پلاک مصنوعی با ماده آشکارساز (Disclosing) روی تایپودونت، محاسبه دقیق درصد شاخص O’Leary در چهار سطح هر دندان، و اجرای عملی نمایش تکنیک مسواک‌زدن مودیفاید باس (زاویه ۴۵ درجه در شیار لثه)، نخ دندان C-Shaped و مسواک بین‌دندانی روی مدل ماکت.',
+    fullIntroduction:
+      'کنترل پلاک میکروبی (Biofilm Control) اساس پیشگیری و موفقیت درازمدت هر درمان پریودنتال و ترمیمی است. دانشجو باید بتواند نه تنها شاخص کنترل پلاک را با فرمول استاندارد عددی پایش کند، بلکه به درستی تکنیک حرکتی زاویه ۴۵ درجه مسواک در شیار لثه را بدون سایش لثه نمایش دهد.',
+    educationalRelevance:
+      'آگاهی از خطای شایع «حرکت افقی شدید Scrubbing» که منجر به سایش سرویکال و تحلیل لثه می‌شود و آموزش شکل C-Shaped نخ دندان در امبراژورها بخش الزامی بخش پریودانتیکس پره‌کلینیک است.',
+    difficulty: 'introductory',
+    estimatedDuration: '۶۰ دقیقه',
+    modelRequirement: 'ماکت بزرگ یا تایپودونت با پلاک شبیه‌سازی‌شده (موم رنگی یا رنگ پلاک)، محلول/قرص آشکارساز، مسواک نرم استاندارد و نخ دندان',
+    toothSpecification: 'قوس کامل دندانی ماکت یا تایپودونت (۲۸ یا ۳۲ دندان)',
+    learningObjectives: [
+      'رنگ‌آمیزی سطوح مدل با محلول یا قرص آشکارساز و تشخیص ۴ سطح ہر دندان (مزیال، دیستال، فاشیال، لینگوال)',
+      'محاسبه دقیق درصد شاخص O’Leary: (تعداد سطوح دارای پلاک ÷ تعداد کل سطوح دندانی × ۴) × ۱۰۰',
+      'اجرای عملی مسواک‌زدن تکنیک Modified Bass با زاویه ۴۵ درجه به سمت آپیکال داخل شیار لثه، لرزش ملایم افقی و حرکت جارویی رو به تاج',
+      'اجرای تکنیک نخ دندان C-Shaped در عبور از کانتاکت تا قاعده شیار لثه و انتخاب سایز مسواک بین‌دندانی (Interdental Brush)',
+    ],
+    prerequisites: ['perio-anatomy-charting'],
+    requiredInstruments: ['آینه دهانی، پروب یا سوند برای بررسی لبه پلاک، ماکت بزرگ آموزشی دندان و مسواک'],
+    requiredMaterials: ['محلول آشکارساز پلاک (Disclosing Solution)، مسواک سرصاف نرم، نخ دندان و مسواک بین‌دندانی، گوش‌پاک‌کن'],
+    instrumentIds: ['inst-dental-mirror', 'inst-periodontal-probe'],
+    materialIds: ['mat-prophy-paste-disclosing', 'mat-typodont-resin-teeth'],
+    preparation: [
+      'اعمال لایه پلاک شبیه‌سازی‌شده یا استفاده از رنگ آشکارساز طبق دستور تمرین روی تایپودونت.',
+      'شمارش دقیق دندان‌های موجود در قوس مدل (مثلاً ۲۸ دندان = ۱۱۲ سطح قابل نمره‌دهی).',
+    ],
+    sections: [
+      {
+        id: 'perio-oh-sec-1',
+        titleFa: 'منطق فرمول O’Leary Plaque Record',
+        titleEn: 'O’Leary Plaque Control Record Calculation',
+        content:
+          'در شاخص اولیری، هر دندان تنها دارای ۴ سطح بررسی (مزیال، دیستال، باکال، لینگوال) بدون سطح اکلوزال است و پاسخ در هر سطح باینری (وجود پلاک در ناحیه خط لثه = ۱، نبود = ۰) ثبت می‌شود؛ هدف استاندارد دستیابی به شاخص کمتر از ۱۰٪ یا ۱۵٪ در پایان برنامه بهداشت دهان است.',
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'perio-oh-step-1',
+        order: 1,
+        titleFa: 'آشکارسازی پلاک و ثبت کامل فرم O’Leary با محاسبه درصد نهایی',
+        titleEn: 'Disclosing & O’Leary Index Charting and Calculation',
+        explanation:
+          'ماده آشکارساز را با گوش‌پاک‌کن روی طوق تمام دندان‌های مدل بمالید، به آرامی شستشو دهید و در چارت ۶ سطح یا ۴ سطح اولیری تمام سطوح دارای رنگ ماندگار در مجاورت لثه را قرمز کرده و درصد شاخص پلاک کل دهان را محاسبه کنید.',
+        substeps: [
+          'کسر دندان‌های غایب از مخرج کل (تعداد دندان‌های موجود × ۴).',
+          'تعیین سطوح با بیشترین تجمع پلاک (اغلب سطوح لینگوال مولر پایین و دیستال آخرین مولرها).',
+        ],
+        importantNotes: ['وجود رنگ در کل شیار اکلوزال جزو چهار سطح امتیازی اولیری محسوب نمی‌شود؛ تمرکز بر یک‌سوم لثه‌ای سطوح محوری است.'],
+        qualityChecks: ['تمام دندان‌های موجود شمارش شده، فرمول بدون خطای محاسبه حل شده و نقاط مشکل‌دار لیست شده‌اند.'],
+        imageIds: ['img-perio-anatomy-svg'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+      {
+        id: 'perio-oh-step-2',
+        order: 2,
+        titleFa: 'اجرای عملی تکنیک Modified Bass روی تمام سطوح تایپودونت تا حذف کامل رنگ پلاک',
+        titleEn: 'Modified Bass Brushing Execution & Plaque Removal Check',
+        explanation:
+          'موهای مسواک نرم را با زاویه ۴۵ درجه نسبت به محور طولی دندان رو به خط لثه و شیار (Sulcus) قرار دهید؛ حدود ۱۰ حرکت لرزشی کوتاه درجا (بدون کندن موها از جای خود) انجام داده و سپس سر مسواک را به سمت سطح جونده بچرخانید (Roll Sweep)؛ در سطوح لینگوال قدامی دسته مسواک را عمودی بگیرید.',
+        substeps: [
+          'پرهیز از کشیدن افقی سریع و خشن مسواک بین چند دندان.',
+          'تکرار منظم در تمام سکستانت‌ها تا پاک‌شدن کامل رنگ آشکارساز از لثه و باکال/لینگوال.',
+        ],
+        importantNotes: ['در سطوح لینگوال انسیزورهای بالا و پایین، قرارگیری افقی سر مسواک ممکن نیست و حتماً باید از پاشنه سر مسواک به صورت عمودی استفاده کرد.'],
+        qualityChecks: ['سطوح باکال و لینگوال به طور کامل عاری از رنگ آشکارساز شده‌اند.'],
+        imageIds: ['img-perio-anatomy-svg'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+      {
+        id: 'perio-oh-step-3',
+        order: 3,
+        titleFa: 'تکمیل پاکسازی بین‌دندانی با تکنیک نخ C-Shaped و ثبت شاخص کنترل مجدد',
+        titleEn: 'C-Shaped Flossing, Interdental Brush Fit & Post-Hygiene Score',
+        explanation:
+          'پس از مسواک، نخ دندان را با حرکت اره‌ای ملایم از نقطه کانتاکت عبور داده و دور یکی از دندان‌ها به شکل حرف C بپیچید و ۲-۳ بار تا زیر لبه لثه بالا و پایین بکشید، سپس سمت دندان مجاور را پاک کنید؛ برای امبراژورهای باز از مسواک بین‌دندانی هم‌اندازه استفاده و شاخص اولیری ثانویه را ثبت کنید.',
+        substeps: [
+          'پرهیز از ضربه‌زدن مستقیم نخ به لثه بین‌دندانی (Snapping).',
+          'ثبت شاخص O’Leary دوم و مقایسه درصد کاهش پلاک.',
+        ],
+        importantNotes: ['اگر از مسواک بین‌دندانی بسیار کوچک استفاده شود پاکسازی ناقص است و اگر بیش‌ازحد بزرگ باشد سیم مرکزی به سطح ریشه می‌خورد؛ اندازه باید با مقاومت بسیار ملایم پرکننده امبراژور باشد.'],
+        qualityChecks: ['شاخص ثانویه پلاک در سطوح پروگزیمال و کل قوس به زیر ۱۰٪ رسیده است.'],
+        imageIds: ['img-perio-anatomy-svg'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    clinicalLabNotes: ['برنامه آموزش بهداشت واقعی شامل نقش‌آفرینی ارتباط موثر و انگیزشی با بیمار در کنار نمایش عملی روی آینه است.'],
+    checkpoints: [
+      {
+        id: 'perio-oh-cp-1',
+        title: 'صحت محاسبه شاخص اولیری و نمایش استاندارد Modified Bass و C-Shaped Floss',
+        description: 'محاسبه قبل و بعد درست بوده و تمام رنگ پلاک بدون حرکت افقی خشن پاک شده است.',
+        relatedStepIds: ['perio-oh-step-1', 'perio-oh-step-2', 'perio-oh-step-3'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'perio-oh-mk-1',
+        title: 'ضربه‌زدن نخ دندان به لثه یا گرفتن مسواک با زاویه ۹۰ درجه و کشیدن افقی',
+        cause: 'عجله و عدم تسلط بر تکیه‌گاه انگشتی با نخ و زاویه‌دهی ۴۵ درجه.',
+        whyItMatters: 'موجب زخم لثه بین‌دندانی و تحلیل لثه و سایش سرویکال شده و پلاک شیار لثه‌ای پاک نمی‌شود.',
+        prevention: 'فاصله دو انگشت روی نخ کمتر از ۲ سانتی‌متر باشد و با حرکت اره‌ای کنترل‌شده از کانتاکت عبور کند.',
+        relatedStepIds: ['perio-oh-step-2', 'perio-oh-step-3'],
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'perio-oh-ev-1',
+        title: 'دقت محاسبه شاخص پلاک و اجرای صحیح تکنیک‌های مسواک و نخ',
+        acceptanceThreshold: 'صحت فرمول ۱۰۰٪، زاویه ۴۵ درجه Modified Bass و حذف کامل پلاک زیر کانتاکت با نخ C-Shaped.',
+        rejectionCriteria: 'خطای فرمول (مثلاً شمارش سطح اکلوزال در اولیری) یا ضربه‌زدن مستقیم با نخ به پاپیلا.',
+        referenceIds: ['ref-carranza-13e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'perio-oh-del-1',
+        title: 'فرم محاسبه‌شده شاخص اولیری (قبل و بعد) به همراه نمایش عملی روی ماکت',
+        description: 'تحویل برگه چارت اولیری و نمایش تکنیک باس و نخ دندان برای استاد.',
+        requiredCount: 1,
+        criteria: ['فرمول و درصد دقیق', 'زاویه ۴۵ درجه صحیح مسواک', 'پاکسازی کامل بین‌دندانی'],
+        isMandatory: true,
+        relatedStepIds: ['perio-oh-step-1', 'perio-oh-step-2', 'perio-oh-step-3'],
+      },
+    ],
+    keywords: ['شاخص پلاک', 'اولیری', 'Modified Bass', 'نخ دندان', 'آشکارساز پلاک', 'مسواک بین دندانی'],
+    images: ['img-perio-anatomy-svg'],
+    referenceIds: ['ref-carranza-13e'],
+    relatedTaskIds: ['perio-anatomy-charting', 'perio-calculus-detection-explorer'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+];

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="FDI Two-Digit & Universal Tooth Numbering Chart (Permanent & Primary)">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; rx: 14; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.5; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="44" text-anchor="end" class="h1">نقشه سیستم شماره‌گذاری استاندارد جهانی FDI و معادل یونیورسال</text>
+  <text x="922" y="65" text-anchor="end" class="sub">FDI Two-Digit & Universal Tooth Numbering Chart (Permanent & Primary)</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+      <rect class="panel" x="28" y="96" width="904" height="420"/>
+      <line x1="480" y1="125" x2="480" y2="480" stroke="#0F2544" stroke-width="2" stroke-dasharray="6,4"/>
+      <line x1="60" y1="302" x2="900" y2="302" stroke="#0F2544" stroke-width="2" stroke-dasharray="6,4"/>
+      <text x="265" y="142" text-anchor="middle" class="lbl">ربع اول: ماگزیلای راست (Q1: ۱۸–۱۱)</text>
+      <text x="695" y="142" text-anchor="middle" class="lbl">ربع دوم: ماگزیلای چپ (Q2: ۲۱–۲۸)</text>
+      <text x="265" y="332" text-anchor="middle" class="lbl">ربع چهارم: مندیبل راست (Q4: ۴۸–۴۱)</text>
+      <text x="695" y="332" text-anchor="middle" class="lbl">ربع سوم: مندیبل چپ (Q3: ۳۱–۳۸)</text>
+
+      <rect x="65" y="165" width="390" height="52" rx="8" class="teal-soft"/>
+      <text x="260" y="196" text-anchor="middle" class="lbl" dir="ltr">FDI: 18 17 16 15 14 13 12 11  (Univ: 1–8)</text>
+      <rect x="505" y="165" width="390" height="52" rx="8" class="teal-soft"/>
+      <text x="700" y="196" text-anchor="middle" class="lbl" dir="ltr">FDI: 21 22 23 24 25 26 27 28  (Univ: 9–16)</text>
+
+      <rect x="125" y="232" width="330" height="44" rx="8" class="amber-soft"/>
+      <text x="290" y="259" text-anchor="middle" class="lbl-sm" dir="ltr">Primary Q5: 55 54 53 52 51 (A–E)</text>
+      <rect x="505" y="232" width="330" height="44" rx="8" class="amber-soft"/>
+      <text x="670" y="259" text-anchor="middle" class="lbl-sm" dir="ltr">Primary Q6: 61 62 63 64 65 (F–J)</text>
+
+      <rect x="125" y="352" width="330" height="44" rx="8" class="amber-soft"/>
+      <text x="290" y="379" text-anchor="middle" class="lbl-sm" dir="ltr">Primary Q8: 85 84 83 82 81 (T–P)</text>
+      <rect x="505" y="352" width="330" height="44" rx="8" class="amber-soft"/>
+      <text x="670" y="379" text-anchor="middle" class="lbl-sm" dir="ltr">Primary Q7: 71 72 73 74 75 (O–K)</text>
+
+      <rect x="65" y="412" width="390" height="52" rx="8" class="teal-soft"/>
+      <text x="260" y="443" text-anchor="middle" class="lbl" dir="ltr">FDI: 48 47 46 45 44 43 42 41  (Univ: 32–25)</text>
+      <rect x="505" y="412" width="390" height="52" rx="8" class="teal-soft"/>
+      <text x="700" y="443" text-anchor="middle" class="lbl" dir="ltr">FDI: 31 32 33 34 35 36 37 38  (Univ: 24–17)</text>
+    
+  <text x="480" y="544" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

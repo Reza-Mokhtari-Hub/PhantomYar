@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Sickle Scaler vs Curette Cross-Section & 70°–80° Working Angulation">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; rx: 14; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.5; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="44" text-anchor="end" class="h1">مقایسه مقطع اسکیلر داسی و کورت پریودنتال و زاویه کاری صحیح</text>
+  <text x="922" y="65" text-anchor="end" class="sub">Sickle Scaler vs Curette Cross-Section & 70°–80° Working Angulation</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+      <rect class="panel" x="28" y="96" width="440" height="420"/>
+      <text x="248" y="128" text-anchor="middle" class="lbl">مقایسه مقطع تیغه (Cross-Section)</text>
+      <polygon points="145,205 110,275 180,275" class="teal-soft"/>
+      <text x="145" y="305" text-anchor="middle" class="lbl">اسکیلر داسی (Sickle Scaler)</text>
+      <text x="145" y="327" text-anchor="middle" class="lbl-sm">مقطع مثلثی · نوک تیز · دو لبه برنده</text>
+      <text x="145" y="349" text-anchor="middle" class="lbl-sm" fill="#BE123C">فقط جرم‌گیری بالای لثه (Supragingival)</text>
+
+      <path d="M 305 235 A 35 35 0 0 0 375 235 Z" class="amber-soft"/>
+      <text x="340" y="305" text-anchor="middle" class="lbl">کورت (Universal / Gracey)</text>
+      <text x="340" y="327" text-anchor="middle" class="lbl-sm">مقطع نیم‌دایره · پشت و نوک مدور</text>
+      <text x="340" y="349" text-anchor="middle" class="lbl-sm" fill="#0D9488">قابل استفاده در زیر لثه (Subgingival)</text>
+
+      <rect x="55" y="385" width="386" height="95" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="248" y="412" text-anchor="middle" class="lbl-sm">کورت یونیورسال: وجه تیغه ۹۰° نسبت به شَنک انتهایی (۲ لبه برنده)</text>
+      <text x="248" y="438" text-anchor="middle" class="lbl-sm">کورت گریسی: وجه تیغه ۶۰–۷۰° نسبت به شَنک انتهایی (۱ لبه برنده پایینی)</text>
+      <text x="248" y="462" text-anchor="middle" class="en">Modified Pen Grasp · Intraoral Finger Fulcrum</text>
+
+      <rect class="panel" x="492" y="96" width="440" height="420"/>
+      <text x="712" y="128" text-anchor="middle" class="lbl">زاویه تیغه با سطح دندان (Blade-to-Tooth Angulation)</text>
+      <path d="M 650 185 L 650 410" stroke="#0F2544" stroke-width="6"/>
+      <path d="M 650 285 L 755 245" stroke="#0D9488" stroke-width="5"/>
+      <text x="765" y="245" text-anchor="start" class="lbl-sm">زاویه کار: ۷۰ تا ۸۰ درجه</text>
+      <text x="765" y="267" text-anchor="start" class="lbl-sm">۱–۲ میلی‌متر انتهایی لبه (Terminal 1–2mm)</text>
+      <text x="712" y="440" text-anchor="middle" class="lbl-sm">زاویه ورود زیرلثه‌ای: ۰ تا ۴۰ درجه (Insertion Angle)</text>
+      <text x="712" y="465" text-anchor="middle" class="lbl-sm">بیش از ۹۰ درجه باعث آسیب یا خراش دیواره ریشه می‌شود</text>
+    
+  <text x="480" y="544" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Sectional Matrix Band, Interproximal Wedge & Separation Ring">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; rx: 14; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.5; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="44" text-anchor="end" class="h1">اجزای سیستم ماتریکس سکشنال، وج آناتومیک و حلقه جداکننده</text>
+  <text x="922" y="65" text-anchor="end" class="sub">Sectional Matrix Band, Interproximal Wedge & Separation Ring</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+      <rect class="panel" x="28" y="96" width="904" height="420"/>
+      <path d="M 150 240 C 150 180, 340 180, 340 240 L 340 375 C 340 430, 150 430, 150 375 Z" class="enamel"/>
+      <path d="M 425 240 C 425 180, 620 180, 620 240 L 620 375 C 620 430, 425 430, 425 375 Z" class="enamel"/>
+      <rect x="255" y="215" width="85" height="145" class="teal-soft"/>
+      <path d="M 342 195 Q 368 305 342 385" stroke="#0F2544" stroke-width="4" fill="none"/>
+      <polygon points="352,365 415,345 415,395" class="amber-soft"/>
+      <path d="M 365 185 C 330 130, 435 130, 405 185" stroke="#0D9488" stroke-width="6" fill="none"/>
+      <circle cx="365" cy="210" r="11" fill="#0D9488"/>
+      <circle cx="405" cy="210" r="11" fill="#0D9488"/>
+      <text x="245" y="155" text-anchor="middle" class="lbl">دندان آماده شده (Prepared Class II)</text>
+      <text x="522" y="155" text-anchor="middle" class="lbl">دندان مجاور (Adjacent Tooth)</text>
+      <text x="765" y="195" text-anchor="middle" class="lbl">۱. حلقه جداکننده (Separation Ring)</text>
+      <text x="765" y="217" text-anchor="middle" class="lbl-sm">جبران ضخامت نوار و ایجاد نیروی جدایش ملایم</text>
+      <text x="765" y="275" text-anchor="middle" class="lbl">۲. نوار ماتریکس کانتور شده (Matrix Band)</text>
+      <text x="765" y="297" text-anchor="middle" class="lbl-sm">برقراری کانتور مزیال/دیستال و نقطه تماس</text>
+      <text x="765" y="365" text-anchor="middle" class="lbl">۳. وج چوبی/پلاستیکی (Anatomical Wedge)</text>
+      <text x="765" y="387" text-anchor="middle" class="lbl-sm">تطابق دقیق لبه جینجیوال و جلوگیری از اورهنگ</text>
+      <line x1="645" y1="190" x2="415" y2="165" class="arrow"/>
+      <line x1="645" y1="270" x2="352" y2="270" class="arrow"/>
+      <line x1="645" y1="360" x2="420" y2="370" class="arrow"/>
+    
+  <text x="480" y="544" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

@@ -1,0 +1,1436 @@
+import type { PracticalTask } from '@/src/types/content';
+
+/**
+ * Phase 4 Expansion — Practical phantom exercises:
+ * - 09. Orthodontics (ارتودنسی): 5 new exercises (total 8 in category)
+ * - 10. Oral Radiology (رادیولوژی دهان): 5 new exercises (total 8 in category)
+ */
+export const TASKS_ORTHO_RAD_P4: PracticalTask[] = [
+  // =========================================================================
+  // 09. ORTHODONTICS (+5)
+  // =========================================================================
+  {
+    id: 'ortho-cast-trimming-bases',
+    slug: 'orthodontics-diagnostic-study-cast-trimming-angles',
+    categoryId: 'cat-orthodontics',
+    titleFa: 'تراش استاندارد و زاویه‌دهی پایه‌های کست مطالعه ارتودنسی (American Board of Orthodontics Standard)',
+    titleEn: 'Orthodontic Diagnostic Study Cast Trimming & ABO Base Angle Standards',
+    shortDescription:
+      'آماده‌سازی کست‌های ارتودنسی از گچ سفید ارتودنسی (Orthodontic Plaster/Snow White)، برش پایه موازی با صفحه اکلوزال، زاویه‌دهی دقیق لبه‌های قدامی فک بالا (نوک‌تیز ۷۰–۶۵ درجه) و فک پایین (قوس‌دار ۶۵ درجه)، پاشنه‌های ۶۵ درجه و سطوح جانبی بدون آسیب به وستیبول و دندان‌ها.',
+    fullIntroduction:
+      'کست مطالعه ارتودنسی تنها یک کپی گچی نیست؛ یک سند تشخیصی سه‌بعدی است که وقتی روی پشت (پاشنه) خود روی میز گذاشته می‌شود باید اکلوژن واقعی را بدون لغزش یا کج‌شدن نمایش دهد. رعایت زوایای استاندارد ABO باعث تقارن کست، امکان قرائت دقیق خط وسط و انحرافات قوس و پرهیز از فرسایش دندان‌ها حین جابه‌جایی می‌شود.',
+    educationalRelevance:
+      'اگر پایه فک بالا و پایین در حالی که روی وکس‌بایت (Wax Bite) اکلوژن بسته شده‌اند هم‌زمان در پاشنه عقب (Heel Cuts) تراش نخورند، هنگام خواباندن کست‌ها روی میز اکلوژن به هم می‌خورد یا ارتفاع پایه‌ها نامتقارن می‌شود.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۹۰ دقیقه',
+    modelRequirement: 'دو کست گچی سفید بالا و پایین ریخته‌شده از قالب آلژینات همراه با بایت مومی CR/CO، دستگاه مدل‌تریمر آبی و نقاله کست',
+    toothSpecification: 'قوس کامل دندانی ماگزیلا و مندیبل با ثبت کامل عمق وستیبول‌ها',
+    learningObjectives: [
+      'برقرارکردن ارتفاع کل متقارن دو کست جفت‌شده با موم‌بایت (حدود ۶۵ تا ۷۵ م‌م: یک‌سوم تاج، یک‌سوم ریشه/وستیبول، یک‌سوم پایه هنری)',
+      'تراش پایه فک بالا و پایین موازی با صفحه اکلوزال در حالی که ارتفاع دو پایه با میز متوازن و پاشنه‌ها کاملاً در یک صفحه عمود بر میز باشند',
+      'تراش سطوح جانبی بالا (۶۵ درجه با پاشنه)، لبه‌های قدامی نوک‌تیز بالا (~۲۵–۳۰ درجه از خط وسط تا وسط کانین)، پاشنه عقب عمود، و قوس منحنی قدامی پایین در امتداد کانین تا کانین',
+      'تراش سطوح دیستال بریده (Heel / Posterior Lateral Cuts حدود ۱۱۵ درجه با پاشنه) و صاف‌کردن سطح پایه با کاغذ سنباده آب‌پاشی‌شده یا پودر تالک',
+    ],
+    prerequisites: ['ortho-cast-occlusion-analysis', 'mat-alginate-gypsum'],
+    requiredInstruments: ['دستگاه مدل‌تریمر آبی با صفحه مدرج زاویه‌سنج، کارد گچ، خط‌کش، نقاله زاویه‌یاب کست (ABO Guide) و کاغذ سنباده نرم ضدآب'],
+    requiredMaterials: ['قالب‌های ریخته‌شده کست مطالعه با گچ سفید ارتودنسی و بایت مومی بین‌اکلوزالی'],
+    instrumentIds: ['inst-model-trimmer-lab', 'inst-lab-spatula-knives'],
+    materialIds: ['mat-dental-gypsum', 'mat-baseplate-modeling-wax'],
+    preparation: [
+      'خیساندن کست‌های خشک در آب قبل از قرارگیری مقابل دیسک ساینده مدل‌تریمر تا گچ خمیر سفید روی دیسک نچسبد و سایش نرم باشد.',
+      'علامت‌گذاری خط وسط کام (Midpalatal Raphe) و محورهای تقارن با مداد کپی روی کست.',
+    ],
+    sections: [
+      {
+        id: 'ortho-trim-sec-1',
+        titleFa: 'تمایز هندسه بخش قدامی بالا (V شکل) و پایین (منحنی قوسی)',
+        titleEn: 'Maxillary V-Pointed vs Mandibular Curved Anterior Trim',
+        content:
+          'در استاندارد کلاسیک ارتودنسی، لبه قدامی پایه فک بالا با دو خط مستقیم متقارن از مقابل دو کانین به یک نوک زاویه‌دار در خط وسط می‌رسند؛ در حالی که لبه قدامی کست فک پایین یک قوس نرم منحنی از وسط کانین سمت چپ تا وسط کانین سمت راست موازی با قوس لبیال دندان‌های قدامی دارد.',
+        referenceIds: ['ref-proffit-6e', 'ref-mcdonald-11e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'ortho-trim-step-1',
+        order: 1,
+        titleFa: 'تراش پایه‌های موازی با صفحه اکلوزال و هم‌سطح‌سازی پاشنه خلفی دو کست جفت‌شده',
+        titleEn: 'Parallel Base Trimming & Co-Planar Posterior Heel Cut',
+        explanation:
+          'ابتدا پایه کست پایین را موازی با صفحه اکلوزال با ارتفاع پایه حدود ۱۳–۱۵ م‌م از عمیق‌ترین نقطه وستیبول بتراشید؛ سپس دو کست را با موم‌بایت ضخیم وسط دندان‌ها (تا از شکستن انسیزورها جلوگیری شود) به هم ببندید و پایه بالایی را موازی میز تریمر و پاشنه‌های پشتی هر دو کست را هم‌زمان در یک صفحه عمود بر پایه بتراشید.',
+        substeps: [
+          'سنجش ارتفاع مجموع دو کست با خط‌کش در خط وسط و طرفین (باید با دقت ±۱ م‌م مساوی باشد).',
+          'چک‌کردن ایستادن پایدار دو کست روی پاشنه‌ها بدون لرزش و حفظ اکلوژن واقعی بدون موم.',
+        ],
+        importantNotes: ['تراش هم‌زمان پاشنه‌های عقب بدون قراردادن بایت مومی بین دندان‌ها موجب سایش و خردشدن کاسپ‌های گچی قدامی و خلفی در اثر لرزش تریمر می‌شود.'],
+        qualityChecks: ['دو کست روی پاشنه عقب بدون لقی می‌ایستند و اکلوژن با وضعیت بایت مومی صددرصد منطبق است.'],
+        imageIds: ['img-p4-ortho-cast-trimming-angles', 'img-p4-ortho-study-cast-base'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+      {
+        id: 'ortho-trim-step-2',
+        order: 2,
+        titleFa: 'تراش زوایای جانبی، قدامی نوک‌تیز بالا، قدامی قوس‌دار پایین و زوایای پاشنه (۶۵/۱۱۵ درجه)',
+        titleEn: 'Lateral, Anterior & Heel Angle Trimming',
+        explanation:
+          'کناره‌های کست بالا و پایین را در زاویه حدود ۶۵ درجه نسبت به پاشنه پشت (موازی خط باکال پرمولرها-مولرها با حفظ عمق کامل وستیبول) بتراشید؛ بخش قدامی بالا را با دو برش متقارن نوک‌تیز هم‌محور خط وسط کام و بخش قدامی پایین را قوس‌دار بتراشید و در نهایت گوشه‌های پشتی (Heel Cuts) را با زاویه ۱۱۵ درجه با پاشنه (عمود بر خط وسط) ببرید.',
+        substeps: [
+          'نگه‌داشتن حداقل ۵ میلی‌متر حاشیه گچی از عمیق‌ترین نقطه باکال وستیبول تا دیواره تراش‌خورده (حفظ Land Area).',
+          'اطمینان از تقارن کامل طول لبه‌های چپ و راست با پرگار.',
+        ],
+        importantNotes: ['برش بیش‌ازحد نزدیک به دندان‌ها و حذف حاشیه وستیبول، امکان مشاهده صحیح انحرافات آپیکال بیس و خط موکوژینجیوال را از بین می‌برد.'],
+        qualityChecks: ['زاویه‌ها متقارن، خط وسط دقیقاً روی راس V بالای قدامی و تمام عمق وستیبول دست‌نخورده است.'],
+        imageIds: ['img-p4-ortho-cast-trimming-angles', 'img-p4-ortho-study-cast-base'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+      {
+        id: 'ortho-trim-step-3',
+        order: 3,
+        titleFa: 'اصلاح لبه داخلی با کارد گچ، پرکردن حفره‌های پایه و صیقل نهایی (Soaping / Polishing)',
+        titleEn: 'Land-Area Carving, Void Filling & Soap Polishing',
+        explanation:
+          'اضافه گچ اطراف حاشیه وستیبول (Land Area) را با کارد تیز به پهنای ۲-۳ م‌م یکنواخت کنید، در صورت وجود حباب کوچک سطحی روی دیواره پایه با خمیر گچ سفید بپوشانید و تمام دیواره‌های صاف پایه را با کاغذ سنباده نرم زیر آب صیقل دهید (اختیاری: آغشته‌کردن با محلول صابون برای جلای شفاف).',
+        substeps: [
+          'حکاکی نام، تاریخ فرضی و کد شماره روی لبه پشت کست.',
+          'خشک‌کردن کامل کست‌ها در جای ایمن برای جلوگیری از لب‌پریدگی.',
+        ],
+        importantNotes: ['هرگز دندان‌ها و سطوح آناتومیک لثه را سنباده نزنید؛ سنباده فقط برای سطوح تخت پایه هنری است.'],
+        qualityChecks: ['سطوح پایه صاف و صیقلی، زوایای ABO متقارن و دو کست روی پاشنه کاملاً متوازن‌اند.'],
+        imageIds: ['img-p4-ortho-study-cast-base'],
+        referenceIds: ['ref-proffit-6e', 'ref-mcdonald-11e'],
+      },
+    ],
+    clinicalLabNotes: ['در دوران دیجیتال بسیاری از مطب‌ها از مدل‌های پرینت‌شده سه‌بعدی با پایه استاندارد دیجیتال بهره می‌برند که هندسه آن عیناً از استاندارد تراش گچ گرفته شده است.'],
+    checkpoints: [
+      {
+        id: 'ortho-trim-cp-1',
+        title: 'توازن ایستادن روی پاشنه عقب و تقارن کامل زوایای قدامی V-شکل بالا و قوسی پایین',
+        description: 'تمام اضلاع متقارن بوده، وستیبول کامل حفظ شده و اکلوژن بدون لرزش در پاشنه برقرار است.',
+        relatedStepIds: ['ortho-trim-step-1', 'ortho-trim-step-2', 'ortho-trim-step-3'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'ortho-trim-mk-1',
+        title: 'از بین بردن عمق وستیبول حین تراش جانبی یا کج‌تراشیدن نوک قدامی بالا نسبت به رافه کام',
+        cause: 'نگاه‌کردن به انحراف خط وسط دندانی شیفت‌یافته به جای محور اسکلتی رافه میانی کام.',
+        whyItMatters: 'خط وسط کست باید بر محور آناتومیک کام (Midpalatal Raphe) منطبق باشد تا انحراف خط وسط دندانی دیده شود، نه آن‌که بر دندان کج منطبق گردد.',
+        prevention: 'همواره نوک مثلث بالا را روی امتداد رافه میانی کام علامت بزنید و حداقل ۵ م‌م بیرون وستیبول بمانید.',
+        relatedStepIds: ['ortho-trim-step-2'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'ortho-trim-ev-1',
+        title: 'دقت هندسه ABO، سلامت وستیبول و صافی سطوح هنری پایه',
+        acceptanceThreshold: 'پاشنه مشترک تراز، تقارن زوایای ۶۵/۱۱۵ و راس بالا روی رافه، حفظ ۵ م‌م وستیبول و سطح صاف.',
+        rejectionCriteria: 'برش دندان یا از بین رفتن وستیبول، لقی کست روی پاشنه یا ناهم‌راستایی نوک کست بالا.',
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'ortho-trim-del-1',
+        title: 'یک جفت کست مطالعه ارتودنسی بالا و پایین تراش‌خورده و صیقل‌یافته استاندارد ABO',
+        description: 'تحویل کست‌های جفت‌شده بدون موم برای بررسی تقارن، زاویه‌ها و اکلوژن.',
+        requiredCount: 1,
+        criteria: ['ایستادن پایدار روی پاشنه', 'تقارن تمام زوایای بالا و پایین', 'حفظ کامل وستیبول'],
+        isMandatory: true,
+        relatedStepIds: ['ortho-trim-step-1', 'ortho-trim-step-2', 'ortho-trim-step-3'],
+      },
+    ],
+    keywords: ['کست ارتودنسی', 'تراش کست', 'مدل تریمر', 'ABO', 'پاشنه کست', 'وستیبول'],
+    images: ['img-p4-ortho-cast-trimming-angles', 'img-p4-ortho-study-cast-base'],
+    referenceIds: ['ref-proffit-6e', 'ref-mcdonald-11e'],
+    relatedTaskIds: ['ortho-cast-occlusion-analysis', 'mat-gypsum-base-trimming', 'ortho-hawley-appliance-design'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'ortho-cephalometric-tracing',
+    slug: 'orthodontics-lateral-cephalometric-landmarks-and-tracing',
+    categoryId: 'cat-orthodontics',
+    titleFa: 'ردیابی لندمارک‌های سفالومتری لترال (Tracing) و محاسبه زوایای SNA, SNB, ANB و شیب انسیزورها',
+    titleEn: 'Lateral Cephalometric Tracing: Hard-Tissue Landmarks, Planes & Steiner Angular Analysis',
+    shortDescription:
+      'قراردادن کاغذ استات مات روی لترال سفالوگرام آموزشی، تعیین دقیق نقاط آناتومیک اسکلتی و دندانی (S, N, Or, Po, A, B, Pog, Gn, Me, Go, ANS, PNS)، ترسیم خطوط پایه و اندازه‌گیری زوایای اشتاینر برای افتراق الگوی کلاس I، II و III اسکلتی.',
+    fullIntroduction:
+      'آنالیز لترال سفالومتری ابزار استاندارد برای تمایز مشکلات اسکلتی (فکی) از مشکلات صرفاً دندانی است. کوچک‌ترین خطا در تشخیص ریشه نقطه A یا نازیون و یا میانگین‌گیری دو طرف تصاویر مضاعف فک (مانند دو لبه تحتانی مندیبل و دو پورون/گونیون) کل تفسیر اسکلتی را دگرگون می‌کند.',
+    educationalRelevance:
+      'تمرین دستی ردیابی روی کاغذ استات به دانشجو دید فضایی عمیقی از روابط جمجمه-صورتی می‌دهد تا در نرم‌افزارهای سفالومتری دیجیتال نیز محل صحیح نقاط را با دقت تصحیح نماید.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۹۰ دقیقه',
+    modelRequirement: 'نگاتوسکوپ آزمایشگاهی (Viewbox)، لترال سفالوگرام استاندارد آموزشی، کاغذ ترسیمی استات مات (Tracing Acetate Paper) و نقاله سفالومتری',
+    toothSpecification: 'بدون مداخله دندانی روی فانتوم؛ آنالیز رادیوگرافیک لترال سفالوگرام آموزشی',
+    learningObjectives: [
+      'شناسایی دقیق لندمارک‌های اسکلتی تک‌تصویری (Sella, Nasion, A, B, Pog, Gn, Me, ANS, PNS) و دوطرفه نیازمند میانگین‌گیری (Porion, Orbitale, Gonion, لبه مندیبل)',
+      'ترسیم خطوط پایه مرجع (S-N Plane، Frankfort Horizontal، Maxillary Plane، Mandibular Plane Go-Me و محور طولی انسیزور بالا و پایین)',
+      'اندازه‌گیری زوایای SNA (میانگین ~۸۲°)، SNB (میانگین ~۸۰°) و تفاضل ANB (میانگین ~۲°) و زوایای بین‌انسیزالی و U1-SN / IMPA',
+      'تفسیر علمی-آموزشی رابطه قدامی-خلفی فکین (کلاس I، II و III اسکلتی) و الگوی رشد عمودی (High-angle vs Low-angle)',
+    ],
+    prerequisites: ['ortho-cast-occlusion-analysis', 'rad-landmarks-errors-interpretation'],
+    requiredInstruments: ['نگاتوسکوپ با نور یکنواخت و ماسک سیاه کناره‌ها، مداد نوکی ۰٫۳ یا ۰٫۵ میلی‌متری 2H، خط‌کش و نقاله سفالومتری، چسب کاغذی'],
+    requiredMaterials: ['ورق استات مات (Cephalometric Tracing Paper)، تصویر لترال سفالوگرام آموزشی پرینت/فیلم‌شده'],
+    instrumentIds: ['inst-xcp-film-holders', 'inst-ortho-pliers'],
+    materialIds: ['mat-typodont-resin-teeth'],
+    preparation: [
+      'چسباندن کاغذ استات به لبه بالایی تصویر سفالومتری با نوار چسب بدون آن‌که روی ناحیه جمجمه بیفتد (تا امکان بلندکردن برای بررسی تصویر اصلی بماند).',
+      'نصب دو علامت ضربدر مرجع (Fiducial Crosses) در دو گوشه تصویر و کپی آن‌ها روی استات برای جلوگیری از جابه‌جایی.',
+    ],
+    sections: [
+      {
+        id: 'ortho-ceph-sec-1',
+        titleFa: 'قانون میانگین‌گیری لندمارک‌های دوطرفه (Double-Border Bisection)',
+        titleEn: 'Bisecting Bilateral Contours on Lateral Cephalograms',
+        content:
+          'در سفالوگرام جانبی، ساختارهای سمت راست و چپ صورت (مانند کناره تحتانی مندیبل، راموس‌ها و گونیون، کاسه‌های چشم و اکسترنال اودیتوری میتوس) اغلب دو سایه نزدیک به هم می‌اندازند؛ برای پیشگیری از سوگیری یک سمت، خط میانه‌گذر (Bisector) دقیقی بین دو سایه رسم و نقطه میانی ملاک اندازه‌گیری قرار می‌گیرد.',
+        referenceIds: ['ref-proffit-6e', 'ref-white-pharoah-8e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'ortho-ceph-step-1',
+        order: 1,
+        titleFa: 'ترسیم سازه‌های آناتومیک و مشخص‌کردن لندمارک‌های اسکلتی و میانگین‌گیری دوطرفه',
+        titleEn: 'Anatomical Contour Tracing & Landmark Plotting',
+        explanation:
+          'کالبد سلا تورسیکا (S در مرکز)، سینوفرونتال نازیون (N)، اوربیتال، پورون آناتومیک (لبه بالایی مجرای گوش)، فک بالا (ANS تا عمیق‌ترین نقطه پیش-دندانی A و PNS)، سمفیز چانه (B, Pog, Gn, Me)، کندیل و گونیون (میانگین دو تصویر) را به دقت با مداد نوک‌تیز ۰٫۳ م‌م رسم و نقطه‌گذاری کنید.',
+        substeps: [
+          'افتراق نقطه A (عمیق‌ترین نقطه تقعر قدامی ماگزیلا) از نوک آپکس انسیزور.',
+          'تفکیک پگونیون (قدامی‌ترین نقطه چانه) از منتون (پائین‌ترین نقطه) و گناتیون (وسط زاویه).',
+        ],
+        importantNotes: ['پورون آناتومیک واقعی (بالای مجرای استخوانی گوش هم‌تراز با سر کندیل) را به جای ایاپلاگ فلزی ماشین (Machine Porion) شناسایی کنید.'],
+        qualityChecks: ['تمام ۱۲ لندمارک اصلی در مکان آناتومیک دقیق و لبه‌های دوطرفه با خط وسط‌گیر میانگین‌گیری شده‌اند.'],
+        imageIds: ['img-p4-ortho-cephalometric-landmarks'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+      {
+        id: 'ortho-ceph-step-2',
+        order: 2,
+        titleFa: 'کشیدن خطوط مرجع اصلی و محور طولی انسیزورهای مرکزی بالا و پایین',
+        titleEn: 'Reference Planes & Incisor Axes Drawing',
+        explanation:
+          'خطوط مرجع S-N، صفحه فرانکفورت (Po-Or)، صفحه کام (ANS-PNS)، صفحه مندیبولار (Go-Me یا Go-Gn) و صفحه اکلوزال را ترسیم کنید؛ سپس محور طولی برجسته‌ترین انسیزور مرکزی بالا (U1) و پایین (L1) را از لبه انسیزال به نوک آپکس ریشه امتداد دهید.',
+        substeps: [
+          'استفاده از خط‌کش کاملاً صاف و مداد تیز برای تلاقی دقیق خطوط روی پلان‌ها.',
+          'امتداد محور انسیزور بالا تا تقاطع صفحه S-N برای خوانش مستقیم زاویه.',
+        ],
+        importantNotes: ['انحراف ۱ میلی‌متری در محل نوک آپکس انسیزور در تصویر روی‌هم‌افتاده می‌تواند زاویه شیب انسیزور را تا ۵ درجه جابه‌جا کند؛ با دقت سایه ریشه را دنبال کنید.'],
+        qualityChecks: ['خطوط تمیز، پیوسته و تلاقی زوایای صفحه فرانکفورت و مندیبولار بدون خطای خط‌کش رسم شده‌اند.'],
+        imageIds: ['img-p4-ortho-cephalometric-landmarks'],
+        referenceIds: ['ref-proffit-6e', 'ref-white-pharoah-8e'],
+      },
+      {
+        id: 'ortho-ceph-step-3',
+        order: 3,
+        titleFa: 'اندازه‌گیری زوایای اشتاینر (SNA, SNB, ANB, GoGn-SN, U1-NA, IMPA) و تفسیر تشخیصی',
+        titleEn: 'Angular Measurement & Skeletal/Dental Pattern Interpretation',
+        explanation:
+          'با نقاله سفالومتری زوایای SNA، SNB و ANB را با دقت ۰٫۵ درجه بخوانید، همچنین زاویه FMA (فرانکفورت-مندیبولار) یا SN-GoGn و IMPA (انسیزور پایین با مندیبل) را ثبت کرده و بر پایه مقادیر هنجار، تشخیص اسکلتی (پروگناتیسم/رتروگناتیسم فک و الگوی عمودی و جبران دندانی) را در جدول گزارش بنویسید.',
+        substeps: [
+          'بررسی همخوانی محاسباتی: آیا ANB دقیقاً مساوی (SNA − SNB) است؟',
+          'توجه به شیب غیرعادی صفحه SN پیش از قضاوت قطعی (مقایسه هم‌زمان با آنالیز ویتس در صورت آموزش).',
+        ],
+        importantNotes: ['در تفسیر زاویه ANB باید به شیب S-N و جابه‌جایی نازیون نیز توجه داشت؛ مقادیر منفرد هیچ‌گاه به تنهایی حکم بالینی نمی‌دهند.'],
+        qualityChecks: ['تمام زوایا با خطای کمتر از ۱ تا ۱٫۵ درجه نسبت به کلید استاد خوانده و تفسیر منطقی تکمیل شده است.'],
+        imageIds: ['img-p4-ortho-cephalometric-landmarks'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی فایل‌های واقعی کلینیکی، کالیبراسیون خط‌کش ۱:۱ (بزرگنمایی رادیوگراف) برای اندازه‌گیری‌های خطی میلی‌متری ضروری است.'],
+    checkpoints: [
+      {
+        id: 'ortho-ceph-cp-1',
+        title: 'دقت نقطه‌گذاری ۱۲ لندمارک و خوانش درست زوایای SNA, SNB, ANB و IMPA',
+        description: 'کاغذ استات شفاف با علامت‌های مرجع تراز بوده و تفسیر اسکلتی و دندانی کامل است.',
+        relatedStepIds: ['ortho-ceph-step-1', 'ortho-ceph-step-2', 'ortho-ceph-step-3'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'ortho-ceph-mk-1',
+        title: 'عدم میانگین‌گیری سایه دوطرفه لبه مندیبل یا گونیون، یا اشتباه‌گرفتن نقطه A با سپتوم بینی/ANS',
+        cause: 'انتخاب تنها یک سایه روشن‌تر بدون رسم خط وسط بین دو تصویر لبه مندیبل.',
+        whyItMatters: 'باعث خطای بزرگ در زاویه صفحه مندیبولار (GoGn-SN / FMA) و تغییر کلاس عمودی می‌شود.',
+        prevention: 'همیشه دو لبه را دنبال کنید و خط میانگین (Bisector) بین دو لبه را با مداد نقطه‌چین به دست آورید.',
+        relatedStepIds: ['ortho-ceph-step-1'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'ortho-ceph-ev-1',
+        title: 'دقت لندمارک‌ها، تمیزی ردیابی روی استات و صحت خوانش و تفسیر زوایا',
+        acceptanceThreshold: 'لندمارک‌ها در بازه ۱ م‌م از نقطه آناتومیک، خطای زاویه‌ای ≤ ۱٫۵ درجه و تفسیر درست اسکلتی-دندانی.',
+        rejectionCriteria: 'جای‌گذاری نادرست A/B/Or/Po، خطوط کج و ضخیم، یا جمع و تفریق غلط ANB.',
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'ortho-ceph-del-1',
+        title: 'برگه استات ترسیم‌شده سفالوگرام همراه با جدول زوایا و تحلیل تشخیصی مکتوب',
+        description: 'تحویل تصویر به همراه ورق استات مچ‌شده و فرم تحلیل.',
+        requiredCount: 1,
+        criteria: ['وضوح و ظرافت خطوط ترسیم', 'میانگین‌گیری صحیح دوطرفه', 'صحت عددی زوایا و تفسیر'],
+        isMandatory: true,
+        relatedStepIds: ['ortho-ceph-step-1', 'ortho-ceph-step-2', 'ortho-ceph-step-3'],
+      },
+    ],
+    keywords: ['سفالومتری', 'لندمارک', 'SNA', 'SNB', 'ANB', 'اشتاینر', 'Tracing'],
+    images: ['img-p4-ortho-cephalometric-landmarks'],
+    referenceIds: ['ref-proffit-6e', 'ref-white-pharoah-8e'],
+    relatedTaskIds: ['ortho-cast-occlusion-analysis', 'rad-landmarks-errors-interpretation', 'ortho-cast-trimming-bases'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'ortho-hawley-appliance-design',
+    slug: 'orthodontics-hawley-retainer-clasp-labial-bow-and-acrylic-base',
+    categoryId: 'cat-orthodontics',
+    titleFa: 'طراحی و ساخت پلاک متحرک هالی (Hawley Retainer): خم آدامز، کمان لبیال و بیس آکریلی کام',
+    titleEn: 'Hawley Appliance Fabrication: Bilateral Adams Clasps, Labial Bow & Cold-Cure Acrylic Plate',
+    shortDescription:
+      'ساخت کامل یک پلاک نگهدارنده/متحرک هالی روی کست کار فک بالا شامل دو کلاسپ آدامز متقارن (سیم ۰٫۷ م‌م روی مولر اول بالا)، کمان لبیال (Labial Bow با لوپ U روی کانین و عبور از امبراژور دیستال کانین)، آکریل‌گذاری خودسخت‌شونده در دیگ فشار و تریم دقیق کنار کام.',
+    fullIntroduction:
+      'پلاک هالی پایه تمام دستگاه‌های متحرک ارتودنسی و نگهدارنده‌های استاندارد است. ترکیب کلاسپ‌های آدامز که گیر فوق‌العاده‌ای از آندرکات‌های مزیوباکال و دیستوباکال مولر تامین می‌کنند با کمان لبیال کنترل‌کننده قدامی و بیس آکریلی نعل‌اسبی، شاکله مهارت سیم‌خم‌کنی و آکریل‌سازی آزمایشگاهی ارتودنسی است.',
+    educationalRelevance:
+      'عبور کمان لبیال از روی امبراژور مزیال/دیستال کانین بدون بازکردن بایت در محل عبور سیم، و خم نکردن فلش تند بر روی سیم با نوک تیز انبردست (که باعث شکستن کمان در دهان می‌شود) دو رکن کلیدی ارزیابی این تمرین است.',
+    difficulty: 'advanced',
+    estimatedDuration: '۱۲۰ دقیقه',
+    modelRequirement: 'کست کار گچی فک بالا بدون حباب در طوق مولر اول بالا و قدامی‌ها، سیم استنلس‌استیل ارتودنسی ۰٫۷ م‌م (۰٫۰۲۸ اینچ) و آکریل سرد',
+    toothSpecification: 'قوس کامل دندانی ماگزیلا با حضور مولرهای اول دائمی (#16 و #26) و کانین‌ها (#13 و #23)',
+    learningObjectives: [
+      'خم‌کردن دو کلاسپ آدامز با انطباق کامل نوک‌های پیکانی در آندرکات مزیال و دیستال باکال، پل افقی ۱ م‌م دور از دندان و عبور صاف از آندرکات اکلوزالی امبراژور',
+      'خم‌کردن کمان لبیال متقارن (سیم ۰٫۷ م‌م): انحنای یکنواخت در یک‌سوم میانی ۶ دندان قدامی، لوپ U شکل بر سطح باکال کانین با فاصله ۰٫۵ م‌م از لثه، و خم دقیق بین کانین و پرمولر اول با بازوی نگهدارنده بالای کام',
+      'بلاک‌اوت موم روی نواحی عبور سیم از امبراژور و زیر دم‌های سیم (فاصله ۱ م‌م از کست)، و تثبیت موقعیت سیم‌ها در بیرون از کست با موم چسب',
+      'پاشش یکنواخت آکریل خودپخت (روش Sprinkle-On)، پخت داخل دیگ فشار، تریم خط وسط کام به شکل نعل‌اسبی تا دیستال مولر اول و پالیش آینه‌ای بدون آسیب به سیم',
+    ],
+    prerequisites: ['ortho-wire-bending-appliances', 'rpd-acrylic-interim-partial'],
+    requiredInstruments: ['انبردست آدامز/Universal Plier، انبردست بردبیک، سه-فکه، سیم‌چین ارتودنسی، ماژیک علامت سیم، فرز آکریل و دیگ فشار'],
+    requiredMaterials: ['سیم استنلس‌استیل ۰٫۷ م‌م (.028")، رزین آکریل خودسخت‌شونده ارتودنسی (پودر و مایع)، جداکننده، موم چسب و کست فک بالا'],
+    instrumentIds: ['inst-ortho-pliers', 'inst-lab-spatula-knives', 'inst-wax-carving-kit'],
+    materialIds: ['mat-ortho-ss-wire', 'mat-acrylic-self-heat', 'mat-separating-medium', 'mat-dental-gypsum'],
+    preparation: [
+      'کمی تراشیدن شبیه‌ساز گچ در پایه آندرکات طوق مزیوباکال و دیستوباکال مولر اول (برای شبیه‌سازی شیار لثه و جای‌نشست کامل پیکان آدامز).',
+      'بررسی اکلوژن کست بالا و پایین برای یافتن کم‌عمق‌ترین مسیر عبور سیم در امبراژورهای بین‌دندانی.',
+    ],
+    sections: [
+      {
+        id: 'ortho-haw-sec-1',
+        titleFa: 'اصول تماس کمان لبیال و جلوگیری از اثر منفی بر روی اکلوژن',
+        titleEn: 'Labial Bow Contours & Occlusal Crossover Rule',
+        content:
+          'در بخش قدامی، سیم باید در ارتفاع میانی تاج انسیزورها با تماس یکنواخت با سطح لبیال هر ۴ انسیزور بگذرد؛ در کانین لوپ U نباید مستقیماً به لثه فشار بیاورد و از روی ناحیه تماس کانین-پرمولر طوری عبور کند که با کاسپ پرمولر اول پایین در اکلوژن برخورد نکند.',
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'ortho-haw-step-1',
+        order: 1,
+        titleFa: 'خم و فیت‌کردن دو کلاسپ آدامز متقارن روی مولرهای اول بالا (#16 و #26)',
+        titleEn: 'Bilateral Molar Adams Clasp Bending',
+        explanation:
+          'دو کلاسپ آدامز با سیم ۰٫۷ م‌م بسازید به طوری که دو سر پیکانی (Arrowheads) در فرورفتگی مزیوباکال و دیستوباکال طوق مولر با زاویه ۴۵ درجه گیر کنند، پل مرکزی موازی شیار باکال با فاصله ۱ م‌م از دندان قرار گیرد و دو بازوی اکلوزالی به کف کام رسیده و در فاصله ۰٫۵–۱ م‌م بالای مخاط دم مواج بسازند.',
+        substeps: [
+          'تست تکرارپذیری کلیک‌مانند آدامز بر روی مولر پیش از آکریل‌گذاری.',
+          'تنظیم دو سمت چپ و راست از نظر قرینه‌بودن ارتفاع پل و دم‌های کامی.',
+        ],
+        importantNotes: ['در زمان خم پیکان آدامز، از کشیدن سیم بر لبه تیز فلزی انبردست پرهیز کنید تا میکروترک خستگی روی فلز نیفتد.'],
+        qualityChecks: ['آدامز بدون فشار به بافت گچ روی مولر گیر محکمی دارد و به سمت اکلوزال تکان نمی‌خورد.'],
+        imageIds: ['img-ortho-adams-svg', 'img-p4-ortho-hawley-retainer-model'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+      {
+        id: 'ortho-haw-step-2',
+        order: 2,
+        titleFa: 'خم‌کردن کمان لبیال (Labial Bow) قدامی همراه با لوپ U متقارن روی کانین‌ها',
+        titleEn: 'Anterior Labial Bow & Canine U-Loop Fabrication',
+        explanation:
+          'قوس ملایم لبیال را با انگشتان (نه انبردست) در یک‌سوم میانی چهار انسیزور بالا شکل دهید تا روی تمام لبه‌ها بنشیند؛ در وسط کانین‌ها دو لوپ U-شکل متقارن با عرض ~۵-۶ م‌م و ارتفاع تا ۱ م‌م بالاتر از حاشیه لثه خم کنید و سپس سیم را با عبور تنگ از امبراژور دیستال کانین به سطح کام هدایت و به شکل دم مواج ۱ م‌م بالای گچ تمام کنید.',
+        substeps: [
+          'بررسی صاف‌بودن صفحه قوس روی میز شیشه‌ای پیش از تثبیت روی کست (Flatness Check).',
+          'چک‌کردن تقارن لوپ‌های راست و چپ از روبه‌رو.',
+        ],
+        importantNotes: ['برای قوس قدامی کمان لبیال هرگز با فک تخت انبردست نقطه‌به‌نقطه خم نزنید؛ سیم‌های خم‌شده با نوک انگشت شست انحنای قوس پیوسته می‌سازند.'],
+        qualityChecks: ['کمان در صفحه قوس کاملاً افقی، لوپ‌ها متقارن بدون تماس با گچ و سیم روی همه انسیزورها مماس است.'],
+        imageIds: ['img-p4-ortho-hawley-retainer-model'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+      {
+        id: 'ortho-haw-step-3',
+        order: 3,
+        titleFa: 'تثبیت سیم‌ها، پاشش آکریل در دیگ فشار، پرداخت لبه پلاک و پالیش آینه‌ای',
+        titleEn: 'Wax Stabilization, Pressure-Pot Acrylic Processing & Polishing',
+        explanation:
+          'کلیه قطعات سیم را در بیرون باکال با موم چسب ثابت کنید و زیر گذرگاه امبراژور را موم‌گیری سبک نمایید، کست را جداکننده بزنید؛ با روش پودر-مایع متناوب پلاک نعل‌اسبی یا کامل کامی را تا ضخامت ۲ م‌م بسازید، در دیگ فشار بپزید و سپس پس از جداسازی از کست تمام لبه‌ها را گرد کرده و تا طوق دندان‌ها تریم و پالیش کنید.',
+        substeps: [
+          'بریدن مرز خلفی پلاک در امتداد خط دیستال مولرهای اول به صورت قوس U ملایم کام.',
+          'تراش ظریف لبه آکریل مماس با طوق پالاتال انسیزورها و چک‌کردن خروج سیم بدون شکستگی لبه آکریل.',
+        ],
+        importantNotes: ['تریم ضخامت زیاد آکریل پشت انسیزورهای بالا موجب برخورد انسیزورهای پایین با پلاک و بازماندن بایت خلفی می‌شود؛ مگر در طرح Bite Plane، ضخامت در این ناحیه باید کنترل‌شده باشد.'],
+        qualityChecks: ['پلاک با کلیک مشخص روی کست می‌نشیند، کاملاً شفاف/یکنواخت و بدون حباب و لبه‌های تیز است.'],
+        imageIds: ['img-p4-ortho-hawley-retainer-model'],
+        referenceIds: ['ref-proffit-6e', 'ref-phillips-13e'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی پلاک‌های واقعی تحویلی، فعال‌سازی ملایم کمان لبیال با بستن جزئی لوپ‌های U می‌تواند فضاهای خفیف بازشده قدامی را کنترل کند.'],
+    checkpoints: [
+      {
+        id: 'ortho-haw-cp-1',
+        title: 'قرینگی آدامز و لوپ‌های لبیال، نشست کلیک‌دار پلاک و تراکم بدون حباب آکریل',
+        description: 'تمام سیم‌ها مسطح در آکریل مدفون شده و پلاک با ثبات کامل بر کست نشسته است.',
+        relatedStepIds: ['ortho-haw-step-1', 'ortho-haw-step-2', 'ortho-haw-step-3'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'ortho-haw-mk-1',
+        title: 'خم زاویه‌دار و گوشه‌دار کمان لبیال با انبردست یا چسبیدن دم‌های سیم به گچ کام',
+        cause: 'نداشتن صبر در انحنای دستی کمان و فراموش‌کردن پله ۱ م‌م زیر دم‌ها در کام.',
+        whyItMatters: 'باعث ناهمواری کمان روی دندان‌ها و خروج دم‌های فلزی در سطح بافتی آکریل و زخم‌کردن کام می‌شود.',
+        prevention: 'قوس کمان را روی انگشت شست بکشید و دم‌های کامی را همیشه با فاصله ۰٫۵-۱ م‌م از کست نگه دارید.',
+        relatedStepIds: ['ortho-haw-step-2', 'ortho-haw-step-3'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'ortho-haw-ev-1',
+        title: 'دقت هندسه آدامز، زیبایی و تماس یکنواخت کمان لبیال و کیفیت پالیش آکریل',
+        acceptanceThreshold: 'گیر خوب دو آدامز، کمان مسطح تماس‌یافته بر قدامی‌ها، لوپ‌های قرینه و پلاک پالیش‌شده بدون تخلخل.',
+        rejectionCriteria: 'سیم بیرون‌زده از سطح بافتی آکریل، پلاک شل/تکان‌خور، یا لوپ کج فرورفته در لثه.',
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'ortho-haw-del-1',
+        title: 'پلاک هالی کامل تکمیل‌شده، تریم و پالیش‌شده مستقر بر کست کار فک بالا',
+        description: 'تحویل کست با پلاک هالی قابل برداشتن و نشاندن برای تایید گیر و تقارن.',
+        requiredCount: 1,
+        criteria: ['گیر محکم کلاسپ‌های آدامز', 'تقارن و صافی کمان لبیال', 'پالیش آینه‌ای و نبود حباب در آکریل'],
+        isMandatory: true,
+        relatedStepIds: ['ortho-haw-step-1', 'ortho-haw-step-2', 'ortho-haw-step-3'],
+      },
+    ],
+    keywords: ['پلاک هالی', 'Hawley Retainer', 'آدامز کلسپ', 'کمان لبیال', 'آکریل سرد', 'دیگ فشار'],
+    images: ['img-p4-ortho-hawley-retainer-model', 'img-ortho-adams-svg'],
+    referenceIds: ['ref-proffit-6e', 'ref-phillips-13e'],
+    relatedTaskIds: ['ortho-wire-bending-appliances', 'ortho-thermoplastic-retainer-lab', 'rpd-acrylic-interim-partial'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'ortho-thermoplastic-retainer-lab',
+    slug: 'orthodontics-thermoplastic-vacuum-formed-retainer-fabrication',
+    categoryId: 'cat-orthodontics',
+    titleFa: 'ساخت ریتینر شفاف ترموپلاستیک وکیوم‌فرم (Essix / Vacuum-Formed Retainer): آماده‌سازی کست، فرم‌دهی حرارتی و پرداخت لبه‌ها',
+    titleEn: 'Thermoplastic Vacuum-Formed Retainer (VFR): Cast Prep, Thermoforming & Scalloped Trimming',
+    shortDescription:
+      'آماده‌سازی کست کار کوتاه‌شده و خشک، حرارت‌دهی ورق پلیمری PETG یا پلی‌پروپیلن روی دستگاه وکیوم‌فرم (Vacuum/Pressure Thermoformer) تا افتادگی مطلوب، مکش فوری روی مدل، برش دقیق لبه به صورت ۱ تا ۲ میلی‌متر بالای طوق لثه (یا اسکالوپ لثه‌ای) و پرداخت صاف بدون لبه تیز.',
+    fullIntroduction:
+      'ریتینرهای شفاف ترموپلاستیک (Essix / VFR) به دلیل زیبایی فوق‌العاده، سرعت ساخت و پوشش کامل سطوح دندانی، بخش مهمی از نگهداری ارتودنسی و ساخت محافظ دهانی و تری‌های شفاف هستند. کیفیت آن‌ها شدیداً به خشک‌بودن و ارتفاع کم پایه کست، کنترل میزان گرم‌شدن ورق (Sagging) و برش و پرداخت ظریف لبه‌های لثه‌ای وابسته است.',
+    educationalRelevance:
+      'اگر پایه کست بیش‌ازحد بلند باشد یا زاویه کناره‌ها تند و عمیق بماند، ورق کشیده شده در طوق دندان‌ها بسیار نازک (Webbing / Thin-out) شده و سریع ترک می‌خورد؛ برش غیراصولی هم لبه تیز و زخم‌آفرین می‌سازد.',
+    difficulty: 'introductory',
+    estimatedDuration: '۷۵ دقیقه',
+    modelRequirement: 'کست کار گچی بدون حباب و با پایه کوتاه‌شده نعل‌اسبی، دستگاه ترموفرمینگ وکیوم لابراتواری، ورق شفاف ۱ م‌م PETG و فرز و دیسک پرداخت پلاستیک',
+    toothSpecification: 'قوس کامل دندانی ماگزیلا یا مندیبل (تا دیستال آخرین مولر)',
+    learningObjectives: [
+      'تراش کست نعل‌اسبی کوتاه (حذف مرکز کام تا ۱ سانتی‌متر و کوتاه‌کردن پایه تا ۵ م‌م زیر عمیق‌ترین نقطه وستیبول) برای جلوگیری از نازک‌شدن ورق در مکش',
+      'بازبینی حباب‌های گچی دندان و بلاک‌اوت آندرکات‌های شدید در فضاهای پونتیک/امبراژور باز',
+      'کنترل حرارت‌دهی ورق تا افتادگی (Sag) حدود ۱۰ تا ۱۵ میلی‌متر و مکش فوری بدون چین‌خوردگی روی تاج‌ها',
+      'برش دقیق با قیچی یا تیغ/دیسک به فاصله ۱٫۵–۲ م‌م روی لثه (یا اسکالوپ تمیز) و پرداخت لبه با فرز پلاستیک و اسکاتچ‌برایت (Scotch-Brite Wheel)',
+    ],
+    prerequisites: ['ortho-cast-trimming-bases', 'ortho-hawley-appliance-design'],
+    requiredInstruments: ['دستگاه وکیوم‌فرم آزمایشگاهی، دیسک الماسی یا کاربیدی برش ریتینر، قیچی خمیده قوی، فرز آکریلی ظریف و چرخ اسکاتچ‌برایت (Polishing Wheel)'],
+    requiredMaterials: ['ورق ترموپلاستیک شفاف PETG با ضخامت ۰٫۷۵ یا ۱ میلی‌متر، کست گچی خشک و تمیز'],
+    instrumentIds: ['inst-model-trimmer-lab', 'inst-high-low-handpiece'],
+    materialIds: ['mat-thermoplastic-sheets', 'mat-dental-gypsum'],
+    preparation: [
+      'اطمینان از خشک‌بودن کامل کست گچی؛ بخار آب خارج‌شده از کست خیس زیر حرارت پلاستیک حباب می‌سازد.',
+      'چک‌کردن تمیزی صفحه سوراخ‌دار دستگاه وکیوم از تکه‌های پلاستیک قبلی.',
+    ],
+    sections: [
+      {
+        id: 'ortho-vfr-sec-1',
+        titleFa: 'تنظیم افتادگی حرارتی (Sag Control) و پیشگیری از چین‌خوردگی (Folds)',
+        titleEn: 'Thermal Sagging & Crease Prevention',
+        content:
+          'گرمای ناکافی باعث می‌شود ورق به خوبی در شیارهای اکلوزال و طوق لثه منطبق نشود و ریتینر شل باشد؛ گرمای بیش‌ازحد نیز باعث چین‌خوردگی (Webbing) و چسبیدن ناخواسته‌ ورق به هم روی امبراژورها یا ایجاد حباب گرمایی در ورق می‌گردد. بهترین زمان کشیدن اهرم مکش، افتادگی نرم و کمانی حدود ۱۰ تا ۱۵ م‌م زیر قاب حرارتی است.',
+        referenceIds: ['ref-proffit-6e', 'ref-phillips-13e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'ortho-vfr-step-1',
+        order: 1,
+        titleFa: 'آماده‌سازی نعل‌اسبی کست خشک و بستن ورق ترموپلاستیک در قاب دستگاه',
+        titleEn: 'Horseshoe Cast Prep & Sheet Clamping',
+        explanation:
+          'کست کار را با پایه کوتاه و بدون برآمدگی عمیق کام (در فک بالا کام را خالی یا خیلی کوتاه کنید تا مکش دور دندان‌ها حداکثر شود) خشک نگه دارید؛ ورق ۱ میلی‌متری PETG را پس از کندن فیلم محافظ از دو طرف داخل فریم دستگاه محکم قفل کنید.',
+        substeps: [
+          'پخش مقدار کم ساچمه فولادی در زیر پایه کست روی سینی وکیوم برای تنظیم ارتفاع و آزادبودن کانال مکش در صورت نیاز.',
+          'بلاک‌اوت هر فضای خالی دندان با موم بسیار سخت یا پتی ضدحرارت.',
+        ],
+        importantNotes: ['فراموش‌کردن کندن روکش نایلونی محافظ دو طرف ورق شفاف پیش از گرما دادن، ورق را غیرقابل استفاده می‌کند!'],
+        qualityChecks: ['کست خشک با پایه کوتاه در مرکز صفحه سوراخ‌دار و ورق بدون نایلون در قاب محکم است.'],
+        imageIds: ['img-p4-ortho-vacuum-and-wire-retainers'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+      {
+        id: 'ortho-vfr-step-2',
+        order: 2,
+        titleFa: 'حرارت‌دهی تا افتادگی استاندارد ۱۰–۱۵ میلی‌متر و اجرای مکش وکیوم فوری',
+        titleEn: 'Controlled Heating & Immediate Vacuum Forming',
+        explanation:
+          'المنیت حرارتی را روی ورق بچرخانید و با نگاه مستقیم به لبه پایینی قاب منتظر بمانید تا مرکز ورق نرم شده و به اندازه ۱۰ تا ۱۵ م‌م شکم بدهد؛ هم‌زمان موتور وکیوم را روشن، قاب را سریع روی کست پایین آورده و مکش را ۳۰ تا ۴۵ ثانیه تا خنک‌شدن اولیه ادامه دهید.',
+        substeps: [
+          'اجازه دادن برای خنک‌شدن کامل مجموعه پیش از جداکردن از کست تا تغییر شکل حافظه‌ای ندهد.',
+          'ارزیابی شفافیت و انطباق کامل ورق در طوق تمام دندان‌ها بدون چین‌خوردگی.',
+        ],
+        importantNotes: ['برداشتن ریتینر از روی کست زمانی که هنوز گرم است سبب بازشدن بال‌های خلفی و لقی دائمی آن می‌شود.'],
+        qualityChecks: ['ورق بدون چین‌خوردگی و حباب با شفافیت کامل بر تمام سطوح و شیارهای تاج منطبق شده است.'],
+        imageIds: ['img-p4-ortho-vacuum-and-wire-retainers'],
+        referenceIds: ['ref-proffit-6e', 'ref-phillips-13e'],
+      },
+      {
+        id: 'ortho-vfr-step-3',
+        order: 3,
+        titleFa: 'برش لبه ۱٫۵ تا ۲ م‌م بالای لثه، جداکردن ایمن و پرداخت صاف لبه‌ها',
+        titleEn: 'Trimming, Cast Separation & Smooth Edge Buffing',
+        explanation:
+          'خط برش را با ماژیک ۱٫۵ تا ۲ میلی‌متر بالاتر از طوق لثه (موازی یا اسکالوپ منظم، و پوشش تمام سطح اکلوزال آخرین مولرها) علامت بزنید؛ با فرز یا دیسک خط را بریده، ریتینر را بدون شکستن دندان‌های گچی از کست جدا کنید و تمام لبه‌ها را با فرز آکریلی ریز و چرخ اسکاتچ‌برایت (با دور کم و بدون ذوب‌کردن پلاستیک) تا نرمی کامل در لمس با لب/زبان پرداخت نمایید.',
+        substeps: [
+          'بررسی نشست کامل و گیر یکنواخت ریتینر هنگام جاگذاری مجدد روی کست.',
+          'لمس سرتاسر لبه داخلی و خارجی با انگشت جهت تایید نبود تیزی.',
+        ],
+        importantNotes: ['در پرداخت با چرخ پارچه‌ای یا اسکاتچ‌برایت با دور بالا در یک نقطه، پلاستیک PETG فوراً ذوب و رشته‌ای می‌شود؛ حرکت باید سریع و پیوسته باشد.'],
+        qualityChecks: ['لبه صاف، گرد و غیربرنده در تماس با انگشت بوده و ریتینر با قفل محکم روی کست می‌نشیند.'],
+        imageIds: ['img-p4-ortho-vacuum-and-wire-retainers'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی مدل‌های واقعی آموزش نگهداری (شستشو با آب خنک، مسواک نرم و پرهیز از آب جوش و خمیردندان ساینده) به همراه تحویل ریتینر انجام می‌گیرد.'],
+    checkpoints: [
+      {
+        id: 'ortho-vfr-cp-1',
+        title: 'انطباق کامل طوقی بدون چین‌خوردگی و صافی غیربرنده لبه‌های برش‌خورده',
+        description: 'ریتینر شفاف تمام تاج‌ها و مولرهای انتهایی را دقیق پوشش داده و بدون لب‌پریدگی روی کست قفل است.',
+        relatedStepIds: ['ortho-vfr-step-1', 'ortho-vfr-step-2', 'ortho-vfr-step-3'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'ortho-vfr-mk-1',
+        title: 'کاربرد کست خیس یا بلندبودن پایه، و ذوب‌کردن لبه‌ها با فرز سرعت بالا',
+        cause: 'تراش ناکافی کست پیش از وکیوم و عجله در پرداخت لبه‌ها.',
+        whyItMatters: 'موجب نازک‌شدن بیش‌ازحد ورق در باکال مولرها، حباب بخار آب و لبه‌های زبر پلاستیکی می‌شود.',
+        prevention: 'کست خشک با پایه نعل‌اسبی کوتاه و کام خالی آماده کنید و از دور کم با حرکت سریع اسکاتچ‌برایت استفاده نمایید.',
+        relatedStepIds: ['ortho-vfr-step-1', 'ortho-vfr-step-3'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'ortho-vfr-ev-1',
+        title: 'شفافیت، انطباق طوقی، ارتفاع استاندارد لبه لثه‌ای و صافی پرداخت',
+        acceptanceThreshold: 'بدون حباب و چین‌خوردگی، حاشیه یکنواخت ۱٫۵-۲ م‌م لثه‌ای و پرداخت نرم و ایمن.',
+        rejectionCriteria: 'پارگی یا نازکی سفیدرنگ شدید در طوق، برش کوتاه باعث لقی ریتینر یا لبه تیز و ذوب‌شده.',
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'ortho-vfr-del-1',
+        title: 'ریتینر شفاف ترموپلاستیک برش‌خورده و پالیش‌شده روی کست کاری',
+        description: 'تحویل ریتینر شفاف به همراه کست مرجع برای ارزیابی تطابق و نرمی لبه‌ها.',
+        requiredCount: 1,
+        criteria: ['نشست محکم بدون لقی', 'خط برش ۱٫۵–۲ م‌م یکنواخت', 'لبه‌های کاملاً صاف در لمس'],
+        isMandatory: true,
+        relatedStepIds: ['ortho-vfr-step-1', 'ortho-vfr-step-2', 'ortho-vfr-step-3'],
+      },
+    ],
+    keywords: ['ریتینر شفاف', 'Essix', 'وکیوم فرم', 'ترموپلاستیک', 'PETG', 'پرداخت لبه'],
+    images: ['img-p4-ortho-vacuum-and-wire-retainers'],
+    referenceIds: ['ref-proffit-6e', 'ref-phillips-13e'],
+    relatedTaskIds: ['ortho-hawley-appliance-design', 'ortho-cast-trimming-bases', 'ortho-typodont-brackets'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'ortho-wire-ligature-elastomeric',
+    slug: 'orthodontics-archwire-engagement-elastomeric-and-steel-ligature-tying',
+    categoryId: 'cat-orthodontics',
+    titleFa: 'نصب سیم قوسی ارتودنسی (Archwire Engagement) با کش‌های الاستومری (O-Rings) و بستن سیم لیگاچور فلزی ایمن',
+    titleEn: 'Orthodontic Archwire Seating, Elastomeric O-Ring Tying, Stainless Steel Ligature & Distal Cut',
+    shortDescription:
+      'نصب صحیح سیم قوسی اولیه NiTi در شیار براکت‌های بندشده تایپودونت، قراردادن کش‌های O-Ring با هموستات متیو بدون پاره کردن، پیچاندن سیم لیگاچور استنلس‌استیل ۰٫۰۱۰ اینچی (Figure-8 / تک‌حلقه) با پیچ متوازن و مخفی‌کردن سر بریده سیم زیر بال براکت و چیدن ایمن ته سیم دیستال.',
+    fullIntroduction:
+      'بستن دقیق سیم در شیار (Slot) براکت نه تنها نیرو را به دندان منتقل می‌کند بلکه اگر سر تیز لیگاچور فلزی یا انتهای بیرون‌زدۀ سیم قوسی به درستی خم و چیده نشود، باعث زخم شدید لب و گونه می‌شود. تمرین مهارت کار با هموستات متیو و انبردست دیستال‌کاتر روی تایپودونت پیش‌شرط کلینیک ارتودنسی است.',
+    educationalRelevance:
+      'بسیاری از دانشجویان لیگاچور فلزی را بیش از حد می‌پیچانند تا وسط بال‌ها می‌شکند یا دنباله بریده‌شده سیم لیگاچور را به جای زیر شیار، به سمت بیرون لثه رها می‌کنند.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۷۵ دقیقه',
+    modelRequirement: 'تایپودونت ارتودنسی دارای براکت‌ها و تیوب‌های مولر باندشده، سیم قوسی NiTi و استیل، الاستومر و لیگاچور فلزی .010"',
+    toothSpecification: 'قوس کامل دندانی ماگزیلا و مندیبل دارای براکت ارتودنسی Edgewise/MBT',
+    learningObjectives: [
+      'شناخت علامت خط وسط (Midline Etch Mark) سیم قوسی و نشاندن کامل سیم درون شیار تمام براکت‌ها و تیوب مولر',
+      'نصب یکنواخت کش‌های الاستومری (O-Rings) با هموستات متیو و ابزار هدایتگر بدون پیچ‌خوردن یا پارگی کش',
+      'بستن لیگاچور فلزی ۰٫۰۱۰ اینچی به صورت تک‌حلقه و Figure-of-Eight، پیچاندن تحت کشش ملایم در زاویه ۴۵ درجه بدون پارگی سیم و برش با فاصله ۲ تا ۳ میلی‌متری',
+      'خم‌کردن کامل دم بریده‌شده لیگاچور به زیر سیم (Tucking) و بریدن انتهای سیم دیستال پشت تیوب مولر با انبردست Distal End Cutter ایمن',
+    ],
+    prerequisites: ['ortho-typodont-brackets', 'ortho-wire-bending-appliances'],
+    requiredInstruments: ['هموستات متیو (Mathieu Plier)، لیگاچور توکر (Ligature Director/Tucker)، انبردست کاتر لیگاچور (Pin & Ligature Cutter) و دیستال‌اندکاتر دارای نگهدارنده ایمنی'],
+    requiredMaterials: ['سیم قوسی NiTi سایز ۰٫۰۱۴ اینچ، حلقه کش‌های الاستومری O-Ring، سیم‌های لیگاچور پیش‌فرم .010" و موم ارتودنسی'],
+    instrumentIds: ['inst-band-pusher-distal-cutter', 'inst-bracket-tweezers-gauge', 'inst-ortho-pliers'],
+    materialIds: ['mat-ortho-ss-wire', 'mat-typodont-resin-teeth'],
+    preparation: [
+      'بررسی سلامت تمام بال‌های براکت‌ها و تمیزی داخل تیوب‌های بوکال مولرهای تایپودونت.',
+      'چک برش لبه کاتر ایمن دیستال‌کاتر (نگه‌داشتن قطعه سیم چیده‌شده بین فک‌ها تا به بیرون پرتاب نشود).',
+    ],
+    sections: [
+      {
+        id: 'ortho-lig-sec-1',
+        titleFa: 'زمان انتخاب لیگاچور فلزی در برابر کش الاستومری و جهت مخفی‌کردن دنباله',
+        titleEn: 'Steel Ligature vs Elastomeric Ties & Pigtail Tucking',
+        content:
+          'در مراحل چرخش شدید دندان یا زمانی که به نشست کامل و بی‌اصطکاک/فشرده سیم درون ته شیار (Full Slot Engagement) نیاز است یا برای کاهش پلاک‌پذیری در برخی بیماران، لیگاچور فلزی بر کش ارجح است؛ سر بریده شده لیگاچور (Pigtail) همواره باید به زیر شیار و بین براکت و سیم اصلی به سمت جینجیوال خم شود نه به سمت لبه تیز باکال.',
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'ortho-lig-step-1',
+        order: 1,
+        titleFa: 'هم‌راستاسازی خط وسط سیم NiTi، استقرار در تیوب‌های مولر و نصب کش‌های الاستومری',
+        titleEn: 'Archwire Midline Alignment & Elastomeric O-Ring Placement',
+        explanation:
+          'سیم NiTi را بر اساس علامت خط وسط بین دو سانترال تنظیم کرده، دو سر آن را داخل تیوب‌های مولر اول ببرید و با هموستات متیو، کش‌های الاستومری را ابتدا از زیر یک بال (مثلاً جینجیوال) انداخته و با چرخش نرم روی چهار بال هر براکت بنشانید.',
+        substeps: [
+          'اطمینان از نشستن کامل سیم درون شیار در هنگام چفت‌کردن کش با لیگاچور تاکر.',
+          'اجتناب از کشیدن مفرط کش در زاویه تند روی لبه براکت که کش را پاره کند.',
+        ],
+        importantNotes: ['در دندان‌هایی که چرخش دارند، کش باید کاملاً چهار بال را بگیرد؛ رهاکردن کش روی فقط دو بال کنترل چرخش را از دست می‌دهد.'],
+        qualityChecks: ['علامت خط وسط سیم منطبق با مدلاین، سیم درون شیارها کامل نشسته و کش‌ها سالم‌اند.'],
+        imageIds: ['img-ortho-braces-parts', 'img-p4-ortho-bracket-gauge-torque'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+      {
+        id: 'ortho-lig-step-2',
+        order: 2,
+        titleFa: 'بستن سیم لیگاچور فلزی .010" و مخفی‌کردن ایمن دنباله (Tucking)',
+        titleEn: 'Stainless Steel Ligature Tying & Safe Pigtail Tucking',
+        explanation:
+          'بر روی کانین و پرمولر دوم (و به شکل Figure-of-Eight روی دندان چرخیده)، حلقه سیم استیل را پشت چهار بال انداخته، در حالی که با فشار متوازن به سمت بیرون می‌کشید با هموستات متیو ۴ تا ۵ دور بپیچانید (توقف پیش از باریک‌شدن سیم)، با کاتر لیگاچور دنباله را به طول ۲–۳ م‌م ببرید و با نوک تاکر به زیر سیم قوسی به طرف لثه یا انسیزال خم و مخفی کنید.',
+        substeps: [
+          'لمس سطح بیرونی براکت‌های بسته‌شده با نوک انگشت دستکش‌دار: نباید هیچ لبه تیز سوزنی دستکش را پاره کند.',
+          'اجرای Figure-8 (تقاطع X روی براکت) روی یک دندان نمونه برای نمایش کنترل چرخش و گشتاور.',
+        ],
+        importantNotes: ['پیچاندن سیم فقط در جای خود بدون کشش ملایم رو به بیرون باعث شل‌ماندن حلقه پشت بال‌ها می‌شود، در حالی که کشش خیلی زیاد هنگام پیچاندن سیم را در نقطه تقاطع می‌بُرَد.'],
+        qualityChecks: ['لیگاچور محکم بدون لقی، تست دستکش بدون گیر و دنباله کاملاً زیر سیم اصلی پنهان است.'],
+        imageIds: ['img-ortho-braces-parts'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+      {
+        id: 'ortho-lig-step-3',
+        order: 3,
+        titleFa: 'برش انتهایی سیم پشت تیوب مولر با Distal End Cutter و تست نهایی ایمنی',
+        titleEn: 'Flush Distal End Cutting & Soft-Tissue Safety Audit',
+        explanation:
+          'اضافه سیم بیرون‌زده از پشت تیوب باکال مولر را با انبردست Distal End Cutter دقیقاً مماس با لبه خلفی تیوب (یا با ۲ م‌م فاصله در صورتی که سیم حرارتی خم‌شونده/Cinch-Back باشد) در حالی که فک ابزار تکه‌بریده‌شده را نگه می‌دارد قطع کنید و با انگشت تمام طول قوس را برای کشف تیزی آزمایش نمایید.',
+        substeps: [
+          'بررسی عینک ایمنی اپراتور هنگام برش سیم‌های فلزی در همه حال.',
+          'دفع تکه‌های کوچک سیم بریده‌شده داخل Safety Box و نه روی میز یا زمین.',
+        ],
+        importantNotes: ['استفاده از سیم‌چین معمولی به جای Distal End Cutter ایمن باعث پرتاب پرسرعت قطعه سیم تیز به سمت چشم یا حلق می‌شود!'],
+        qualityChecks: ['هیچ زائده تیزی پشت تیوب مولر یا روی براکت‌ها وجود ندارد و سیم‌ها ایمن دفع شده‌اند.'],
+        imageIds: ['img-ortho-braces-parts'],
+        referenceIds: ['ref-proffit-6e', 'ref-cdc-dental-2016'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی بیماران، در پایان هر جلسه قبل از بلندشدن بیمار از روی یونیت، هم خود اپراتور و هم بیمار با زبان نواحی انتهای تیوب و براکت‌ها را برای نبود لبه تیز تست می‌کنند.'],
+    checkpoints: [
+      {
+        id: 'ortho-lig-cp-1',
+        title: 'آزمون لمسی دستکش بدون پارگی بر تمام براکت‌ها و انتهای تیوب‌ها',
+        description: 'سیم در شیار نشسته، لیگاچور محکم و دنباله‌ها زیر سیم مخفی، و انتهای دیستال مماس بریده شده است.',
+        relatedStepIds: ['ortho-lig-step-1', 'ortho-lig-step-2', 'ortho-lig-step-3'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'ortho-lig-mk-1',
+        title: 'رهای دنباله بریده‌شده لیگاچور رو به لب یا استفاده از کاتر معمولی در انتهای تیوب',
+        cause: 'کوتاه‌نکردن به اندازه ۲–۳ م‌م یا فراموش‌کردن خم‌کردن دنباله به زیر سیم با تاکر.',
+        whyItMatters: 'باعث زخم شدید مخاط باکال/لب و خطر آسیب چشمی ناشی از پرتاب سیم بریده می‌شود.',
+        prevention: 'همیشه تست دستکش را روی کل قوس انجام دهید و فقط از دیستال‌اندکاتر قفل‌دار استفاده کنید.',
+        relatedStepIds: ['ortho-lig-step-2', 'ortho-lig-step-3'],
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'ortho-lig-ev-1',
+        title: 'استقرار سیم در شیار، کیفیت لیگاچور فلزی و الاستومری، و ایمنی برش دیستال',
+        acceptanceThreshold: 'نشست کامل سیم، کش‌های سالم، لیگاچور محکم بدون لقی، مخفی‌سازی کامل Pigtail و نبود تیزی دیستال.',
+        rejectionCriteria: 'پارگی لیگاچور، برآمدگی سوزنی بیرون‌زده یا برش بیش از ۱ م‌م سیم بیرون از تیوب مولر.',
+        referenceIds: ['ref-proffit-6e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'ortho-lig-del-1',
+        title: 'تایپودونت ارتودنسی سیم‌گذاری‌شده با ترکیب کش O-Ring، لیگاچور فلزی و برش دیستال',
+        description: 'تحویل تایپودونت همراه با تست دستکش سالم توسط استاد.',
+        requiredCount: 1,
+        criteria: ['هم‌راستایی خط وسط سیم', 'محکمی لیگاچورها و مخفی‌بودن دنباله‌ها', 'برش تمیز و ایمن دیستال تیوب'],
+        isMandatory: true,
+        relatedStepIds: ['ortho-lig-step-1', 'ortho-lig-step-2', 'ortho-lig-step-3'],
+      },
+    ],
+    keywords: ['لیگاچور', 'استالستومر', 'O-Ring', 'Archwire', 'دیستال کاتر', 'هموستات متیو'],
+    images: ['img-ortho-braces-parts', 'img-p4-ortho-bracket-gauge-torque'],
+    referenceIds: ['ref-proffit-6e', 'ref-cdc-dental-2016'],
+    relatedTaskIds: ['ortho-typodont-brackets', 'ortho-wire-bending-appliances', 'ped-space-maintainers-band-loop'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+
+  // =========================================================================
+  // 10. ORAL RADIOLOGY (+5)
+  // =========================================================================
+  {
+    id: 'rad-film-mounting-landmarks',
+    slug: 'oral-radiology-full-mouth-film-mounting-and-anatomical-landmarks',
+    categoryId: 'cat-oral-radiology',
+    titleFa: 'چیدمان استاندارد ست کامل رادیوگرافی دهان (Full-Mouth Survey Mounting) بر اساس دات برجسته و لندمارک‌های آناتومیک',
+    titleEn: 'Full-Mouth Radiographic Mounting (Labial Mounting): Raised Dot Rule & Anatomical Orientation',
+    shortDescription:
+      'تشخیص جهت دید استاندارد لبیال (Labial Mounting: برآمدگی دات رو به بیننده) در فریم ۱۸ تایی آزمایشگاهی بدون مخلوط‌کردن سمت چپ و راست، افتراق فک بالا از پایین با شکل ریشه و انحنای منحنی اسپی، و تطبیق لندمارک‌های رادیوگرافیک هر ناحیه.',
+    fullIntroduction:
+      'جاگذاری وارونه یا جابه‌جایی راست و چپ حتی یک فیلم رادیوگرافی می‌تواند به اقدام روی دندان سمت اشتباه منجر شود. استاندارد آکادمی رادیولوژی دهان و فک و صورت، نمای لبیال (برآمدگی دات یا علامت R به سمت مشاهده‌گر، طوری که انگار روبه‌روی بیمار نشسته‌اید) و تکیه بر حداقل دو لندمارک آناتومیک در هر فیلم است.',
+    educationalRelevance:
+      'این تمرین تمام نشانه‌های رادیوگرافیک استخوانی و ریشه‌ای (مانند کانال انسیزیو، سینوس ماگزیلاری، زائده همولار/توبروزیتی، کانال مندیبولار، خط مایل خارجی و سمفیز) را به عنوان ابزار کنترل چیدمان آموزش می‌دهد.',
+    difficulty: 'introductory',
+    estimatedDuration: '۷۵ دقیقه',
+    modelRequirement: 'ست کامل ۱۸ عددی رادیوگرافی دهان آموزشی (۴ بایت‌وینگ + ۱۴ پری‌اپیکال کدگذاری‌نشده)، نگاتوسکوپ و قاب مانتینگ ۱۸ خانه‌ای',
+    toothSpecification: 'چیدمان کامل دهانی: انسیزورها، کانین‌ها، پرمولرها و مولرهای هر چهار کوادرانت',
+    learningObjectives: [
+      'اعمال قاعده نمای لبیال (Labial Mounting): قرارگیری دات برجسته فیلم (Convex Dot) به سمت چشم مشاهده‌گر (سمت چپ بیننده = سمت راست فک)',
+      'افتراق سریع فک بالا از فک پایین: مولرهای بالا (۳ ریشه در برابر ۲ ریشه)، قدامی بالا (تاج پهن‌تر و کام، ریشه بلند کانین) و ریشه به سمت بالا در بالا و پایین در پایین',
+      'تایید کوادرانت از روی منحنی اسپی (منحنی لبخند رو به بالا در دیستال)، کاهش سایز از مولر به پرمولر و جابه‌جایی توبروزیتی/راموس در لبه دیستال فیلم',
+      'شناسایی حداقل ۱۰ لندمارک آناتومیک شاخص برای چک نهایی هر خانه قاب مانتینگ',
+    ],
+    prerequisites: ['rad-landmarks-errors-interpretation'],
+    requiredInstruments: ['نگاتوسکوپ با ماسک کدر، قاب مانت ۱۸ تایی، دستکش تمیز نخی یا نیتریل بدون پودر برای لمس لبه‌های فیلم و ذره‌بین مطالعه'],
+    requiredMaterials: ['ست ۱۸ عددی فیلم‌های آموزشی مخلوط‌شده بدون برچسب کوادرانت'],
+    instrumentIds: ['inst-xcp-film-holders'],
+    materialIds: ['mat-ppe-barriers'],
+    preparation: [
+      'تمیزکردن صفحه نگاتوسکوپ و گرفتن دستکش تمیز بدون پودر پیش از دست‌زدن به فیلم‌ها (پیشگیری از اثر انگشت روی امولسیون).',
+      'بررسی همه فیلم‌ها با انگشت برای قراردادن همه نقاط برجسته (Raised Dot) رو به بالا.',
+    ],
+    sections: [
+      {
+        id: 'rad-mnt-sec-1',
+        titleFa: 'منطق نمای لبیال (Labial Mounting) و قانون ریشه و لبخند',
+        titleEn: 'Labial Mounting & Smile-Curve Quadrant Rule',
+        content:
+          'در مانت لبیال، بخش محدب دات به طرف بیننده است (در تصاویر دیجیتال نیز حرف A/علامت سنسور مطابق نرم‌افزار رو به بیننده تنظیم می‌شود). وقتی فیلم صحیح ایستاده است، ریشه‌های فک بالا به سمت بالای صفحه و ریشه‌های فک پایین به سمت پایین اشاره می‌کنند و سطح اکلوزال دندان‌های خلفی به سمت انتهای دیستال اندکی به بالا خم می‌شود (لبخند منحنی اسپی).',
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'rad-mnt-step-1',
+        order: 1,
+        titleFa: 'جهت‌دهی دات برجسته به بالا و تفکیک ۳ گروه اصلی (قدامی، پرمولر/مولر، بایت‌وینگ)',
+        titleEn: 'Dot Orientation & Film Group Sorting',
+        explanation:
+          'تمام ۱۸ فیلم را روی نگاتوسکوپ به گونه‌ای پهن کنید که برآمدگی دات (Convex Side) به سمت شما باشد؛ سپس فیلم‌های عمودی (قدامی‌های ۶ تایی بالا و پایین)، افقی تک‌تاجی (پری‌اپیکال پرمولر و مولر ۸ تایی) و افقی دو-فکی (بایت‌وینگ ۴ تایی) را تفکیک کنید.',
+        substeps: [
+          'فراموش‌نکردن چرخش ۱۸۰ درجه‌ای فیلم اگر دات رو به بالا ولی فک وارونه بود.',
+          'تفکیک بایت‌وینگ پرمولر (شامل کانین و پرمولر) از بایت‌وینگ مولر.',
+        ],
+        importantNotes: ['در فیلم‌های بایت‌وینگ، سمت بالا همان فک بالا و سمت پایین فک پایین است و جهت مزیال-دیستال طبق منحنی اسپی به طرف بیرون قوس می‌رود.'],
+        qualityChecks: ['همه ۱۸ فیلم دارای دات رو به بیننده و به ۳ دسته صحیح تفکیک شده‌اند.'],
+        imageIds: ['img-p4-rad-film-mounting-landmarks'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+      {
+        id: 'rad-mnt-step-2',
+        order: 2,
+        titleFa: 'تعیین فک بالا و پایین و چپ و راست با لندمارک‌های آناتومیک و نصب در قاب',
+        titleEn: 'Anatomical Landmark Confirmation & Frame Mounting',
+        explanation:
+          'بر اساس لندمارک‌ها هر فیلم را سر جای خود بگذارید: در قدام بالا سوراخ انسیزیو، سپتوم بینی و سینوس/کف بینی؛ در خلف بالا کف سینوس ماگزیلاری، زاویه V شکل زیگوماتیک و توبروزیتی؛ در قدام پایین سمفیز چانه و فورامن لینگوال؛ در خلف پایین کانال مندیبولار، خط میلوهیوئید و خط مایل خارجی و راموس؛ و برای تعیین چپ/راست انحنای لبخند و قرارگیری دندان کوچک‌تر در مزیال را چک کنید.',
+        substeps: [
+          'بررسی ترتیب ردیف‌ها: توبروزیتی یا راموس همیشه در لبه خارجی (دیستال‌ترین لبه قاب) قرار می‌گیرند.',
+          'همخوانی خط بین دندان‌ها در بایت‌وینگ با پری‌اپیکال‌های هم‌سمت.',
+        ],
+        importantNotes: ['اگر مولر سوم در یک طرف باشد و در بایت‌وینگ و پری‌اپیکال هماهنگ نشود، فوری نشان‌دهنده جابه‌جایی راست و چپ است!'],
+        qualityChecks: ['هر ۱۸ فیلم بدون چپ و راست شدن در خانه صحیح خود داخل قاب مانت قرار گرفته‌اند.'],
+        imageIds: ['img-p4-rad-film-mounting-landmarks', 'img-rad-periapical-molar', 'img-rad-periapical-anterior'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+      {
+        id: 'rad-mnt-step-3',
+        order: 3,
+        titleFa: 'بازبینی متقاطع (Cross-Checking) ۱۸ خانه روی نگاتوسکوپ و ثبت نقشه لندمارک‌ها',
+        titleEn: 'Cross-Checking Full-Mouth Survey & Landmark Inventory',
+        explanation:
+          'کل قاب تکمیل‌شده را روی نگاتوسکوپ قرار دهید و از راست بالا تا چپ پایین جریان پیوسته دندان‌ها (وجود دندان مشترک یا ترمیم مشخص بین فیلم کانین و پرمولر و مولر) را بازرسی کرده و حداقل ۲ لندمارک تاییدی برای هر منطقه روی برگه گزارش بنویسید.',
+        substeps: [
+          'بررسی همخوانی ترمیم‌ها، روکش‌ها یا ریشه‌های عصب‌کشی‌شده بین بایت‌وینگ و پری‌اپیکال هم‌کوادرانت.',
+          'اطمینان از پوشاندن کناره‌های شفاف قاب جهت جلوگیری از خیرگی نور (Glare).',
+        ],
+        importantNotes: ['مقایسه وجود یک ترمیم آمالگام یا شکل کانال مشترک بین دو فیلم مجاور قطعی‌ترین آزمون چک خطای چپ/راست پس از مانت است.'],
+        qualityChecks: ['تطابق ۱۰۰٪ چیدمان ۱۸ فیلم، نبود خطای دات یا چپ-راست و صحت فهرست لندمارک‌ها.'],
+        imageIds: ['img-p4-rad-film-mounting-landmarks'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    clinicalLabNotes: ['در سیستم‌های رادیوگرافی دیجیتال نیز تنظیمات Orientation یا برچسب L/R نرم‌افزار باید همواره قبل از ثبت در پرونده بیمار بر مبنای همین استاندارد لبیال چک شود.'],
+    checkpoints: [
+      {
+        id: 'rad-mnt-cp-1',
+        title: 'تطابق کامل ۱۸ فیلم مانت‌شده از نظر دات لبیال، فک، کوادرانت و تطابق بین‌فیلمی',
+        description: 'کل مجموعه ۱۸ تایی بر اساس دات و لندمارک‌ها در قاب بدون جابه‌جایی کوادرانت نصب شده است.',
+        relatedStepIds: ['rad-mnt-step-1', 'rad-mnt-step-2', 'rad-mnt-step-3'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'rad-mnt-mk-1',
+        title: 'برعکس قراردادن دات (مانت لینگوال به جای لبیال) یا جابه‌جاکردن سمت راست و چپ',
+        cause: 'تفاوت قائل نشدن بین دید روبه‌روی بیمار (Labial) و دید خود بیمار (Lingual) یا توجه نکردن به منحنی اسپی.',
+        whyItMatters: 'موجب تشخیص دندان سمت مخالف به عنوان دندان ضایعه‌دار می‌شود.',
+        prevention: 'همیشه دات محدب را رو به خود بگیرید و پیوستگی ترمیم‌ها بین فیلم پرمولر و مولر و بایت‌وینگ را تطبیق دهید.',
+        relatedStepIds: ['rad-mnt-step-1', 'rad-mnt-step-2'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'rad-mnt-ev-1',
+        title: 'صحت مانت ۱۸ فیلم، تشخیص لندمارک‌های بالا/پایین و نبود خطای سمت',
+        acceptanceThreshold: 'چیدمان صحیح ۱۰۰٪ تمام ۱۸ فیلم با دات رو به بالا و شناسایی درست لندمارک‌ها.',
+        rejectionCriteria: 'هرگونه جابه‌جایی راست/چپ، بالا/پایین یا دات رو به پشت.',
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'rad-mnt-del-1',
+        title: 'قاب کامل ۱۸ فیلم مانت‌شده استاندارد لبیال به همراه کاربرگ لندمارک‌ها',
+        description: 'تحویل قاب مانت روی نگاتوسکوپ برای بازبینی کامل ۱۸ خانه توسط استاد.',
+        requiredCount: 1,
+        criteria: ['دات محدب رو به بیننده در تمام ۱۸ فیلم', 'تطابق ۱۰۰٪ کوادرانت‌ها', 'ثبت صحیح لندمارک‌ها'],
+        isMandatory: true,
+        relatedStepIds: ['rad-mnt-step-1', 'rad-mnt-step-2', 'rad-mnt-step-3'],
+      },
+    ],
+    keywords: ['مانت رادیوگرافی', 'Labial Mounting', 'لندمارک رادیولوژی', 'دات برجسته', 'منحنی اسپی'],
+    images: ['img-p4-rad-film-mounting-landmarks', 'img-rad-periapical-molar', 'img-rad-periapical-anterior'],
+    referenceIds: ['ref-white-pharoah-8e'],
+    relatedTaskIds: ['rad-landmarks-errors-interpretation', 'rad-slob-localization', 'rad-periapical-bitewing'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'rad-slob-localization',
+    slug: 'oral-radiology-buccal-object-rule-slob-localization-simulation',
+    categoryId: 'cat-oral-radiology',
+    titleFa: 'تعیین موقعیت سه‌بعدی باکال-لینگوال به کمک قانون SLOB (Same Lingual, Opposite Buccal) روی سر فانتوم',
+    titleEn: '3D Buccal-Lingual Localization Using the SLOB (Buccal Object) Rule on Phantom Head',
+    shortDescription:
+      'اجرای تکنیک تغییر زاویه افقی تیوب اشعه (۲۰ درجه مزیال یا دیستال در برابر زاویه عمود استاندارد) بر روی مدل رادیولوژی یا نمونه شبیه‌سازی‌شده برای تفکیک دو ریشه/کانال هم‌پوشان (مانند پرمولر اول بالا و ریشه مزیال مولر پایین) یا مکان‌یابی جسم/دندان نهفته به کمک قانون SLOB.',
+    fullIntroduction:
+      'رادیوگرافی معمولی یک تصویر دوبعدی از یک ساختار سه‌بعدی است؛ لذا اجسام با عمق باکولینگوالی متفاوت روی هم می‌افتند. تغییر زاویه افقی تیوب اشعه بین دو تصویر و ردیابی جهت حرکت جسم متحرک نسبت به دندان مرجع (Same Lingual, Opposite Buccal) باکالی یا لینگوالی‌بودن هر ساختار را آشکار می‌کند.',
+    educationalRelevance:
+      'بسیاری از دانشجویان در کاربرد قانون SLOB جهت حرکت «اشعه/هد تیوب» را با جهت «نگاه به تصویر» اشتباه می‌گیرند؛ این تمرین با مدل فیزیکی فانتوم و نمودار بصری، مکانیزم پارالاکس (Parallax) را کاملاً شفاف می‌سازد.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۷۵ دقیقه',
+    modelRequirement: 'فانتوم سر رادیولوژی (DXTRR) با دندان دوکاناله یا شیء نشانگر سربی در باکال/لینگوال، و مجموعه جفت رادیوگرافی‌های زاویه‌دار آموزشی',
+    toothSpecification: 'پرمولر اول بالا (#14/#24) و مولر اول پایین (#36/#46) دارای دو کانال روی هم افتاده',
+    learningObjectives: [
+      'درک اصل فیزیکی پارالاکس: جسم دورتر از منبع اشعه (نزدیک‌تر به فیلم = لینگوال) در تصویر در همان جهت حرکت تیوب (Same) دیده می‌شود',
+      'اجرای تنظیم زاویه افقی ۲۰ درجه مزیالی یا دیستالی تیوب بدون تغییر زاویه عمودی روی فانتوم رادیولوژی (یا نمایش تغییر محور تیوب بدون تابش کلینیکی غیرمجاز)',
+      'تفکیک کانال باکال و پالاتال پرمولر بالا و کانال مزیوباکال از مزیولینگوال مولر پایین در جفت تصاویر اندو-رادیولوژی',
+      'تعیین مکان باکالی یا لینگوالی یک دندان نهفته یا جسم خارجی رادیواپک نسبت به ریشه‌های قوس دندانی',
+    ],
+    prerequisites: ['rad-periapical-bitewing', 'endo-working-length-radiograph'],
+    requiredInstruments: ['ست رادیوگرافی فانتوم (تیوب تمرینی/مدل آموزشی، هولدر XCP بدون رینگ تغییریافته یا خط‌کش زاویه) و نگاتوسکوپ با جفت تصاویر SLOB'],
+    requiredMaterials: ['جفت تصاویر SLOB آموزشی کدبندی‌شده و مدل دو-سوزنی باکولینگوال روی بلوک آموزشی'],
+    instrumentIds: ['inst-xcp-film-holders'],
+    materialIds: ['mat-typodont-resin-teeth'],
+    preparation: [
+      'چک‌کردن تراز لبیال هر دو فیلم جفت SLOB (یکی زاویه مستقیم و دیگری زاویه مزیالی یا دیستالی ثبت‌شده) بر روی نگاتوسکوپ.',
+      'ثبت صریح جهت حرکت تیوب روی برگه: برای مثال «تیوب ۲۰ درجه به سمت مزیال شیفت داده شد».',
+    ],
+    sections: [
+      {
+        id: 'rad-slob-sec-1',
+        titleFa: 'رمزگشایی سریع SLOB در ۴ گام استاندارد',
+        titleEn: 'Four-Step SLOB Decoding Algorithm',
+        content:
+          '۱) بدانید کدام تصویر مستقیماً (Orthogonal) و کدام با زاویه شیفت گرفته‌شده و تیوب به کدام سمت (مزیال یا دیستال) حرکت کرده است؛ ۲) ساختار ثابت مرجع (مانند کل تاج دندان) را در هر دو تصویر بشناسید؛ ۳) ببینید جسم مجهول (یا یک کانال مشخص مثل فایل دارای نوار رادیواپک/خم خاص) در تصویر شیفت‌یافته نسبت به دندان مرجع به سمت مزیال رفته یا دیستال؛ ۴) اگر حرکت در همان سمت شیفت تیوب بود -> Lingual/Palatal (Same) و اگر برعکس بود -> Buccal (Opposite).',
+        referenceIds: ['ref-white-pharoah-8e', 'ref-cohen-12e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'rad-slob-step-1',
+        order: 1,
+        titleFa: 'آزمایش فیزیکی پارالاکس با دو شیء هم‌راستا و نور چراغ‌قوه/مدل آموزشی',
+        titleEn: 'Physical Parallax Benchtop Verification',
+        explanation:
+          'روی میز نورانی، دو میلۀ عمودی رنگی (یکی جلوتر = باکال و دیگری عقب‌تر نزدیک صفحه = لینگوال) قرار دهید، با منبع نور از روبه‌رو هم‌پوشانی را ببینید و سپس منبع نور را ۲۰ درجه به چپ (مزیال) ببرید و روی صفحه مشاهده کنید که سایه جسم عقب (لینگوال) به سمت چپ (همان جهت منبع) و سایه جسم جلو (باکال) به سمت راست (مخالف) حرکت می‌کند.',
+        substeps: [
+          'تکرار با حرکت منبع نور به راست (دیستال) برای تثبیت شهود فضایی.',
+          'تطبیق نام‌گذاری سمت مزیال و دیستال در جفت رادیوگرافی.',
+        ],
+        importantNotes: ['در شبیه‌سازی، هیچ تابش واقعی اشعه ایکس خارج از استاندارد ایمنی آزمایشگاه رادیولوژی فانتوم انجام نمی‌شود و پارامترهای دستگاه صرفاً تابع دستورالعمل ایمنی آزمایشگاه است.'],
+        qualityChecks: ['درک قطعی مکانیزم پارالاکس و ارتباط آن با فاصله تا سنسور/فیلم تایید شد.'],
+        imageIds: ['img-p4-rad-slob-buccal-object-rule'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+      {
+        id: 'rad-slob-step-2',
+        order: 2,
+        titleFa: 'تنظیم زاویه ۲۰ درجه مزیالی/دیستالی مخروط اشعه در فانتوم با هولدر روی پرمولر و مولر',
+        titleEn: '20° Horizontal Cone Shift Setup on Phantom Head',
+        explanation:
+          'فیلد هولدر XCP را روی پرمولر اول بالا و سپس مولر اول پایین در فانتوم تنظیم کنید؛ ابتدا هم‌راستایی مستقیم (۰ درجه افقی) با سطح باکال را بسازید و سپس زاویه مخروط اشعه را ۲۰ درجه به سمت مزیال (یا ۲۰ درجه به سمت دیستال در مولر پایین برای گشودن کانال‌ها) بدون خروج شعاع از دایره هولدر (Cone-Cut Avoidance) تمرین کنید.',
+        substeps: [
+          'رعایت پوشش کامل فیلم توسط دایره مخروط حتی با تغییر ۲۰ درجه افقی.',
+          'اجتناب از حرکت ناخواسته زاویه عمودی و خم‌کردن سنسور داخل کام فانتوم.',
+        ],
+        importantNotes: ['در شیفت افقی بزرگ‌تر از ۳۰ درجه در پرمولرها خطر ایجاد Cone-Cut یا اعوجاج شدید شدید می‌شود؛ ۲۰ درجه میزان استاندارد کتاب وایت و فارو است.'],
+        qualityChecks: ['زاویه ۲۰ درجه مزیالی/دیستالی با مرکزیت کافی بر روی فیلم تنظیم شده است.'],
+        imageIds: ['img-p4-rad-slob-buccal-object-rule', 'img-p4-rad-cone-positioning-alignment'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+      {
+        id: 'rad-slob-step-3',
+        order: 3,
+        titleFa: 'حل ۵ مورد تشخیصی جفت رادیوگرافی‌های SLOB (کانال‌های اندو و دندان نهفته)',
+        titleEn: 'Diagnostic Case Solving on Paired SLOB Radiographs',
+        explanation:
+          'بر روی نگاتوسکوپ ۵ سری جفت رادیوگرافی آموزشی (شامل دو کانال مزیال مولر پایین، دو ریشه پرمولر بالا و دندان نهفته کانین ماگزیلاری) را با رعایت مانت لبیال بررسی، جهت حرکت جسم مجهول در تصویر شیفت‌یافته را ثبت و موقعیت آن (باکالی یا لینگوالی/پالاتال) را با استدلال مکتوب اعلام نمایید.',
+        substeps: [
+          'مشخص‌کردن جهت مزیال در تصویر با استفاده از دندان‌های قدامی یا پرمولرها پیش از قضاوت.',
+          'تست هر مورد یک بار دیگر با قانون «Same = Lingual, Opposite = Buccal».',
+        ],
+        importantNotes: ['اشتباه در تشخیص مزیال و دیستال تصویر قبل از اجرای SLOB کل پاسخ را برعکس می‌کند؛ همیشه اول مانت لبیال را چک کنید.'],
+        qualityChecks: ['هر ۵ سناریو با استدلال کامل مکتوب و بدون خطا حل شده‌اند.'],
+        imageIds: ['img-p4-rad-slob-buccal-object-rule', 'img-p4-endo-working-length-radiograph'],
+        referenceIds: ['ref-white-pharoah-8e', 'ref-cohen-12e'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی رادیولوژی واقعی کلینیکی، اصول ALARA رعایت شده و تنها در صورت اندیکاسیون تشخیصی دو تصویر با زوایای مختلف تهیه می‌گردد یا در موارد پیچیده CBCT بررسی می‌شود.'],
+    checkpoints: [
+      {
+        id: 'rad-slob-cp-1',
+        title: 'کاربرد دقیق قانون SLOB در ۵ کیس استاندارد بدون اشتباه در جهت مزیال/دیستال',
+        description: 'زاویه‌دهی ۲۰ درجه افقی روی فانتوم درست بوده و تمام ۵ مورد رادیوگرافیک درست تشخیص داده شدند.',
+        relatedStepIds: ['rad-slob-step-1', 'rad-slob-step-2', 'rad-slob-step-3'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'rad-slob-mk-1',
+        title: 'جابه‌جا گرفتن سمت باکال و لینگوال به دلیل اشتباه در جهت حرکت تیوب یا وارونه‌مانت‌کردن فیلم',
+        cause: 'توجه نکردن به اینکه تیوب به مزیال رفته است یا دیستال و فراموشی موقعیت لبیال تصویر.',
+        whyItMatters: 'باعث شناسایی اشتباه فایل داخل کانال مزیوباکال به جای مزیولینگوال یا مسیر جراحی غلط دندان نهفته می‌شود.',
+        prevention: 'همیشه ابتدا هر دو تصویر را لبیال مانت کنید، مزیال را مشخص نمایید و فلش حرکت تیوب را بالای فیلم بکشید.',
+        relatedStepIds: ['rad-slob-step-3'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'rad-slob-ev-1',
+        title: 'صحت پاسخ ۵ کیس SLOB و تسلط بر تنظیم ۲۰ درجه مخروط در فانتوم',
+        acceptanceThreshold: 'تشخیص صحیح ۱۰۰٪ هر ۵ کیس با توضیح منطقی و زاویه ۲۰ درجه بدون Cone-Cut در فانتوم.',
+        rejectionCriteria: 'خطای برعکس خواندن باکال/لینگوال یا ایجاد هم‌پوشانی ناقص در فانتوم.',
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'rad-slob-del-1',
+        title: 'کاربرگ حل‌شده ۵ سناریوی SLOB به همراه نمایش تنظیم شیفت ۲۰ درجه روی فانتوم',
+        description: 'تحویل برگه گزارش کیس‌ها و نمایش فیزیکی زاویه هولدر به استاد.',
+        requiredCount: 1,
+        criteria: ['استدلال صحیح SLOB برای ۵ مورد', 'پرهیز از Cone-Cut در شیفت ۲۰ درجه'],
+        isMandatory: true,
+        relatedStepIds: ['rad-slob-step-1', 'rad-slob-step-2', 'rad-slob-step-3'],
+      },
+    ],
+    keywords: ['قانون SLOB', 'Buccal Object Rule', 'پارالاکس', 'شیفت افقی', 'رادیولوژی اندو', 'مکان یابی'],
+    images: ['img-p4-rad-slob-buccal-object-rule', 'img-p4-endo-working-length-radiograph'],
+    referenceIds: ['ref-white-pharoah-8e', 'ref-cohen-12e'],
+    relatedTaskIds: ['endo-working-length-radiograph', 'rad-film-mounting-landmarks', 'rad-periapical-bitewing'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'rad-panoramic-orientation-errors',
+    slug: 'oral-radiology-panoramic-positioning-and-error-identification',
+    categoryId: 'cat-oral-radiology',
+    titleFa: 'اصول پوزیشن‌دهی سر فانتوم در دستگاه پانورامیک (OPG) و تشخیص خطاهای موقعیت چانه، زبان و قدامی-خلفی',
+    titleEn: 'Panoramic (OPG) Head Positioning, Focal Trough Alignment & Error Recognition',
+    shortDescription:
+      'تنظیم سر فانتوم یا مدل سر در سه صفحه پانورامیک (صفحه ساژیتال میانی، صفحه فرانکفورت و شیار بایت‌بلاک در ناحیه کانونی Focal Trough)، چفت‌کردن پشت سر و تراز کردن زبان به کام؛ همراه با تشخیص خطاهای کلاسیک در تصاویر OPG آموزشی (لبخند معکوس، لبخند اغراق‌آمیز، باریک یا پهن‌شدن قدامی‌ها، سایه گردنبند و شبح حلقه).',
+    fullIntroduction:
+      'دستگاه پانورامیک تنها لایه نعل‌اسبی سه‌بعدی باریکی به نام «ناحیه کانونی» (Focal Trough) را شفاف تصویربرداری می‌کند؛ با جابه‌جایی جزئی سر به جلو یا عقب، بالا یا پایین آمدن چانه، یا چسبانده‌نشدن زبان به سقف کام، تصویر دندان‌ها به صورت تار، باریک، پهن یا در زیر ریشه‌ها تیره می‌افتد.',
+    educationalRelevance:
+      'تشخیص فوری علت خطا روی یک عکس پانورامیک (مثلاً باریک و تار شدن دندان‌های قدامی به علت جلوبودن سر فانتوم از بایت‌بلاک) از نیازهای اصلی بخش رادیولوژی و آزمون‌های پره‌کلینیک است.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۷۵ دقیقه',
+    modelRequirement: 'ماکت سر فانتوم در دستگاه پانورامیک آموزشی (بدون تابش پرتو) همراه با بایت‌بلاک و آلبوم ۱۲ تصویر OPG خطادار آموزشی',
+    toothSpecification: 'تصویر کلی تمام فکین و سینوس‌ها و کندیل‌های مفصل گیجگاهی-فکی',
+    learningObjectives: [
+      'تنظیم دقیق سر روی دستگاه شبیه‌سازی با سه خط نور لیزر: ساژیتال میانی عمود، صفحه فرانکفورت افقی، و خط نیش/ترکیب در Focal Trough روی شیار بایت‌بلاک',
+      'شناخت نقش چسباندن زبان به سقف کام (Palatoglossal Air Space Elimination) و ایستادن صاف مهره‌های گردنی (حذف سایه رادیواپک خط وسط از خمیدگی گردن)',
+      'تشخیص خطاهای موقعیتی OPG در تصاویر نمونه: چانه بالا (اکلوژن صاف/لبخند معکوس و کام رادیواپک روی آپکس)، چانه پایین (لبخند اغراق‌شده V-شکل و بریدن آپکس پایین)، سر جلوتر از حد (قدامی‌های باریک و محو) و سر عقب‌تر از حد (قدامی‌های پهن و کج)',
+      'شناسایی سایه‌های شبحی (Ghost Images) ناشی از اشیای فلزی سمت مقابل (گوشواره، زنجیر، پیش‌بند سربی بالاآمده)',
+    ],
+    prerequisites: ['rad-equipment-protection', 'rad-film-mounting-landmarks'],
+    requiredInstruments: ['نگاتوسکوپ، مدل دستگاه پانورامیک آموزشی با خطوط لیزر و بایت‌بلاک یک‌بارمصرف کاورشده'],
+    requiredMaterials: ['ست تصاویر OPG آموزشی دارای خطاهای پوزیشن و آرتیفکت شبحی، روکش محافظ بایت‌بلاک'],
+    instrumentIds: ['inst-xcp-film-holders'],
+    materialIds: ['mat-ppe-barriers'],
+    preparation: [
+      'تمیزکردن استراحتگاه چانه، تکیه‌گاه پیشانی و نصب کاور محافظ روی بایت‌بلاک دستگاه آزمایشگاهی.',
+      'مرور خطوط آناتومیک صفحه فرانکفورت (لبه تحتانی حدقه چشم به لبه بالایی مجرای گوش) پیش از روشن‌کردن خطوط لیزر راهنما.',
+    ],
+    sections: [
+      {
+        id: 'rad-opg-sec-1',
+        titleFa: 'جدول سریع تشخیص خطای پوزیشن سر از روی ظاهر تصویر پانورامیک',
+        titleEn: 'Quick Diagnostic Key for Panoramic Positioning Errors',
+        content:
+          '• چانه بیش از حد بالا: صفحه اکلوزال صاف یا معکوس (Frowning) + هم‌پوشانی کام سفت بر ریشه‌های قدامی بالا؛\n• چانه بیش از حد پایین: لبخند اغراق‌آمیز شدید (Excessive Smile) + باریک و تارشدن ریشه انسیزورهای پایین و هم‌پوشانی استخوان هیوئید؛\n• قوس جلوتر از Focal Trough: انسیزورها باریک و تار و ستون مهره‌ها روی راموس؛\n• قوس عقب‌تر از Focal Trough: انسیزورها پهن، چاق و تار و سایه شبح مهره‌ها محو.',
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'rad-opg-step-1',
+        order: 1,
+        titleFa: 'تنظیم سه‌محوری سر مدل/فانتوم با خطوط لیزر در دستگاه شبیه‌سازی OPG',
+        titleEn: 'Three-Plane Laser Alignment on OPG Simulator',
+        explanation:
+          'سر مدل یا شبیه‌ساز را در حالت گردن کشیده و صاف بنشانید به طوری که دندان‌های قدامی دقیقاً در شیار بایت‌بلاک بنشینند (End-to-End)، خط نور ساژیتال میانی در خط وسط صورت، خط افقی صفحه فرانکفورت موازی زمین و خط کانونی روی ناحیه لترال/کانین قرار گیرد و نگهدارنده‌های گیجگاهی بسته شوند.',
+        substeps: [
+          'حذف فرضی اشیای فلزی گردن و گوش و قراردادن پیش‌بند سربی در پشت سر/شانه پایین‌تر از گردن.',
+          'شبیه‌سازی دستور بلع و چسباندن کل زبان به سقف کام پیش از شروع چرخش بازو.',
+        ],
+        importantNotes: ['در شبیه‌سازی و کلینیک واقعی، هرگز هنگام تنظیم خط فرانکفورت اجازه ندهید چانه بر لبه تکیه‌گاه به سمت جلو بخزد و گردن خم شود.'],
+        qualityChecks: ['هر سه خط راهنمای لیزری دقیق و فک در مرکز Focal Trough بدون کج‌شدگی جانبی تنظیم شده است.'],
+        imageIds: ['img-p4-rad-panoramic-opg-landmarks', 'img-p4-rad-basic-panoramic-anatomy'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+      {
+        id: 'rad-opg-step-2',
+        order: 2,
+        titleFa: 'تشخیص خطاهای موقعیت چانه، قدامی-خلفی و چرخش سر روی ۸ عکس OPG خطادار',
+        titleEn: 'Evaluating Positioning Errors on Sample OPG Films',
+        explanation:
+          'بر روی نگاتوسکوپ، ۸ تصویر پانورامیک خطادار آموزشی را بررسی کرده و برای هر کدام مشخص کنید: خطا چیست (چانه بالا/پایین، سر جلو/عقب، سر کج‌شدۀ راست/چپ، گردن قوزکرده، زبان نچسبیده به کام) و چه نشانه‌ای در تصویر (پهنای قدامی، منحنی اکلوزال، سایه سیاه بالای آپکس قدامی یا نابرابری عرض دو سمت) آن را ثابت می‌کند.',
+        substeps: [
+          'تفکیک سایه نوار سیاه هلالی (رادیولوسنسی هوا بین زبان و کام) روی ریشه‌های بالا به دلیل نچسبیدن زبان به کام.',
+          'تشخیص کج‌بودن سر (Tilt/Turn) از روی بزرگ‌تر شدن دندان‌های یک سمت در برابر کوچک‌شدن سمت دیگر.',
+        ],
+        importantNotes: ['وقتی سر به سمت راست چرخیده باشد، سمت راست به فیلم نزدیک‌تر شده و کوچک‌تر/باریک‌تر و سمت چپ دورتر و بزرگ‌تر دیده می‌شود.'],
+        qualityChecks: ['هر ۸ تصویر خطادار با ۱۰۰٪ تطابق علت و راهکار اصلاح ثبت شده‌اند.'],
+        imageIds: ['img-p4-rad-panoramic-opg-landmarks', 'img-p4-rad-basic-panoramic-anatomy'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+      {
+        id: 'rad-opg-step-3',
+        order: 3,
+        titleFa: 'شناسایی آرتیفکت‌های شبحی (Ghost Images) و انطباق ۲۰ لندمارک اصلی در OPG نرمال',
+        titleEn: 'Ghost Image Recognition & Normal OPG Landmark Mapping',
+        explanation:
+          'در عکس‌های دارای جسم فلزی یا پیش‌بند بالاآمده، تصویر واقعی در سمت وجود جسم و تصویر شبح آن (بالاتر، بزرگ‌تر و تارتر در سمت مقابل) را پیدا کنید؛ در پایان روی تصویر استاندارد OPG بیست لندمارک (کندیل، زائده کرونوئید، سوراخ چانه‌ای، کانال مندیبل، کام سخت، شاخک‌های بینی، سینوس، هیوئید، استایلوئید و غیره) را نام‌گذاری نمایید.',
+        substeps: [
+          'تمایز بین رادیواپسیتی هرمی وسط (پیش‌بند سربی بالاآمده روی چانه) از سایه سفید مهره‌ها.',
+          'بررسی پوشش کامل کندیل‌ها و لبه تحتانی مندیبل در OPG استاندارد.',
+        ],
+        importantNotes: ['یک تصویر شبحی (Ghost Image) همیشه در سمت مقابل جسم اصلی، در ارتفاع بالاتر و به صورت محو و پهن‌تر ظاهر می‌شود.'],
+        qualityChecks: ['تمام لندمارک‌ها و خطاهای شبحی در کارنمای آموزشی به درستی علامت‌گذاری شده‌اند.'],
+        imageIds: ['img-p4-rad-basic-panoramic-anatomy', 'img-p4-rad-panoramic-opg-landmarks'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    clinicalLabNotes: ['برنامه واقعی تصویربرداری پانورامیک با کمترین دوز ممکن (ALARA) و بر اساس اندیکاسیون تشخیصی تنظیم می‌شود.'],
+    checkpoints: [
+      {
+        id: 'rad-opg-cp-1',
+        title: 'تنظیم دقیق ۳ خط لیزر پانورامیک و تشخیص صحیح ۸ خطای پوزیشن و شبح',
+        description: 'مکانیزم خطاهای چانه، زبان، چرخش سر و شبح به طور کامل تحلیل و مستند شده است.',
+        relatedStepIds: ['rad-opg-step-1', 'rad-opg-step-2', 'rad-opg-step-3'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'rad-opg-mk-1',
+        title: 'اشتباه‌گرفتن خطای «سر جلوتر» با «سر عقب‌تر» یا «چانه بالا» با «چانه پایین»',
+        cause: 'حفظ‌نکردن قاعده انقباض/انبساط در Focal Trough و تغییرات خط لبخند اکلوزال.',
+        whyItMatters: 'در اصلاح پوزیشن منجر به حرکت سر در جهت برعکس و تکرار عکس غیراستاندارد می‌شود.',
+        prevention: 'به یاد بسپارید: سر جلو -> قدامی‌ها باریک (Narrow)، سر عقب -> قدامی‌ها پهن (Wide)؛ چانه پایین -> لبخند شدید (Smile)، چانه بالا -> اکلوزال صاف/اَخم (Frown).',
+        relatedStepIds: ['rad-opg-step-2'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'rad-opg-ev-1',
+        title: 'دقت پوزیشن‌دهی سه‌بعدی فانتوم و درصد صحت تشخیص خطاها و لندمارک‌های OPG',
+        acceptanceThreshold: 'تنظیم بدون خطای لیزرها، تشخیص درست ≥ ۸۵٪ خطاهای OPG و شناسایی دقیق ۲۰ لندمارک.',
+        rejectionCriteria: 'برعکس‌گویی خطای جلو/عقب یا بالا/پایین، یا ناتوانی در یافتن سایه هوا زیر کام.',
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'rad-opg-del-1',
+        title: 'گزارش تحلیل ۸ عکس OPG خطادار به همراه نقشه ۲۰ لندمارک تصویر پانورامیک نرمال',
+        description: 'تحویل برگه گزارش تکمیل‌شده و نمایش تنظیم سر فانتوم در دستگاه شبیه‌سازی.',
+        requiredCount: 1,
+        criteria: ['دقت تشخیص تمام خطاها و راهکار اصلاح', 'درستی ۲۰ لندمارک پانورامیک'],
+        isMandatory: true,
+        relatedStepIds: ['rad-opg-step-1', 'rad-opg-step-2', 'rad-opg-step-3'],
+      },
+    ],
+    keywords: ['پانورامیک', 'OPG', 'Focal Trough', 'خطاهای پانورامیک', 'لندمارک OPG', 'شبح رادیولوژی'],
+    images: ['img-p4-rad-panoramic-opg-landmarks', 'img-p4-rad-basic-panoramic-anatomy'],
+    referenceIds: ['ref-white-pharoah-8e'],
+    relatedTaskIds: ['rad-landmarks-errors-interpretation', 'rad-equipment-protection', 'rad-film-mounting-landmarks'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'rad-bisecting-angle-rescue',
+    slug: 'oral-radiology-bisecting-angle-technique-and-angulation-correction',
+    categoryId: 'cat-oral-radiology',
+    titleFa: 'تکنیک نیم‌ساز (Bisecting Angle Technique) و تصحیح خطاهای طویل‌شدن (Elongation) و کوتاه‌شدن (Foreshortening)',
+    titleEn: 'Bisecting-Angle Technique & Vertical Angulation Error Correction (Foreshortening vs Elongation)',
+    shortDescription:
+      'استقرار کنترل‌شده گیرنده در تماس با کام کم‌عمق یا کف دهان حساس، شناسایی زاویه میان محور طولی دندان و محور فیلم، اعمال خط نیم‌ساز فرضی و هدایت عمود پرتو اشعه بر خط نیم‌ساز (قانون ایزومتری سیزژینسکی) برای اصلاح تصاویر کشیده یا کوتاه‌شده.',
+    fullIntroduction:
+      'اگرچه تکنیک موازی (Paralleling) به دلیل دقت ابعادی و هندسی بدون اعوجاج استاندارد نخست پری‌اپیکال است، اما در مواقع وجود کام کم‌عمق، توروس بزرگ کامی، رفلکس شدید یا کودک با کف دهان تنگ، تکنیک نیم‌ساز (Bisecting) جایگزین حیاتی محسوب می‌شود. با این حال، کمی خطا در زاویه عمودی بلافاصله دندان را کشیده (Elongated) یا کوتاه (Foreshortened) نشان می‌دهد.',
+    educationalRelevance:
+      'این تمرین بر روی مدل سر فانتوم به دانشجو می‌آموزد چگونه بدون تکیه بر رینگ ثابت XCP و تنها با نگاه به صفحه اکلوزال افقی، زاویه عمودی صحیح را بیابد و خطای تصاویر مخدوش را در نوبت اصلاح تحلیل کند.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۷۵ دقیقه',
+    modelRequirement: 'فانتوم رادیولوژی با کام کم‌عمق/مانع، نگهدارنده غیرموازی/بایت‌بلوک ساده یا گیرنده دستی شبیه‌سازی‌شده (در آزمایشگاه بدون رهاکردن دست دانشجو در میدان پرتو)',
+    toothSpecification: 'انسیزورهای بالا، پرمولرها و مولرهای بالا و پایین روی مدل فانتوم',
+    learningObjectives: [
+      'درک قضیه ایزومتری سیزژینسکی (Cieszynski’s Rule of Isometry): مثلث‌های برابر هنگام عمودبودن اشعه مرکزی بر نیم‌ساز زاویه دندان-فیلم',
+      'تراز افقی صفحه اکلوزال قوس مورد نظر به موازات کف زمین (فک بالا برای بالا و در فک پایین با بازبودن دهان، صفحه اکلوزال پایین موازی زمین)',
+      'برقراری زاویه عمودی و افقی صحیح بدون استفاده از رینگ XCP با تکیه بر مقادیر میانگین راهنمای فکین و بررسی خط نیم‌ساز واقعی',
+      'تشخیص فوری علت کوتاه‌شدن تصویر (زاویه عمودی بیش از حد زیاد = Over-angulation) در برابر کشیده‌شدن تصویر (زاویه عمودی کم = Under-angulation) و نحوه اصلاح آن',
+    ],
+    prerequisites: ['rad-periapical-bitewing', 'rad-equipment-protection'],
+    requiredInstruments: ['مدل سر فانتوم رادیولوژی، گیره بایت‌بلوک غیررینگ‌دار (Snap-A-Ray / EEZEE-Grip)، نقاله زاویه‌یاب روی هد تیوب آموزشی'],
+    requiredMaterials: ['فیلم یا سنسور آموزشی شبیه‌سازی‌شده، مجموعه تصاویر دارای خطای کشیدگی، کوتاهی و Cone-Cut'],
+    instrumentIds: ['inst-xcp-film-holders'],
+    materialIds: ['mat-ppe-barriers'],
+    preparation: [
+      'چک‌کردن تراز صفحه اکلوزال فک بالا (خط آلا-تراگوس موازی زمین) یا فک پایین روی سر فانتوم.',
+      'یادآوری قاعده ایمنی: دانشجو یا اپراتور هرگز نباید گیرنده را هنگام تابش واقعی با دست خود نگه دارد؛ روی فانتوم فقط با گیره مکانیکی نگهدارنده کار می‌شود.',
+    ],
+    sections: [
+      {
+        id: 'rad-bis-sec-1',
+        titleFa: 'افتراق زاویه زیاد (Foreshortening) در برابر زاویه کم (Elongation)',
+        titleEn: 'Vertical Angulation Diagnostics: Foreshortening vs Elongation',
+        content:
+          'هر گاه مخروط اشعه با شیب بیش از حد تند عمودی بر خط نیم‌ساز بتابد (Over-angulation)، مثل تابش آفتاب ظهر روی جسم عمودی، سایه دندان کوتاه و چاق (Foreshortened) می‌شود؛ و برعکس اگر شیب زاویه عمودی خیلی کم و مسطح باشد (Under-angulation) مثل غروب آفتاب، تصویر ریشه‌ها بسیار دراز و کشیده (Elongated) شده و از لبه فیلم بیرون می‌افتد.',
+        referenceIds: ['ref-white-pharoah-8e', 'ref-pmc-siddique-2024'],
+      },
+    ],
+    steps: [
+      {
+        id: 'rad-bis-step-1',
+        order: 1,
+        titleFa: 'تراز صفحه اکلوزال فانتوم و جای‌گذاری گیرنده با گیره غیرموازی نزدیک سطح پالاتال/لینگوال',
+        titleEn: 'Occlusal Plane Leveling & Bisecting Receptor Placement',
+        explanation:
+          'سر فانتوم را طوری تنظیم کنید که صفحه اکلوزال فک هدف کاملاً افقی باشد؛ گیرنده را با گیره دستی فانتوم (مانند Snap-A-Ray) طوری در تماس با سطح پالاتال/لینگوال قرار دهید که ۲ م‌م لبه آن بیرون از لبه انسیزال/اکلوزال دندان بماند تا تاج بریده نشود و بدون خم‌کردن شدید لبه فیلم.',
+        substeps: [
+          'بررسی وجود حداقل ۲ میلی‌متر حاشیه ایمنی بالای لبه انسیزال.',
+          'اجتناب از خم‌شدگی فیلم در قوس تنگ کام که باعث پیچ‌خوردن ریشه در تصویر می‌شود.',
+        ],
+        importantNotes: ['خم‌کردن گوشه یا بدنه فیلم برای راحتی در کام یک خطای هندسی جدی ایجاد می‌کند که ریشه دندان را موج‌دار و غیرقابل‌اندازه‌گیری می‌سازد.'],
+        qualityChecks: ['صفحه اکلوزال افقی، حاشیه ۲ م‌م اکلوزال رعایت شده و گیرنده صاف در تماس با تاج و لثه قرار دارد.'],
+        imageIds: ['img-rad-techniques-errors-svg', 'img-p4-rad-cone-positioning-alignment'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+      {
+        id: 'rad-bis-step-2',
+        order: 2,
+        titleFa: 'محاسبه بصری خط نیم‌ساز، تنظیم زاویه عمودی عمود بر نیم‌ساز و زاویه افقی بین‌کانتاکتی',
+        titleEn: 'Imaginary Bisector Alignment & Tubehead Angulation',
+        explanation:
+          'زاویه بین محور طولی دندان و صفحه فیلم را نصف کرده و با نگاه از کنار فانتوم، محور مرکزی مخروط تیوب را عمود بر آن خط نیم‌ساز قرار دهید (بازه معمول قدام بالا +40° تا +50°، خلف بالا +20° تا +30°، قدام پایین −15° تا −25° و خلف پایین 0° تا −5°)، سپس در نمای بالا اشعه را موازی فضای بین‌دندانی (بدون هم‌پوشانی افقی کانتاکت‌ها) تنظیم نمایید.',
+        substeps: [
+          'سنجش تلاقی مخروط با زاویه عمودی و افقی روی کل سطح فیلم جهت پیشگیری از Cone-Cut.',
+          'اجرای شبیه‌سازی در ۴ منطقه (قدام و خلف بالا، قدام و خلف پایین).',
+        ],
+        importantNotes: ['در ماگزیلا زاویه مثبت (تیوب رو به پایین) و در مندیبل زاویه منفی (تیوب رو به بالا) است؛ فراموش‌کردن زاویه منفی در قدام پایین سایه سمفیز را خراب می‌کند.'],
+        qualityChecks: ['در همه ۴ منطقه مخروط عمود بر نیم‌ساز، هم‌راستا با کانتاکت و بدون برش لبه‌ای (Cone-Cut) تنظیم شده است.'],
+        imageIds: ['img-rad-techniques-errors-svg', 'img-p4-rad-cone-positioning-alignment'],
+        referenceIds: ['ref-white-pharoah-8e', 'ref-pmc-siddique-2024'],
+      },
+      {
+        id: 'rad-bis-step-3',
+        order: 3,
+        titleFa: 'تحلیل و اصلاح خطاهای هندسی (طول‌شدگی، کوتاهی، هم‌پوشانی افقی و خم‌شدگی فیلم)',
+        titleEn: 'Geometric Error Troubleshooting (Elongation, Foreshortening & Overlap)',
+        explanation:
+          'در مجموعه تصاویر خطادار آموزشی، موارد Elongation، Foreshortening، Horizontal Overlap و Dimensional Bending را شناسایی کنید و دقیقاً بر روی فانتوم نشان دهید برای اصلاح هر کدام تیوب باید چند درجه به بالا/پایین یا مزیال/دیستال حرکت کند.',
+        substeps: [
+          'تست اصلاح خطای Horizontal Overlap با ترازکردن پرتو از میان امبراژورها.',
+          'تثبیت تفاوت اعوجاج زائده زیگوماتیک در تکنیک نیم‌ساز مولر بالا در برابر تکنیک موازی.',
+        ],
+        importantNotes: ['در مولر بالا با تکنیک نیم‌ساز، به دلیل شیب مثبت زیاد، قوس زیگوماتیک اغلب روی ریشه‌های باکال مولر می‌افتد که با کاهش اندک زاویه و حرکت به دیستال یا استفاده از روش موازی حل می‌شود.'],
+        qualityChecks: ['تشخیص صحیح ۱۰۰٪ خطاهای هندسی و نمایش فوری اصلاح زاویه عمودی/افقی روی فانتوم.'],
+        imageIds: ['img-rad-techniques-errors-svg'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    clinicalLabNotes: ['برنامه واقعی تصویربرداری همیشه اولویت را به تکنیک موازی (XCP) می‌دهد زیرا کمترین اعوجاج ابعادی را دارد و نیم‌ساز تنها روش جایگزین در محدودیت‌های آناتومیک است.'],
+    checkpoints: [
+      {
+        id: 'rad-bis-cp-1',
+        title: 'تنظیم دقیق عمود بر نیم‌ساز در ۴ ناحیه و تشخیص فوری Elongation vs Foreshortening',
+        description: 'زاویه‌دهی افقی و عمودی روی فانتوم صحیح بوده و اصلاح خطاها به درستی نمایش داده شده است.',
+        relatedStepIds: ['rad-bis-step-1', 'rad-bis-step-2', 'rad-bis-step-3'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'rad-bis-mk-1',
+        title: 'عمودکردن مخروط بر محور طولی دندان یا بر صفحه فیلم به جای نیم‌ساز (تولید طول‌شدگی یا کوتاهی)',
+        cause: 'تنظیم زاویه فقط با حدس و نگاه مستقیم از روبه‌رو بدون نگاه به نیم‌رخ زاویه دندان و فیلم.',
+        whyItMatters: 'موجب تصویر کشیده و بیرون‌زده از آپکس (در عمودبر دندان) یا تصویر کوتاه و نامعتبر (در عمودبر فیلم) می‌شود.',
+        prevention: 'از نمای نیم‌رخ خط بین دندان و فیلم را تصور کرده و خط عمود بر وسط آن زاویه را معیار تیوب قرار دهید.',
+        relatedStepIds: ['rad-bis-step-2'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'rad-bis-ev-1',
+        title: 'دقت عملی تنظیم فانتوم با نیم‌ساز و تحلیل صحیح خطاهای هندسی',
+        acceptanceThreshold: 'عمودبودن دقیق بر نیم‌ساز در ۴ ناحیه، بدون خم‌کردن فیلم و پاسخ صحیح به خطاهای طول‌شدگی/کوتاهی.',
+        rejectionCriteria: 'برعکس‌گفتن علت Elongation و Foreshortening، یا ایجاد Cone-Cut واضح.',
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'rad-bis-del-1',
+        title: 'نمایش عملی تنظیم نیم‌ساز روی فانتوم به همراه کاربرگ تصحیح خطاهای هندسی',
+        description: 'تحویل کاربرگ کیس‌های خطا و اجرای زاویه‌دهی فانتوم زیر نظر استاد.',
+        requiredCount: 1,
+        criteria: ['دقت تراز صفحه اکلوزال', 'تشخیص ۱۰۰٪ علت خطاهای کشیدگی و کوتاهی'],
+        isMandatory: true,
+        relatedStepIds: ['rad-bis-step-1', 'rad-bis-step-2', 'rad-bis-step-3'],
+      },
+    ],
+    keywords: ['تکنیک نیم ساز', 'Bisecting Angle', 'Elongation', 'Foreshortening', 'ایزومتری', 'اعوجاج'],
+    images: ['img-rad-techniques-errors-svg', 'img-p4-rad-cone-positioning-alignment'],
+    referenceIds: ['ref-white-pharoah-8e', 'ref-pmc-siddique-2024'],
+    relatedTaskIds: ['rad-periapical-bitewing', 'rad-equipment-protection', 'rad-landmarks-errors-interpretation'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'rad-radiographic-density-contrast',
+    slug: 'oral-radiology-density-contrast-artifacts-and-quality-assurance',
+    categoryId: 'cat-oral-radiology',
+    titleFa: 'تحلیل کیفیت تصویر رادیوگرافی: چگالی (Density)، کنتراست (Contrast)، شارپنس و آرتیفکت‌های فنی',
+    titleEn: 'Radiographic Image Quality Analysis: Density, Contrast, Sharpness & Technical Artifacts',
+    shortDescription:
+      'تفکیک مفهومی و تشخیصی میان «چگالی» (درجه سیاهی کلی تصویر) و «کنتراست» (تفاوت درجات خاکستری بین نواحی مجاور؛ کنتراست بالا سیاه-سفید در برابر مقیاس خاکستری بلند)، شناسایی آرتیفکت‌های فنی (تابش مضاعف، فیلم برعکس Herringbone، اثر انگشت، نشت نور و خطای فلاشینگ)، و استانداردهای کنترل کیفیت.',
+    fullIntroduction:
+      'حتی با کامل‌ترین زاویه‌دهی هندسی، یک تصویر رادیوگرافی بسیار کمرنگ، بیش از حد تیره، بدون کنتراست یا دارای آرتیفکت پردازشی، پوسیدگی بین‌دندانی اولیه و تحلیل استخوان را پنهان می‌کند. در این تمرین بدون هیچ تنظیم کلینیکی دستگاه بر بیمار، دانشجو توان خوانش علمی نقص‌های کیفیت تصویر روی نمونه‌های آموزشی را می‌آموزد.',
+    educationalRelevance:
+      'افتراق «چگالی بیش از حد بالا» از «کنتراست پایین» و تشخیص سریع الگوی جناغی (Herringbone) بر اثر وارونه گذاشتن بسته فیلم یا خطای حرکت، مهارت استاندارد ارزیابی کیفیت (QA) در رادیولوژی دهان است.',
+    difficulty: 'introductory',
+    estimatedDuration: '۶۰ دقیقه',
+    modelRequirement: 'آلبوم و مجموعه رادیوگرافی‌های استاندارد و دارای نقص کیفیت و آرتیفکت آموزشی بر روی نگاتوسکوپ/مانیتور کالیبره‌شده',
+    toothSpecification: 'بدون مداخله دندانی روی فانتوم؛ ارزیابی کیفیت و آرتیفکت تصاویر رادیوگرافیک آموزشی',
+    learningObjectives: [
+      'تمایز میان چگالی (Density: سیاهی کلی تصویر) و کنتراست (Contrast: بازه مقیاس خاکستری در بایت‌وینگ و پری‌اپیکال)',
+      'تشخیص نقش عوامل هندسی بر وضوح لبه (Sharpness / Unsharpness): اندازه نقطه کانونی (Focal Spot)، فاصله شیء تا فیلم (Object-to-Receptor Distance) و حرکت',
+      'شناسایی دقیق ۸ آرتیفکت کلاسیک در تصاویر آموزشی: الگوی ورق سرب (Herringbone / برعکس‌شدن فیلم)، Double Exposure، مه نورانی (Light Leak/Fog)، اثر انگشت یا لکه محلول، تاشدگی یا خط ناخن، و Motion Blur',
+      'اعمال چک‌لیست استاندارد تضمین کیفیت (QA Audit) در شرایط نور کم محیط و نگاتوسکوپ یکنواخت',
+    ],
+    prerequisites: ['rad-equipment-protection', 'rad-landmarks-errors-interpretation'],
+    requiredInstruments: ['نگاتوسکوپ با ماسک مات، ذره‌بین مطالعه و چک‌لیست ارزیابی کیفیت تصویر (QA Checklist)'],
+    requiredMaterials: ['مجموعه ۱۰ فیلم/تصویر آموزشی با نقص‌های چگالی، کنتراست و آرتیفکت‌های متداول'],
+    instrumentIds: ['inst-xcp-film-holders'],
+    materialIds: ['mat-ppe-barriers'],
+    preparation: [
+      'کاهش نور محیط اتاق مطالعه و پوشاندن بخش‌های بدون فیلم نگاتوسکوپ با مقوای مشکی جهت جلوگیری از خیرگی چشم.',
+      'آماده‌سازی جدول ۱۰ ردیفی ارزیابی کیفیت تصویر.',
+    ],
+    sections: [
+      {
+        id: 'rad-qa-sec-1',
+        titleFa: 'چرا فاصله دندان از سنسور (Object-to-Receptor Distance) مهم است؟',
+        titleEn: 'Geometric Sharpness & Penumbra Minimization',
+        content:
+          'هر چه دندان به گیرنده تصویر نزدیک‌تر و فاصله منبع پرتو تا دندان بیشتر باشد، سایه تار اطراف لبه‌ها (Penumbra) کوچک‌تر و وضوح هندسی (Sharpness) بسیار بالاتر است و بزرگنمایی تصویر به حداقل می‌رسد. همچنین کوچک‌ترین لرزش فک یا مخروط تیوب موجب محوشدگی حرکتی کل ساختارها (Motion Blur) می‌شود.',
+        referenceIds: ['ref-white-pharoah-8e', 'ref-ada-fda-radiography'],
+      },
+    ],
+    steps: [
+      {
+        id: 'rad-qa-step-1',
+        order: 1,
+        titleFa: 'مقایسه تصاویر دارای چگالی کم/زیاد و کنتراست بالا/پایین روی بایت‌وینگ و پری‌اپیکال',
+        titleEn: 'Density vs Contrast Scale Evaluation',
+        explanation:
+          'نمونه‌های چگالی خیلی تیره (تصویر سوختۀ سیاه که لبه‌های تاج گم می‌شود)، چگالی خیلی روشن (کمرنگ که عاج و مینا بی‌تفکیک می‌مانند) و تفاوت کنتراست بالا (بایت‌وینگ سیاه-سفید شفاف برای تشخیص پوسیدگی) در برابر مقیاس خاکستری بلند را روی نگاتوسکوپ طبقه‌بندی کنید.',
+        substeps: [
+          'بررسی شرایط خوانش بایت‌وینگ: امکان تشخیص مرز DEJ و تماس‌های بدون هم‌پوشانی.',
+          'اجتناب از خواندن تصویر بایت‌وینگ زیر نور شدید اتاق یا روی صفحه سفید لخت نگاتوسکوپ.',
+        ],
+        importantNotes: ['در سیستم دیجیتال، تنظیم نرم‌افزاری روشنایی و کنتراست (Window/Level) اگرچه به خوانش کمک می‌کند اما اطلاعات ازدست‌رفته ناشی از تابش شدید (Burnout/Saturation) قابل بازگردانی نیست.'],
+        qualityChecks: ['تمام نمونه‌های چگالی و کنتراست به درستی تفکیک و ویژگی تشخیصی هر یک ثبت شده است.'],
+        imageIds: ['img-rad-periapical-molar', 'img-rad-techniques-errors-svg'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+      {
+        id: 'rad-qa-step-2',
+        order: 2,
+        titleFa: 'شناسایی الگوی جناغی (Herringbone)، تابش مضاعف، مه و آسیب مکانیکی در ۱۰ تصویر خطادار',
+        titleEn: 'Artifact Differential Identification (Herringbone, Double Exposure, Fog)',
+        explanation:
+          'هر یک از ۱۰ تصویر خطادار را معاینه کرده و آرتیفکت را تشخیص دهید: خطوط لوزی یا جناغی کمرنگ با تصویر معکوس (برعکس‌گذاشتن فیلم با لایه سرب رو به تیوب)، دو تصویر سایه روی‌هم‌افتاده (استفاده مجدد از همان فیلم / Double Exposure)، مه خاکستری یکنواخت (نشت نور یا تاریخ انقضا) و خطوط هلالی سیاه (تاخوردگی با ناخن پیش از کار).',
+        substeps: [
+          'تفکیک خطوط تیز سیاه ناشی از الکتریسیته ساکن (شبیه شاخه درخت/صاعقه) از خط خراشیده مکانیکی.',
+          'تفکیک تصویر سفید کامل (نقص فلاش/عدم تابش یا خطای فیکسر قبل از دولوپر) از تصویر سیاه کامل (بازشدن بسته در نور).',
+        ],
+        importantNotes: ['در شبیه‌سازی، هیچ‌گاه بسته‌بندی فیلم را در محیط روشن باز نکنید و برای پیشگیری از Double Exposure هر فیلم استفاده‌شده را بلافاصله در ظرف جدا بگذارید.'],
+        qualityChecks: ['تشخیص ۱۰۰٪ صحیح علل تمام ۱۰ آرتیفکت آموزشی در برگه آزمون.'],
+        imageIds: ['img-rad-techniques-errors-svg'],
+        referenceIds: ['ref-white-pharoah-8e', 'ref-ada-fda-radiography'],
+      },
+      {
+        id: 'rad-qa-step-3',
+        order: 3,
+        titleFa: 'تکمیل چک‌لیست استاندارد تضمین کیفیت (QA) پیش از تایید یا رد تصویر',
+        titleEn: 'Radiographic Quality Assurance (QA) Decision Checklist',
+        explanation:
+          'بر پایه معیارهای علمی کتاب وایت و فارو، یک فرم ممیزی کیفیت ۵ موردی را روی ۳ تصویر نمونه اجرا کنید: پوشش ناحیه هدف (+۲ م‌م آپکس)، وجود کنتراست/چگالی قابل تشخیص، نبود هم‌پوشانی کانتاکت در بایت‌وینگ، نبود خطای هندسی شدید و نبود آرتیفکت مانع تفسیر (تشخیص قابل‌پذیرش در برابر نیازمند اصلاح با درس‌گیری).',
+        substeps: [
+          'ثبت دلایل مکتوب این که چرا یک خطای کوچک کناری که منطقه هدف را نپوشانده نیازمند تکرار نیست (رعایت اصل ALARA).',
+          'بسته‌بندی منظم تصاویر آموزشی پس از تحویل.',
+        ],
+        importantNotes: ['تکرار یک تصویر صرفاً به خاطر یک Cone-Cut جزئی در گوشه بی‌ربط که تمام دندان و ۲ میلی‌متر بالای آپکس واضح است، با اصل ALARA و کاهش دوز تجمعی در تضاد است.'],
+        qualityChecks: ['معیار تصمیم‌گیری علمی «قابل تفسیر در برابر غیرقابل قبول» با استناد به ALARA کامل شده است.'],
+        imageIds: ['img-p4-rad-xcp-color-codes-alara', 'img-rad-periapical-anterior'],
+        referenceIds: ['ref-ada-fda-radiography', 'ref-white-pharoah-8e'],
+      },
+    ],
+    clinicalLabNotes: ['برنامه واقعی کنترل کیفیت دستگاه‌های تصویربرداری شامل آزمون‌های دوره‌ای فنی و تنظیمات دوز توسط فیزیست و مسوول رادیولوژی مطابق استانداردهای ملی و FDA/ADA است.'],
+    checkpoints: [
+      {
+        id: 'rad-qa-cp-1',
+        title: 'تمایز قطعی چگالی و کنتراست، شناخت ۸ آرتیفکت و تصمیم علمی بر مبنای ALARA',
+        description: 'تمام ۱۰ آرتیفکت و مفاهیم کیفیت و وضوح هندسی بدون خطا دسته‌بندی شده‌اند.',
+        relatedStepIds: ['rad-qa-step-1', 'rad-qa-step-2', 'rad-qa-step-3'],
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'rad-qa-mk-1',
+        title: 'یکی پنداشتن کنتراست و چگالی، یا توصیه تکرار خودکار عکس برای Cone-Cut حاشیه‌ای بی‌تاثیر',
+        cause: 'ناآشنایی با استاندارد ALARA در خوانش تصاویر با لبه‌های ناقص خارج از دندان هدف.',
+        whyItMatters: 'موجب سردرگمی در عیب‌یابی فنی و تحمیل پرتوگیری غیرضروری در آینده بالینی می‌شود.',
+        prevention: 'ابتدا بپرسید: «آیا کل دندان هدف و ساختار اطراف آن قابل تشخیص است؟» سپس تصمیم تکرار یا پذیرش بگیرید.',
+        relatedStepIds: ['rad-qa-step-1', 'rad-qa-step-3'],
+        referenceIds: ['ref-ada-fda-radiography'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'rad-qa-ev-1',
+        title: 'دقت تشخیص آرتیفکت‌ها و استدلال تضمین کیفیت بر اساس ALARA',
+        acceptanceThreshold: 'تشخیص ≥ ۹۰٪ خطاهای کیفیت و آرتیفکت و استدلال دقیق ALARA در ارزیابی ۳ نمونه.',
+        rejectionCriteria: 'جایگزینی مفهوم چگالی با کنتراست، نشناختن الگوی Herringbone یا تکرار بی‌دلیل عکس قابل تشخیص.',
+        referenceIds: ['ref-white-pharoah-8e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'rad-qa-del-1',
+        title: 'برگه ممیزی کیفیت و طبقه‌بندی ۱۰ تصویر خطادار و آرتیفکت رادیوگرافیک',
+        description: 'تحویل کاربرگ تشخیصی تکمیل‌شده به استاد راهنما.',
+        requiredCount: 1,
+        criteria: ['تمایز چگالی و کنتراست', 'صحت نام‌گذاری آرتیفکت‌ها', 'منطق پذیرش بر اساس ALARA'],
+        isMandatory: true,
+        relatedStepIds: ['rad-qa-step-1', 'rad-qa-step-2', 'rad-qa-step-3'],
+      },
+    ],
+    keywords: ['چگالی', 'کنتراست', 'آرتیفکت رادیولوژی', 'Herringbone', 'ALARA', 'تضمین کیفیت'],
+    images: ['img-rad-techniques-errors-svg', 'img-p4-rad-xcp-color-codes-alara', 'img-rad-periapical-molar'],
+    referenceIds: ['ref-white-pharoah-8e', 'ref-ada-fda-radiography'],
+    relatedTaskIds: ['rad-equipment-protection', 'rad-landmarks-errors-interpretation', 'rad-bisecting-angle-rescue'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+];

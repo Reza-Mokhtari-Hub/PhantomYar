@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Paralleling vs Bisecting-Angle Technique & Common Radiographic Errors">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; rx: 14; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.5; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="44" text-anchor="end" class="h1">مقایسه تکنیک موازی و نیمساز و خطاهای هندسی رادیوگرافی داخل دهانی</text>
+  <text x="922" y="65" text-anchor="end" class="sub">Paralleling vs Bisecting-Angle Technique & Common Radiographic Errors</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+      <rect class="panel" x="24" y="100" width="444" height="410"/>
+      <text x="246" y="128" text-anchor="middle" class="lbl">تکنیک موازی (Paralleling) در برابر نیمساز (Bisecting)</text>
+      <line x1="115" y1="185" x2="115" y2="355" stroke="#0F2544" stroke-width="6"/>
+      <line x1="165" y1="175" x2="165" y2="365" stroke="#0D9488" stroke-width="5"/>
+      <line x1="45" y1="270" x2="220" y2="270" stroke="#E11D48" stroke-width="2.5" marker-end="url(#arr)"/>
+      <text x="135" y="395" text-anchor="middle" class="lbl-sm">تکنیک موازی: فیلم || محور طولی دندان</text>
+      <text x="135" y="416" text-anchor="middle" class="lbl-sm">اشعه عمود بر هر دو (XCP Holder)</text>
+
+      <line x1="315" y1="185" x2="295" y2="355" stroke="#0F2544" stroke-width="6"/>
+      <line x1="345" y1="190" x2="395" y2="355" stroke="#0D9488" stroke-width="5"/>
+      <line x1="330" y1="180" x2="350" y2="370" stroke="#D97706" stroke-width="2" stroke-dasharray="5,3"/>
+      <text x="345" y="395" text-anchor="middle" class="lbl-sm">تکنیک نیمساز: اشعه عمود بر</text>
+      <text x="345" y="416" text-anchor="middle" class="lbl-sm">نیمساز زاویه بین دندان و گیرنده</text>
+
+      <rect class="panel" x="488" y="100" width="444" height="410"/>
+      <text x="710" y="128" text-anchor="middle" class="lbl">خطاهای کلیدی تصویربرداری روی سر فانتوم</text>
+      <rect x="512" y="155" width="396" height="75" rx="10" class="rose-soft"/>
+      <text x="890" y="182" text-anchor="end" class="lbl">۱. کشیدگی تصویر (Elongation)</text>
+      <text x="890" y="208" text-anchor="end" class="lbl-sm">زاویه عمودی کمتر از حد نیاز (Insufficient Vertical Angulation)</text>
+
+      <rect x="512" y="245" width="396" height="75" rx="10" class="amber-soft"/>
+      <text x="890" y="272" text-anchor="end" class="lbl">۲. کوتاه‌شدگی تصویر (Foreshortening)</text>
+      <text x="890" y="298" text-anchor="end" class="lbl-sm">زاویه عمودی بیش از حد نیاز (Excessive Vertical Angulation)</text>
+
+      <rect x="512" y="335" width="396" height="75" rx="10" class="teal-soft"/>
+      <text x="890" y="362" text-anchor="end" class="lbl">۳. هم‌پوشانی تماس‌ها (Horizontal Overlap)</text>
+      <text x="890" y="388" text-anchor="end" class="lbl-sm">عبورنکردن پرتو مرکزی عمود بر فضای بین‌دندانی</text>
+
+      <rect x="512" y="425" width="396" height="70" rx="10" fill="#F1F5F9" stroke="#64748B"/>
+      <text x="890" y="452" text-anchor="end" class="lbl">۴. بریدگی کن‌کات (Cone-Cut)</text>
+      <text x="890" y="475" text-anchor="end" class="lbl-sm">هم‌مرکزنبودن استوانه PID با گیرنده تصویر</text>
+    
+  <text x="480" y="544" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Dental Gypsum Types (II–V) W/P Ratios & Alginate Syneresis/Imbibition">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; rx: 14; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.5; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="44" text-anchor="end" class="h1">طبقه‌بندی گچ‌های دندانی و کنترل تغییرات ابعادی آلژینات</text>
+  <text x="922" y="65" text-anchor="end" class="sub">Dental Gypsum Types (II–V) W/P Ratios & Alginate Syneresis/Imbibition</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+      <rect class="panel" x="28" y="96" width="440" height="420"/>
+      <text x="248" y="128" text-anchor="middle" class="lbl">گچ‌های دندانی (ADA / ISO Types)</text>
+      <rect x="52" y="155" width="392" height="88" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="424" y="182" text-anchor="end" class="lbl">گچ مدل / پلاستر (Type II — Dental Plaster)</text>
+      <text x="424" y="206" text-anchor="end" class="lbl-sm">نسبت آب به پودر بالاتر (۰٫۴۵–۰٫۵۰) · ذرات متخلخل بتا-همی‌هیدرات</text>
+      <text x="424" y="227" text-anchor="end" class="en">Applications: Base pouring, mounting, study bases</text>
+
+      <rect x="52" y="258" width="392" height="88" rx="10" class="teal-soft"/>
+      <text x="424" y="285" text-anchor="end" class="lbl">گچ استون (Type III — Dental Stone)</text>
+      <text x="424" y="309" text-anchor="end" class="lbl-sm">نسبت آب به پودر متوسط (۰٫۲۸–۰٫۳۰) · کریستال‌های متراکم آلفا</text>
+      <text x="424" y="330" text-anchor="end" class="en">Applications: Diagnostic casts, complete denture working casts</text>
+
+      <rect x="52" y="361" width="392" height="96" rx="10" class="amber-soft"/>
+      <text x="424" y="388" text-anchor="end" class="lbl">دای استون پرمقاومت (Type IV / V — Die Stone)</text>
+      <text x="424" y="412" text-anchor="end" class="lbl-sm">نسبت آب به پودر پایین (۰٫۲۰–۰٫۲۴) · کمترین انبساط و بیشترین سختی سطحی</text>
+      <text x="424" y="433" text-anchor="end" class="en">Applications: Fixed prosthodontic dies, RPD master casts</text>
+
+      <rect class="panel" x="492" y="96" width="440" height="420"/>
+      <text x="712" y="128" text-anchor="middle" class="lbl">پایداری ابعادی قالب آلژینات</text>
+      <rect x="518" y="165" width="388" height="100" rx="10" class="rose-soft"/>
+      <text x="888" y="195" text-anchor="end" class="lbl">سینرزیس (Syneresis — تبخیر و خروج آب)</text>
+      <text x="888" y="221" text-anchor="end" class="lbl-sm">قرارگرفتن در هوای خشک ← انقباض و اعوجاج قالب</text>
+
+      <rect x="518" y="282" width="388" height="100" rx="10" class="amber-soft"/>
+      <text x="888" y="312" text-anchor="end" class="lbl">ایمبیبیشن (Imbibition — جذب آب اضافی)</text>
+      <text x="888" y="338" text-anchor="end" class="lbl-sm">غوطه‌ور کردن قالب در آب ← تورم و خطای ابعادی کست</text>
+
+      <rect x="518" y="400" width="388" height="82" rx="10" class="teal-soft"/>
+      <text x="712" y="432" text-anchor="middle" class="lbl">اصول صحیح آزمایشگاهی</text>
+      <text x="712" y="457" text-anchor="middle" class="lbl-sm">شستشو، ضدعفونی و ریختن سریع قالب یا نگهداری کوتاه در رطوبت ۱۰۰٪</text>
+    
+  <text x="480" y="544" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

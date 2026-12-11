@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Intraoral Error Recognition Matrix">
+  <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
+  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
+  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Intraoral Error Recognition Matrix</text>
+  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">تشخیص خطاهای رادیوگرافی داخل‌دهانی (Cone-cut, Elongation, Foreshortening)</text>
+  <g transform="translate(0,0)">
+    
+      <rect x="95" y="130" width="165" height="210" rx="8" fill="#1E293B"/>
+      <circle cx="135" cy="185" r="55" fill="#F8FAFC"/>
+      <rect x="315" y="130" width="165" height="210" rx="8" fill="#1E293B"/>
+      <rect x="385" y="150" width="26" height="170" rx="10" fill="#CBD5E1"/>
+      <rect x="535" y="130" width="165" height="210" rx="8" fill="#1E293B"/>
+      <circle cx="600" cy="230" r="32" fill="#CBD5E1" opacity="0.8"/>
+      <circle cx="630" cy="230" r="32" fill="#94A3B8" opacity="0.8"/>
+    
+  </g>
+  
+    <g transform="translate(160,225)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    </g>
+    <g transform="translate(400,225)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+    </g>
+    <g transform="translate(640,225)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+    </g>
+  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(30,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Cone-Cut Artifact — Cone-Cut (ناهم‌ترازی PID با حلقه)</text>
+    </g><g transform="translate(415,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Elongation (Insufficient Vertical Angle) — کشیدگی (Elongation: زاویه عمودی کم)</text>
+    </g><g transform="translate(30,439)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Horizontal Overlapping — هم‌پوشانی پروگزیمال (زاویه افقی غلط)</text>
+    </g>
+</svg>

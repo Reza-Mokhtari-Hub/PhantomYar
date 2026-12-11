@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Ergonomic Operating Clock Zones (Right-Handed Setup)">
+  <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
+  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
+  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Ergonomic Operating Clock Zones (Right-Handed Setup)</text>
+  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">ناحیه‌بندی ساعتی کار اپراتور و دستیار (اپراتور راست‌دست)</text>
+  <g transform="translate(0,0)">
+    
+      <circle cx="400" cy="230" r="145" fill="#F8FAFC" stroke="#0F2544" stroke-width="3"/>
+      <path d="M400 230 L400 85 A145 145 0 0 0 280 310 Z" fill="#CCFBF1" opacity="0.7"/>
+      <path d="M400 230 L400 85 A145 145 0 0 1 525 155 Z" fill="#E2E8F0" opacity="0.8"/>
+      <path d="M400 230 L525 155 A145 145 0 0 1 525 305 Z" fill="#DBEAFE" opacity="0.8"/>
+      <path d="M400 230 L525 305 A145 145 0 0 1 280 310 Z" fill="#FEF3C7" opacity="0.8"/>
+      <circle cx="400" cy="230" r="34" fill="#FFFFFF" stroke="#0F2544" stroke-width="2.5"/>
+    
+  </g>
+  
+    <g transform="translate(256,230)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    </g>
+    <g transform="translate(432,120)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+    </g>
+    <g transform="translate(544,210)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+    </g>
+    <g transform="translate(416,330)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+    </g>
+  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(30,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Operator Zone (7:00–12:00) — ناحیه اپراتور (ساعت ۷ تا ۱۲)</text>
+    </g><g transform="translate(415,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Static Zone (12:00–2:00) — ناحیه استاتیک (۱۲ تا ۲)</text>
+    </g><g transform="translate(30,439)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Assistant Zone (2:00–4:00) — ناحیه دستیار (۲ تا ۴)</text>
+    </g><g transform="translate(415,439)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Transfer Zone (4:00–7:00) — ناحیه تبادل ابزار (۴ تا ۷)</text>
+    </g>
+</svg>

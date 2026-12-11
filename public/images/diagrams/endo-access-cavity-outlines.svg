@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Endodontic Access Cavity Outlines Across Tooth Groups">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; rx: 14; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.5; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="44" text-anchor="end" class="h1">شکل هندسی و حدود حفره دسترسی اندودانتیکس در گروه‌های دندانی</text>
+  <text x="922" y="65" text-anchor="end" class="sub">Endodontic Access Cavity Outlines Across Tooth Groups</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+      <rect class="panel" x="24" y="100" width="218" height="410"/>
+      <text x="133" y="130" text-anchor="middle" class="lbl">۱. قدامی (Incisor)</text>
+      <text x="133" y="150" text-anchor="middle" class="en">Triangular Outline</text>
+      <path d="M 73 200 C 73 175, 193 175, 193 200 L 178 355 C 160 390, 106 390, 88 355 Z" class="enamel"/>
+      <polygon points="98,235 168,235 133,315" class="teal-soft"/>
+      <circle cx="133" cy="265" r="8" class="pulp"/>
+      <text x="133" y="430" text-anchor="middle" class="lbl-sm">شروع بالای سینگولوم</text>
+      <text x="133" y="452" text-anchor="middle" class="lbl-sm">حذف شاخک‌های پالپی مزیال و دیستال</text>
+      <text x="133" y="474" text-anchor="middle" class="lbl-sm">حذف Lingual Shoulder</text>
+
+      <rect class="panel" x="256" y="100" width="218" height="410"/>
+      <text x="365" y="130" text-anchor="middle" class="lbl">۲. پرمولر بالا (Max. Premolar)</text>
+      <text x="365" y="150" text-anchor="middle" class="en">Ovoid Buccolingual</text>
+      <ellipse cx="365" cy="285" rx="65" ry="90" class="enamel"/>
+      <ellipse cx="365" cy="285" rx="22" ry="52" class="teal-soft"/>
+      <circle cx="365" cy="248" r="7" class="pulp"/>
+      <circle cx="365" cy="322" r="7" class="pulp"/>
+      <text x="365" y="430" text-anchor="middle" class="lbl-sm">بیضی در جهت باکولینگوال</text>
+      <text x="365" y="452" text-anchor="middle" class="lbl-sm">جستجوی دو اوریفیس (B و P)</text>
+      <text x="365" y="474" text-anchor="middle" class="lbl-sm">حفظ مارجینال ریج‌ها</text>
+
+      <rect class="panel" x="488" y="100" width="218" height="410"/>
+      <text x="597" y="130" text-anchor="middle" class="lbl">۳. مولر بالا (Max. Molar)</text>
+      <text x="597" y="150" text-anchor="middle" class="en">Rhomboidal / Triangular</text>
+      <rect x="522" y="195" width="150" height="165" rx="32" class="enamel"/>
+      <polygon points="548,225 636,225 612,332 560,295" class="teal-soft"/>
+      <circle cx="564" cy="242" r="7" class="pulp"/>
+      <circle cx="618" cy="248" r="7" class="pulp"/>
+      <circle cx="602" cy="312" r="8" class="pulp"/>
+      <circle cx="576" cy="266" r="5" fill="#E11D48"/>
+      <text x="597" y="430" text-anchor="middle" class="lbl-sm">عدم عبور از Oblique Ridge</text>
+      <text x="597" y="452" text-anchor="middle" class="lbl-sm">بررسی مسیر MB2 (مزیال/پالاتال MB1)</text>
+      <text x="597" y="474" text-anchor="middle" class="lbl-sm">کانال‌های MB, DB, P</text>
+
+      <rect class="panel" x="720" y="100" width="218" height="410"/>
+      <text x="829" y="130" text-anchor="middle" class="lbl">۴. مولر پایین (Mand. Molar)</text>
+      <text x="829" y="150" text-anchor="middle" class="en">Trapezoidal</text>
+      <rect x="749" y="195" width="160" height="165" rx="28" class="enamel"/>
+      <polygon points="774,230 882,245 875,310 774,328" class="teal-soft"/>
+      <circle cx="790" cy="248" r="7" class="pulp"/>
+      <circle cx="790" cy="308" r="7" class="pulp"/>
+      <circle cx="864" cy="278" r="9" class="pulp"/>
+      <text x="829" y="430" text-anchor="middle" class="lbl-sm">ذوزنقه با قاعده در مزیال</text>
+      <text x="829" y="452" text-anchor="middle" class="lbl-sm">قانون تقارن در کف پالپ تیره</text>
+      <text x="829" y="474" text-anchor="middle" class="lbl-sm">مراقبت از کف فورکیشن (پرفوریشن)</text>
+    
+  <text x="480" y="544" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

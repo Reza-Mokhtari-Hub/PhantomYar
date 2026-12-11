@@ -1,0 +1,1436 @@
+import type { PracticalTask } from '@/src/types/content';
+
+/**
+ * Phase 4 Expansion — Practical phantom exercises:
+ * - 07. Oral Surgery (جراحی دهان): 5 new exercises (total 8 in category)
+ * - 08. Pediatric Dentistry (دندانپزشکی کودکان): 5 new exercises (total 8 in category)
+ */
+export const TASKS_SURG_PED_P4: PracticalTask[] = [
+  // =========================================================================
+  // 07. ORAL SURGERY (+5)
+  // =========================================================================
+  {
+    id: 'os-elevator-luxation-biomechanics',
+    slug: 'oral-surgery-dental-elevator-identification-and-luxation-biomechanics',
+    categoryId: 'cat-oral-surgery',
+    titleFa: 'اصول بیومکانیک الواتورهای جراحی (مستقیم، کرایر، وارویک-جیمز) و کنترل تکیه‌گاه حین لاگزیشن آزمایشگاهی',
+    titleEn: 'Surgical Elevator Biomechanics: Straight, Cryer & Warwick-James Fulcrum Control',
+    shortDescription:
+      'تفکیک دقیق مکانیزم‌های مکانیکی اهرم (Lever)، گوه (Wedge) و چرخ‌ومحور (Wheel & Axle) در الواتورهای جراحی روی مدل جراحی تایپودونت، انتخاب نقطه تکیه‌گاه منحصراً روی استخوان بین‌ریشه‌ای/سپتوم آلوئولار و حفاظت اجباری از دندان مجاور با انگشت.',
+    fullIntroduction:
+      'استفاده نادرست از الواتور جراحی می‌تواند باعث شکستگی یا لق‌شدن دندان مجاور سالم، فرورفتن ریشه به داخل سینوس ماگزیلاری و یا لغزش ناگهانی ابزار داخل بافت نرم کف دهان یا کام شود. تسلط بر محل قرارگیری انگشت محافظ (Finger Guard) و زاویه ۴۵ درجه ورود الواتور پایه ایمنی جراحی دهان است.',
+    educationalRelevance:
+      'در این تمرین آزمایشگاهی روی مدل جراحی استخوانی-رزینی، تفاوت جهت واردکردن تیغه مستقیم (Straight #301/34) و الواتور مثلثی کرایر/وارویک-جیمز بدون خطر آسیب واقعی آموزش داده می‌شود.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۷۵ دقیقه',
+    modelRequirement: 'مدل جراحی فانتوم دارای دندان‌های کشیدنی و ریشه شکسته در آلوئول شبیه‌سازی‌شده با لثه نرم',
+    toothSpecification: 'ریشه باقی‌مانده پرمولر/مولر در مدل جراحی و مولر اول/سوم مدل فانتوم',
+    learningObjectives: [
+      'شناسایی الواتورهای مستقیم (Straight #301 و #34S)، کرایر (Cryer چپ و راست) و وارویک-جیمز (Warwick-James)',
+      'توضیح و نمایش عملی سه مکانیزم فیزیکی اهرم، گوه و چرخ-و-محور در عملکرد الواتور',
+      'انتخاب مطمئن نقطه تکیه‌گاه (Fulcrum) منحصراً بر استخوان کرست آلوئولار بین‌دندانی (نه دندان مجاور!)',
+      'برقراری دست چپ محافظ (Sling/Pinch Guard) روی صفحه باکال و لینگوال و حفظ انگشت اشاره زیر گردن الواتور برای جلوگیری از لغزش',
+    ],
+    prerequisites: ['os-asepsis-instruments', 'os-extraction-flap-simulation'],
+    requiredInstruments: ['الواتور مستقیم باریک و پهن، جفت الواتور کرایر، جفت وارویک-جیمز، موپنس جراحی و آینه'],
+    requiredMaterials: ['مدل جراحی دندانی با آلوئول نرم/استخوان مصنوعی و ریشه شبیه‌سازی‌شده'],
+    instrumentIds: ['inst-elevators-periosteal', 'inst-extraction-forceps'],
+    materialIds: ['mat-typodont-resin-teeth'],
+    preparation: [
+      'بررسی سلامت لبه الواتورها و انتخاب سایز متناسب با عرض فضای PDL بین ریشه و دیواره استخوان.',
+      'تنظیم وضعیت سر فانتوم و قرارگیری دست مخالف جهت حفاظت و رترکشن بافت.',
+    ],
+    sections: [
+      {
+        id: 'os-elv-sec-1',
+        titleFa: 'سه مکانیزم فیزیکی اهرم، گوه و چرخ-محور در الواتورها',
+        titleEn: 'Lever, Wedge & Wheel-and-Axle Mechanics',
+        content:
+          'در کاربرد «گوه» (Wedge)، تیغه نازک با چرخش‌های کوچک بین ریشه و استخوان پیش می‌رود و خود به تدریج دندان را به بالا می‌راند؛ در مکانیزم «اهرم» فقط لبه استخوان کرست باکال/مزیال تکیه‌گاه است و هرگز نباید از تاج دندان سالم مجاور یا یک پرسلن روکش مجاور به عنوان تکیه‌گاه استفاده کرد. کرایر در خروج ریشه دوم مولر پایین بعد از خروج ریشه اول نمونه کامل چرخ-محور (Wheel & Axle) است.',
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'os-elv-step-1',
+        order: 1,
+        titleFa: 'جداسازی لثه مدل و قرارگیری الواتور مستقیم با زاویه ۴۵ درجه در فضای بین‌دندانی',
+        titleEn: 'Soft Tissue Detachment & 45° Straight Elevator Insertion',
+        explanation:
+          'تیغه الواتور مستقیم را با تقعر رو به دندان هدف، با زاویه ۴۵ درجه نسبت به محور طولی دندان در امتداد فضای PDL بین کرست آلوئولار باکومزیال و ریشه جایگذاری کنید؛ انگشت اشاره دست کار را روی گردن الواتور و دست غیرکار را در دو سمت ریدج بگذارید.',
+        substeps: [
+          'اطمینان از تماس لبه پایینی تیغه فقط با دیواره استخوانی آلوئول و نه تاج دندان مجاور.',
+          'ایجاد راندمان گوه اولیه پیش از اعمال چرخش.',
+        ],
+        importantNotes: ['در دندان‌های بسیار پوسیده یا دارای پرکردگی بزرگ مجاور، کوچک‌ترین تماس الواتور با دندان مجاور باعث شکستن آن دندان می‌شود.'],
+        qualityChecks: ['دندان مجاور تحت هیچ فشاری نیست و انگشت اشاره اپراتور کاملاً نزدیک تیغه به عنوان ترمز عمل می‌کند.'],
+        imageIds: ['img-p4-os-elevator-biomechanics', 'img-p4-inst-warwick-james-elevators'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+      {
+        id: 'os-elv-step-2',
+        order: 2,
+        titleFa: 'اجرای حرکات کنترل‌شده لاگزیشن با چرخش کوتاه مچ (Quarter-Turn)',
+        titleEn: 'Controlled Quarter-Turn Wrist Luxation',
+        explanation:
+          'با حرکات چرخشی کوتاه و پیوسته مچ دست (بدون پیچاندن ناگهانی و پاندولی)، ریشه را به آرامی به سمت دیستال و باکال حرکت دهید و هم‌زمان الواتور را آرام به فضای عمیق‌تر PDL هدایت نمایید تا ریشه تا نیمه از ساکت خارج شود.',
+        substeps: [
+          'نگه‌داشتن فشار خفیف به مدت چند ثانیه در هر سمت برای گشادشدن استخوان آلوئول مدل.',
+          'پرهیز از بیرون‌کشیدن کامل ریشه در عمق بالا فقط با الواتور اگر احتمال پرتاب وجود دارد.',
+        ],
+        importantNotes: ['جهت چرخش لبه بالایی تیغه باید دندان را به سمت دیستو-اکلوزال بلند کند، نه به عمق ساکت هل دهد.'],
+        qualityChecks: ['حرکت لقی ریشه بدون خراشیدگی یا تکان‌خوردن دندان مجاور ایجاد شده است.'],
+        imageIds: ['img-p4-os-elevator-biomechanics'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+      {
+        id: 'os-elv-step-3',
+        order: 3,
+        titleFa: 'شبیه‌سازی کاربرد الواتور مثلثی کرایر (Cryer) برای خارج‌کردن ریشه دوم از ساکت خالی مجاور',
+        titleEn: 'Cryer Wheel-and-Axle Root Elevation Simulation',
+        explanation:
+          'در مدل مولر پایین دارای یک ریشه خالی و یک ریشه باقی‌مانده، نوک تیز کرایر چپ یا راست را درون ساکت خالی با تکیه‌گاه لبه استخوانی باکال قرار دهید و با چرخش دسته به صورت چرخ و محور، تیغه مثلثی سپتوم بین‌ریشه‌ای را درگیر کرده و ریشه دوم را به بالا برانید.',
+        substeps: [
+          'تشخیص کرایر راست و چپ بر اساس سمتی که ریشه باقی‌مانده قرار دارد.',
+          'خارج‌کردن ریشه لق‌شده با موپنس/فورسپس جراحی.',
+        ],
+        importantNotes: ['در شبیه‌سازی ریشه‌های ماگزیلای خلفی هرگز با الواتور مستقیم به صورت عمودی به سمت بالا (اپکس) فشار وارد نکنید که خطر پرتاب ریشه به سینوس وجود دارد.'],
+        qualityChecks: ['هر دو ریشه مدل با حداقل آسیب به کرست استخوان و بدون تماس دندان مجاور خارج شده‌اند.'],
+        imageIds: ['img-p4-os-elevator-biomechanics', 'img-p4-inst-lecluse-elevator'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    clinicalLabNotes: ['الواتورهای باریک مانند پرسیوستئال مالت و لکوز هر کدام کاربرد مشخص جراحی دارند که باید از کوبیدن آن‌ها روی دندان خودداری کرد.'],
+    checkpoints: [
+      {
+        id: 'os-elv-cp-1',
+        title: 'کاربرد بی‌خطای تکیه‌گاه استخوانی، دست محافظ و مکانیزم چرخ-محور کرایر',
+        description: 'روند لاگزیشن بدون فشار بر دندان‌های مجاور و با کنترل کامل لغزش انجام شده است.',
+        relatedStepIds: ['os-elv-step-1', 'os-elv-step-2', 'os-elv-step-3'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'os-elv-mk-1',
+        title: 'استفاده از دندان مجاور به عنوان تکیه‌گاه یا گرفتن الواتور از ته دسته بدون انگشت ترمز',
+        cause: 'گرفتن ابزار مثل پیچ‌گوشتی بدون گذاشتن انگشت اشاره نزدیک تیغه.',
+        whyItMatters: 'باعث لق‌شدن یا شکستن دندان مجاور و لغزش پرقدرت ابزار به بافت کام و زیر زبان می‌شود.',
+        prevention: 'همیشه انگشت اشاره را ۲ سانتی‌متر مانده به نوک تیغه قرار دهید و تکیه‌گاه را بر استخوان بین‌دندانی بگذارید.',
+        relatedStepIds: ['os-elv-step-1', 'os-elv-step-2'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'os-elv-ev-1',
+        title: 'ایمنی دست محافظ، تکیه‌گاه صحیح و سلامت دندان مجاور و استخوان',
+        acceptanceThreshold: 'نبود تماس الواتور بر تاج مجاور، انگشت ترمز در محل و خروج تمیز ریشه در کرایر.',
+        rejectionCriteria: 'تکان‌خوردن یا خراش دندان مجاور، یا نبود کنترل لغزش.',
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'os-elv-del-1',
+        title: 'نمایش عملی لاگزیشن با الواتور مستقیم و کرایر روی مدل جراحی',
+        description: 'اجرای کار روی مدل زیر نظر استاد همراه با ریشه خارج‌شده.',
+        requiredCount: 1,
+        criteria: ['تکیه‌گاه صحیح استخوانی', 'انگشت ترمز ایمن', 'سلامت کامل دندان مجاور'],
+        isMandatory: true,
+        relatedStepIds: ['os-elv-step-1', 'os-elv-step-2', 'os-elv-step-3'],
+      },
+    ],
+    keywords: ['الواتور جراحی', 'کرایر', 'وارویک جیمز', 'لکوز', 'بیومکانیک', 'Fulcrum'],
+    images: ['img-p4-os-elevator-biomechanics', 'img-p4-inst-warwick-james-elevators', 'img-p4-inst-lecluse-elevator'],
+    referenceIds: ['ref-hupp-7e'],
+    relatedTaskIds: ['os-asepsis-instruments', 'os-extraction-flap-simulation', 'os-root-sectioning-alveoloplasty'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'os-flap-design-elevation',
+    slug: 'oral-surgery-mucoperiosteal-flap-design-incision-and-elevation',
+    categoryId: 'cat-oral-surgery',
+    titleFa: 'اصول طراحی فلپ موکوپریوستئال (Envelope, 3-Corner, 4-Corner)، برش تک‌ضربه‌ای و بالا بردن کامل پریوستئوم',
+    titleEn: 'Mucoperiosteal Flap Design, #15 Blade Incision & Subperiosteal Elevation',
+    shortDescription:
+      'رعایت قانون پایه پهن‌تر از راس برای حفظ خونرسانی، قراردادن خط برش بر روی استخوان سالم (دور از نقص استخوانی)، طراحی برش رهاکننده مایل دور از پاپیلای بین‌دندانی با بیستوری #15 و بلندکردن تک‌لایه پریوست با الواتور پریوستئال مالت #9.',
+    fullIntroduction:
+      'طراحی غیرصحیح فلپ جراحی (پایه باریک‌تر از راس، پایان برش روی حفره جراحی بدون حمایت استخوانی، یا برش در وسط پاپیلا) به سیاه‌شدن راس فلپ (Necrosis)، پارگی لبه بخیه و بازشدن زخم (Dehiscence) می‌انجامد. تمرین برش تک‌ضربه‌ای تا استخوان و بالابردن کامل موکوپریوستئوم روی مدل آزمایشگاهی پایه تمام جراحی‌های ریشه شکسته و مولر نهفته است.',
+    educationalRelevance:
+      'بسیاری از دانشجویان با تیغ #15 چند بار روی یک مسیر برش نیمه‌سطحی می‌زنند که لبه‌های برش را ریش‌ریش کرده و هنگام بالابردن، لایه مخاطی را از پریوستئوم پاره می‌کنند.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۹۰ دقیقه',
+    modelRequirement: 'مدل جراحی فانتوم دارای استخوان پایه و شبیه‌ساز دولایه مخاطی-پریوستی، دسته بیستوری #3، تیغ #15، پریوستئال مالت #9 و رترکتور مینه سوتا',
+    toothSpecification: 'ناحیه خلفی مندیبل روی مدل جراحی دارای لثه نرم چسبیده به پایه استخوانی',
+    learningObjectives: [
+      'طراحی فلپ پاکتی (Envelope) و مثلثی سه-گوشه‌ای (3-Corner) با قاعده پهن‌تر از راس آزاد برای تامین عروق خونی',
+      'برقرارکردن خط برش رهاکننده عمودی مایل در خط زاویه دندان (نه وسط پاپیلا و نه وسط سطح باکال تاج)',
+      'حذف کامل لبه استخوانی حفره: قراردادن برش رهاکننده حداقل ۱ دندان دورتر از محل نقص استخوانی تا بخیه‌ها روی استخوان سالم بنشینند',
+      'بالابردن زیرپریوستئال تمیز با انتهای نوک‌تیز مالت #9 (شروع از پاپیلا) و سپس پهن (Push Stroke) با حمایت رترکتور مینه سوتا روی استخوان',
+    ],
+    prerequisites: ['os-asepsis-instruments', 'os-suturing-knot-tying'],
+    requiredInstruments: ['دسته بیستوری #3 با تیغ #15 (نصب ایمن با هموستات)، الواتور پریوستئال مالت #9، رترکتور مینه سوتا و پنس آدسون'],
+    requiredMaterials: ['پد یا مدل جراحی دولایه موکوپریوستئال روی فک، گاز جراحی'],
+    instrumentIds: ['inst-scalpel-minnesota-retractor', 'inst-elevators-periosteal', 'inst-needle-holder-scissors'],
+    materialIds: ['mat-suture-thread', 'mat-typodont-resin-teeth'],
+    preparation: [
+      'نصب تیغ #15 روی دسته بیستوری با گیره هموستات یا سوزن‌گیر (هرگز با انگشتان خالی).',
+      'رسم خط فرضی طراحی فلپ و ناحیه نقص استخوانی برای تایید نشستن تمام خطوط برش روی استخوان سالم.',
+    ],
+    sections: [
+      {
+        id: 'os-flap-sec-1',
+        titleFa: 'سه قانون طلایی طراحی فلپ جراحی دهان',
+        titleEn: 'Three Golden Rules of Mucoperiosteal Flap Design',
+        content:
+          '۱) پایه فلپ (Base) باید عریض‌تر از راس آزاد (Apex) باشد تا خونرسانی برقرار بماند؛ ۲) خط برش عمودی رهاکننده باید در زاویه خطی دندان (Line Angle) بوده و با حداقل یک دندان فاصله از منطقه حذف استخوان روی استخوان سالم قرار بگیرد؛ ۳) ضخامت فلپ باید تمام‌ضخامت (Full-thickness: مخاط + زیرمخاط + پریوست) و با برش قاطع تا تماس مستقیم با استخوان باشد.',
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'os-flap-step-1',
+        order: 1,
+        titleFa: 'نصب ایمن تیغ #15 و اجرای برش سولکولار تک‌ضربه‌ای و برش رهاکننده در زاویه خطی',
+        titleEn: 'Safe Blade Mounting & Single-Stroke Sulcular/Releasing Incision',
+        explanation:
+          'با گرفتن قلمی بیستوری، تیغ #15 را با یک حرکت ممتد و قاطع تا لمس استخوان در شیار لثه و پاپیلاها حرکت دهید (برش سولکولار)؛ سپس از خط زاویه مزیوباکال یک دندان قدامی‌تر، برش رهاکننده مایل رو به قدام و وستیبول را به گونه‌ای بزنید که پایه فلپ عریض‌تر شود.',
+        substeps: [
+          'کاهش کشیدگی بافت حین برش با نگه‌داشتن ملایم لب/گونه توسط رترکتور.',
+          'اجتناب از کشیدن مکرر تیغ روی مسیر قبلی و ایجاد بریدگی پلکانی.',
+        ],
+        importantNotes: ['پایان‌دادن خط برش رهاکننده در میانه سطح باکال یک دندان یا وسط پاپیلا، باعث تحلیل لثه و ایجاد شکاف V شکل خواهد شد.'],
+        qualityChecks: ['خط برش صاف، تک‌مسیره، تمام‌ضخامت تا پایه مدل و با قاعده عریض‌تر از لبه کرونالی است.'],
+        imageIds: ['img-p4-os-flap-design-principles', 'img-os-flap-suture-svg'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+      {
+        id: 'os-flap-step-2',
+        order: 2,
+        titleFa: 'بالابردن موکوپریوستئوم با مالت #9 (شروع از راس پاپیلا) و رترکشن مینه‌سوتا روی استخوان',
+        titleEn: 'Subperiosteal Elevation with Molt #9 & Minnesota Retraction',
+        explanation:
+          'ابتدا با سر مثلثی نوک‌تیز الواتور پریوستئال مالت #9، نوک پاپیلاها را با حرکت چرخشی ملایم در تماس مستقیم با استخوان جدا کنید؛ سپس با انتهای قاشقی پهن (تقعر رو به استخوان) با حرکت هُل‌دهنده (Push Stroke) کل لایه را یک‌تکه بالا ببرید و رترکتور مینه‌سوتا را بر روی استخوان سالم (نه زیر بافت نرم) تکیه دهید.',
+        substeps: [
+          'اطمینان از جداشدن بافت پریوستی به عنوان یک ورقه شفاف براق همراه با لثه، نه باقی‌ماندن روی استخوان.',
+          'اجتناب از فشار رترکتور روی بافت فلپ و پاره‌کردن حاشیه زخم.',
+        ],
+        importantNotes: ['تکیه‌دادن رترکتور روی خود فلپ بدون تکیه‌گاه استخوانی، عروق لبه فلپ را له کرده و دید جراح را مسدود می‌کند.'],
+        qualityChecks: ['فلپ به صورت تمام‌ضخامت بدون پارگی حاشیه بالا رفته و دسترسی استخوان کامل است.'],
+        imageIds: ['img-p4-os-flap-design-principles'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+      {
+        id: 'os-flap-step-3',
+        order: 3,
+        titleFa: 'بازگرداندن فلپ به موقعیت آناتومیک، چک پاپیلاها و بخیه زدن گوشه و رهاکننده',
+        titleEn: 'Flap Repositioning & Anatomical Papilla Suturing',
+        explanation:
+          'پس از مشاهده میدان استخوان، فلپ را بدون کشش به موقعیت اولیه برگردانید، ابتدا یک بخیه تک‌گرهی در راس زاویه بین برش افقی و برش رهاکننده بزنید تا هندسه فلپ دقیقاً قفل شود؛ سپس پاپیلاها و میانه خط رهاکننده را بخیه کنید و تیغ #15 را با هموستات داخل Safety Box بیندازید.',
+        substeps: [
+          'بررسی نشستن خط برش رهاکننده بر روی دیواره استخوان سالم مدل.',
+          'دفع بی‌خطر تیغ بیستوری بدون لمس انگشت با هموستات.',
+        ],
+        importantNotes: ['ترتیب بخیه‌زدن فلپ سه-گوشه‌ای همیشه با تثبیت زاویه (Corner Suture) آغاز می‌شود.'],
+        qualityChecks: ['لبه‌های فلپ بدون کشش به هم رسیده‌اند، بخیه زاویه مرتب و تیغ ایمن دفع شده است.'],
+        imageIds: ['img-p4-os-flap-design-principles', 'img-os-flap-suture-svg'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی بیماران، در فک پایین نواحی عصب منتال و عصب لینگوال در طراحی برش‌های رهاکننده محدودیت حیاتی ایجاد می‌کنند.'],
+    checkpoints: [
+      {
+        id: 'os-flap-cp-1',
+        title: 'طراحی با پایه عریض، برش تک‌ضربه‌ای بدون پارگی پریوست و بخیه زاویه',
+        description: 'فلپ تمام‌ضخامت با حداقل یک دندان فاصله از حفره جراحی طراحی و به درستی بسته شد.',
+        relatedStepIds: ['os-flap-step-1', 'os-flap-step-2', 'os-flap-step-3'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'os-flap-mk-1',
+        title: 'پایه باریک‌تر از تاج (V معکوس)، برش میانه پاپیلا یا رهاکردن رترکتور روی بافت نرم',
+        cause: 'کج‌کردن اشتباه جهت خط برش رهاکننده به سمت خلف یا ترس از رساندن تیغ به استخوان.',
+        whyItMatters: 'باعث ایسکمی و نکروز راس فلپ و پارگی لثه حین بالابردن می‌شود.',
+        prevention: 'برش رهاکننده را به سمت قدام و بیرون مورب کنید تا قاعده پهن شود و تیغ همیشه تا استخوان نفوذ کند.',
+        relatedStepIds: ['os-flap-step-1', 'os-flap-step-2'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'os-flap-ev-1',
+        title: 'صحت هندسه فلپ، سلامت بافت بالارفته و ایمنی حمل و دفع تیغ #15',
+        acceptanceThreshold: 'پایه پهن‌تر، خط برش در خط زاویه، بالابردن تمام‌ضخامت بدون پارگی و بخیه دقیق زاویه.',
+        rejectionCriteria: 'برش وسط پاپیلا، پارگی فلپ حین الویشن، یا بازکردن تیغ با دست برهنه.',
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'os-flap-del-1',
+        title: 'فلپ سه‌گوشه‌ای برش‌خورده، بالابرده‌شده و بخیه‌شده نهایی روی مدل جراحی',
+        description: 'تحویل مدل پس از نمایش مرحله الویشن و اتمام بخیه‌زدن به استاد.',
+        requiredCount: 1,
+        criteria: ['طراحی صحیح سه-گوشه‌ای', 'سلامت پاپیلا و راس فلپ', 'دفع ایمن تیغ #15'],
+        isMandatory: true,
+        relatedStepIds: ['os-flap-step-1', 'os-flap-step-2', 'os-flap-step-3'],
+      },
+    ],
+    keywords: ['فلپ جراحی', 'موکوپریوستئال', 'تیغ #15', 'مالت #9', 'رترکتور مینه سوتا', 'برش رهاکننده'],
+    images: ['img-p4-os-flap-design-principles', 'img-os-flap-suture-svg'],
+    referenceIds: ['ref-hupp-7e'],
+    relatedTaskIds: ['os-extraction-flap-simulation', 'os-suturing-knot-tying', 'os-root-sectioning-alveoloplasty'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'os-root-sectioning-alveoloplasty',
+    slug: 'oral-surgery-molar-sectioning-and-alveoloplasty-file-simulation',
+    categoryId: 'cat-oral-surgery',
+    titleFa: 'اصول جداسازی ریشه‌های مولر (Root Sectioning) و هموارسازی کرست آلوئولار (Alveoloplasty) با سوهان استخوانی',
+    titleEn: 'Molar Root Sectioning & Alveoloplasty Bone File Smoothing Simulation',
+    shortDescription:
+      'تقسیم بدون آسیب ریشه‌های واگرا یا تاج قفل‌شده مولر با فرز کاربیدی بلند جراحی تحت شستشو و خارج‌کردن جداگانه تک‌ریشه‌ها بدون فشار زیاد، همراه با بررسی انگشتی تیغه‌های استخوانی ساکت و هموارسازی یک‌جهته کششی با سوهان استخوانی (Bone File).',
+    fullIntroduction:
+      'تلاش برای خارج‌کردن یک‌تکه مولری با ریشه‌های واگرا یا شکستگی تاج صرفاً با افزایش نیروی فورسپس منجر به شکستن صفحه باکال یا توبروزیتی می‌شود. در جراحی آتراماتیک، وقتی دندان پس از لاگزیشن اولیه مقاوم است، ریشه‌ها را تقسیم کرده و سپس لبه‌های تیز آلوئول را با رانژور و سوهان استخوانی صاف می‌کنیم.',
+    educationalRelevance:
+      'دانشجویان معمولاً فراموش می‌کنند سوهان استخوانی (Bone File #12) فقط در حرکت «کششی» (Pull Stroke) برش دارد و حرکت رفت‌وبرگشت باعث له و پودرشدن لبه استخوانی (Burnishing Bone) می‌شود.',
+    difficulty: 'advanced',
+    estimatedDuration: '۹۰ دقیقه',
+    modelRequirement: 'مدل جراحی دارای مولر دو یا سه‌ریشه‌ای چندریشه و سوهان استخوانی و فرز جراحی با پاشش آب سالین شبیه‌سازی‌شده',
+    toothSpecification: 'مولر اول پایین (#36/#46) یا مولر بالا (#16) دارای ریشه‌های واگرا در مدل جراحی',
+    learningObjectives: [
+      'تشخیص نیاز به سکشن‌کردن (Sectioning) به جای فشار پرقدرت فورسپس در مدل مولر مقاوم',
+      'برش کامل عمودی ریشه‌های مزیال و دیستال مولر پایین از سقف فورکیشن با فرز فیشور کاربیدی بلند و اسپری آب خنک‌کننده بدون تماس با کف زبانی استخوان',
+      'خارج‌کردن هر ریشه جداگانه با الواتور مستقیم/کرایر در راستای مسیر خروج تک‌ریشه',
+      'لمس کناره‌های تیز ساکت از روی فلپ، کاربرد کششی سوهان استخوانی (Pull Stroke Only) و کورتاژ و شستشوی پاک ساکت',
+    ],
+    prerequisites: ['os-elevator-luxation-biomechanics', 'os-flap-design-elevation'],
+    requiredInstruments: ['هندپیس جراحی یا آنگل با فرز فیشور بلند جراحی (#702 یا #703)، سوهان استخوانی (Miller Bone File)، کورت جراحی لوکاس، الواتور مستقیم و رترکتور'],
+    requiredMaterials: ['مدل جراحی با دندان چندریشه‌ای و استخوان مدل قابل سوهان‌کشی، سرنگ آب شستشو'],
+    instrumentIds: ['inst-bone-file-curette-surgical', 'inst-elevators-periosteal', 'inst-high-low-handpiece'],
+    materialIds: ['mat-typodont-resin-teeth'],
+    preparation: [
+      'چک برش فلپ و رترکشن کامل لبه بافت نرم با مینه‌سوتا پیش از ورود فرز جراحی.',
+      'تامین شستشوی مداوم آب خنک‌کننده روی سر فرز برای جلوگیری از حرارت استخوان مدل.',
+    ],
+    sections: [
+      {
+        id: 'os-sec-sec-1',
+        titleFa: 'جهت قطع ریشه در مولر پایین در برابر مولر بالا و ایمنی صفحه لینگوال',
+        titleEn: 'Sectioning Orientation & Lingual Plate Protection',
+        content:
+          'در مولر پایین، یک برش باکولینگوال در مرکز تاج دو ریشه مزیال و دیستال را جدا می‌کند؛ نباید فرز کاملاً از صفحه لینگوال عبور کند بلکه سه‌چهارم عرض بریده و در ربع لینگوال با چرخش الواتور شکسته می‌شود تا عصب لینگوال در خطر نیفتد. در مولر بالا برش T یا Y شکل سه ریشه باکال و پالاتال را جدا می‌نماید.',
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'os-sec-step-1',
+        order: 1,
+        titleFa: 'سکشن‌کردن باکولینگوال ریشه‌های مولر پایین با فرز جراحی تحت خنک‌کاری',
+        titleEn: 'Controlled Root Sectioning with Cooling Irrigation',
+        explanation:
+          'با فرز کاربیدی بلند #702/#703 در مرکز فورکیشن مولر پایین، شیاری عمیق از باکال به لینگوال تا عمق جداشدن ریشه‌ها بتراشید اما در نزدیکی لبه لینگوال توقف کرده و با قرار دادن الواتور مستقیم داخل شیار، دو نیمه را با یک چرخش ملایم از هم بشکنید.',
+        substeps: [
+          'بررسی عمق جدایی در کف شیار قبل از اعمال نیرو.',
+          'ایجاد یک شیار کمکی (Purchase Point) در کنار ریشه در صورت لزوم.',
+        ],
+        importantNotes: ['در شبیه‌سازی روی فک واقعی، عبور فرز از دیواره لینگوال یا بریدن صفحه باکال عواقب شدید دارد؛ سه-چهارم برش + یک-چهارم شکست کنترل‌شده با الواتور امن‌ترین روش است.'],
+        qualityChecks: ['دو ریشه مزیال و دیستال کاملاً آزاد و مستقل شده و استخوان لینگوال دست‌نخورده است.'],
+        imageIds: ['img-p4-os-elevator-biomechanics'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+      {
+        id: 'os-sec-step-2',
+        order: 2,
+        titleFa: 'خارج‌کردن هر ریشه به صورت مستقل و کورتاژ دیواره ساکت',
+        titleEn: 'Individual Root Delivery & Socket Curettage',
+        explanation:
+          'ابتدا یک ریشه (معمولاً ریشه متحرک‌تر) را با الواتور مستقیم با جهت‌دهی به فضای ایجادشده از برش وسط خارج کنید و سپس با کرایر یا الواتور ریشه دوم را بیرون بیاورید و با کورت جراحی لوکاس دیواره ساکت را تمیز کنید.',
+        substeps: [
+          'چک کامل‌بودن نوک آپیکال هر دو ریشه خارج‌شده.',
+          'شستشوی فراوان داخل ساکت برای خروج تمام براده‌های رزین/پودر استخوان.',
+        ],
+        importantNotes: ['نگه‌داشتن براده‌های فرز زیر فلپ موکوپریوستئال شایع‌ترین علت عفونت و تشکیل گرانولوم یا آبسه دیررس زیر لثه است؛ حتماً زیر فلپ را بشویید.'],
+        qualityChecks: ['هر دو ریشه با نوک آپیکال کامل خارج شده و ساکت عاری از ذرات تراش است.'],
+        imageIds: ['img-os-forceps-set'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+      {
+        id: 'os-sec-step-3',
+        order: 3,
+        titleFa: 'لمس کناره‌های تیز آلوئول و هموارسازی یک‌جهته کششی با سوهان استخوانی (Alveoloplasty)',
+        titleEn: 'Digital Palpation & Pull-Stroke Bone File Alveoloplasty',
+        explanation:
+          'فلپ را دوباره برگردانید و با انگشت دستکش‌دار از روی لثه، لبه‌های تیز و برجستگی‌های آلوئول را لمس کنید؛ سپس فلپ را کنار زده و با سوهان استخوانی، لبه‌های تیز باکال و سپتوم را منحصراً با ضربات کششی یک‌طرفه (Pull Stroke) صاف کنید و مجدداً زیر فلپ را بشویید.',
+        substeps: [
+          'بررسی حذف تمامی خارهای استخوانی (Spicules) با لمس مجدد از روی بافت نرم.',
+          'شستشوی نهایی و بخیه‌زدن فلپ.',
+        ],
+        importantNotes: ['فشار به جلو (Push Stroke) با سوهان استخوانی فقط استخوان را له می‌کند و دندانه سوهان را کند می‌نماید؛ برش سوهان میلر در جهت کشیدن به سمت اپراتور است.'],
+        qualityChecks: ['کرست استخوانی صاف و گرد، براده‌ها شسته‌شده و لمس بافت نرم بدون تیزی است.'],
+        imageIds: ['img-p4-os-flap-design-principles'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    clinicalLabNotes: ['استفاده از توربین هوایی معمولی دارای خروج باد به سمت جلو در جراحی لثه بازشده خطر آمفیزم زیرجلدی دارد؛ در جراحی واقعی از هندپیس مخصوص جراحی با خروج هوا به عقب استفاده می‌شود.'],
+    checkpoints: [
+      {
+        id: 'os-sec-cp-1',
+        title: 'جداسازی ریشه بدون آسیب دیواره لینگوال و اجرای صحیح کشش سوهان استخوانی',
+        description: 'ریشه‌ها سالم خارج شده، ساکت شسته شده و کرست استخوان با لمس کاملاً صاف است.',
+        relatedStepIds: ['os-sec-step-1', 'os-sec-step-2', 'os-sec-step-3'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'os-sec-mk-1',
+        title: 'حذف استخوان بیش از حد برای دید، یا جاگذاشتن براده‌های فرز زیر فلپ',
+        cause: 'عدم شستشوی کافی فضای عمقی زیر موکوپریوستئوم پیش از بخیه.',
+        whyItMatters: 'باعث تاخیر ترمیم و بیرون‌زدگی استخوان و سکوئستر می‌شود.',
+        prevention: 'همیشه پیش از بخیه، زاویه عمق فلپ را با سرم/آب تمیز بشویید و از لمس نهایی مطمئن شوید.',
+        relatedStepIds: ['os-sec-step-2', 'os-sec-step-3'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'os-sec-ev-1',
+        title: 'دقت برش سکشن، سلامت صفحه استخوان و صافی کرست آلوئولار',
+        acceptanceThreshold: 'برش تمیز ریشه‌ها، سلامت دیواره لینگوال/باکال، شستشوی کامل و کشش یک‌جهته سوهان.',
+        rejectionCriteria: 'برش صفحه لینگوال، باقی‌ماندن خار استخوانی تیز یا براده‌های تراش درون ساکت.',
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'os-sec-del-1',
+        title: 'ریشه‌های جداشده کامل همراه با ساکت هموارشده روی مدل جراحی',
+        description: 'تحویل مدل جراحی و تکه‌های خارج‌شده دندان برای ارزیابی توسط استاد.',
+        requiredCount: 1,
+        criteria: ['جداسازی تمیز دو ریشه', 'صافی کرست آلوئولار در لمس', 'سلامت فلپ و دیواره لینگوال'],
+        isMandatory: true,
+        relatedStepIds: ['os-sec-step-1', 'os-sec-step-2', 'os-sec-step-3'],
+      },
+    ],
+    keywords: ['جداکردن ریشه', 'Root Sectioning', 'آلوئولوپلاستی', 'سوهان استخوانی', 'Pull Stroke', 'کورت لوکاس'],
+    images: ['img-p4-os-elevator-biomechanics', 'img-p4-os-flap-design-principles'],
+    referenceIds: ['ref-hupp-7e'],
+    relatedTaskIds: ['os-elevator-luxation-biomechanics', 'os-flap-design-elevation', 'os-hemostasis-socket-packing'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'os-hemostasis-socket-packing',
+    slug: 'oral-surgery-socket-compression-hemostasis-and-figure-of-eight-suture',
+    categoryId: 'cat-oral-surgery',
+    titleFa: 'مدیریت هموستاز حفره کشیده‌شده، قرارگیری پک ژل‌فوم/اسفنج هموستاتیک و بخیه ضربدری (Figure-of-Eight)',
+    titleEn: 'Extraction Socket Hemostasis Simulation: Gauze Compression, Gelatin Sponge & Figure-of-Eight Suture',
+    shortDescription:
+      'اجرای استاندارد تامپوناد گازی مرطوب روی ساکت (به جای گاز خشک داخل حفره)، قرارگیری صحیح اسفنج هموستاتیک قابل‌جذب بدون فشرده‌کردن مفرط در حفره استخوانی، و تکنیک بخیه ضربدری (Figure-of-Eight) یا هوریزونتال متراس روی ساکت باز.',
+    fullIntroduction:
+      'پس از کشیدن دندان، تشکیل لخته پایدار کلید ترمیم استخوان و پیشگیری از درای‌ساکت (Alveolar Osteitis) است. کنترل غیرصحیح ساکت از جمله گازهای خشک بزرگ که لخته را حین برداشتن می‌کَنند یا بخیه تنگ برای بستن حفره‌ای بدون بافت آزاد، شکست ترمیم ایجاد می‌کند.',
+    educationalRelevance:
+      'بخیه Figure-of-Eight (شکل ۸ لاتین) و کاربرد پانسمان قابل‌جذب (مانند Gelfoam / Surgicel در مدل) از مهارت‌های بسیار کاربردی است که نحوه حفظ پانسمان داخل ساکت بدون پاره کردن لثه را می‌آموزد.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۶۰ دقیقه',
+    modelRequirement: 'مدل جراحی دارای ساکت خالی پس از کشیدن دندان و لبه لثه باکال و لینگوال قابل بخیه',
+    toothSpecification: 'ساکت خالی مولر یا پرمولر در مدل جراحی فانتوم',
+    learningObjectives: [
+      'تا کردن تمیز گاز استریل ۲×۲ یا ۴×۴ به صورت پد فشرده مرطوب‌شده در حد ارتفاع تاج دندان‌های مجاور برای اعمال فشار مستقیم عمودی بر لبه استخوان و ساکت',
+      'قرارگیری پک اسفنجی هموستاتیک مدل (Gelatin Sponge) درون ساکت بدون فشردن افراطی تا ساختار متخلخل جذب خون حفظ شود',
+      'اجرای کامل بخیه Figure-of-Eight در ۴ گذر مورب روی دهانه ساکت برای نگه‌داشتن پانسمان و نزدیک‌کردن ملایم پاپیلاها',
+      'تفکیک کاربرد بخیه نگهدارنده ساکت (Figure-of-Eight) از بخیه بستن اولیه زخم (Horizontal Mattress / Simple Interrupted)',
+    ],
+    prerequisites: ['os-suturing-knot-tying', 'os-extraction-flap-simulation'],
+    requiredInstruments: ['سوزن‌گیر مایو-هگار، پنس دندانی آدسون، قیچی بخیه و کورت لوکاس'],
+    requiredMaterials: ['اسفنج ژلاتینی آموزشی (یا پنبه/فوم هموستاتیک تمرینی)، گاز جراحی استریل و نخ بخیه 3-0 یا 4-0'],
+    instrumentIds: ['inst-needle-holder-scissors', 'inst-bone-file-curette-surgical'],
+    materialIds: ['mat-suture-thread', 'mat-typodont-resin-teeth'],
+    preparation: [
+      'تمیزی کامل دیواره ساکت و فشردن باکولینگوال ملایم دیواره‌های استخوانی مدل (Socket Compression) پس از خروج دندان.',
+      'آماده‌سازی قطعه کوچک اسفنج هموستاتیک متناسب با دو-سوم حجم ساکت.',
+    ],
+    sections: [
+      {
+        id: 'os-hem-sec-1',
+        titleFa: 'منطق بخیه Figure-of-Eight روی ساکت باز',
+        titleEn: 'Figure-of-Eight Suture Mechanics Over Open Socket',
+        content:
+          'در کشیدن ساده، لبه‌های لثه باکال و لینگوال بدون آزادکردن پریوستئوم به اندازه کافی کش نمی‌آیند تا ساکت به هم دوخته شود؛ به همین خاطر بخیه Figure-of-Eight با عبور متقاطع (X شکل) روی دهانه ساکت، هم دهانه لثه‌ای را ملایم جمع می‌کند و هم مانع افتادن اسفنج هموستاتیک یا لخته از داخل حفره می‌شود.',
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'os-hem-step-1',
+        order: 1,
+        titleFa: 'آماده‌سازی پد گازی فشار موضعی و قراردادن کنترل‌شده اسفنج داخل ساکت',
+        titleEn: 'Pressure Gauze Folding & Absorbable Sponge Placement',
+        explanation:
+          'گاز استریل را محکم و کوچک تا کنید (تا روی دندان‌های مجاور نلغزد بلکه مستقیم در شکاف بالای ساکت فشار بیاورد) و سپس اسفنج هموستاتیک را با پنس با حداقل فشار داخل دو-سوم کرونالی ساکت قرار دهید.',
+        substeps: [
+          'کمی مرطوب‌کردن سطح زیرین گاز با سرم در شبیه‌سازی برای پیشگیری از چسبیدن لخته هنگام برداشتن.',
+          'اطمینان از نریختن تکه‌های پانسمان بیرون از لبه لثه.',
+        ],
+        importantNotes: ['گاز تاشدۀ بسیار پهن و ضخیم فقط روی دندان‌های مجاور می‌نشیند و هیچ فشاری به ساکت وارد نمی‌کند.'],
+        qualityChecks: ['اسفنج در عمق ایمن ساکت نشسته و پد گازی دقیقاً فضای بین دو دندان را پر می‌کند.'],
+        imageIds: ['img-p4-os-suture-patterns-comparison'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+      {
+        id: 'os-hem-step-2',
+        order: 2,
+        titleFa: 'اجرای ۴ مرحله‌ای بخیه Figure-of-Eight بر فراز دهانه ساکت',
+        titleEn: 'Four-Pass Figure-of-Eight Suture Execution',
+        explanation:
+          'سوزن را به ترتیب زیر عبور دهید: ۱) از باکومزیال به باطن؛ ۲) از لینگودیستال به بیرون؛ ۳) با عبور قطری از روی ساکت وارد باکودیستال شده؛ ۴) از لینگوومزیال خارج شوید تا نخ‌های رویی به صورت ضربدر (X) روی اسفنج قفل شوند و در گوشه با گره جراحی محکم ببندید.',
+        substeps: [
+          'گرفتن حدود ۳ میلی‌متر فاصله از لبه آزاد لثه تا بخیه بافت را پاره نکند.',
+          'تنظیم کشش نخ فقط در حد تقریب ملایم بدون سفیدشدن و ایسکمی بافت لثه.',
+        ],
+        importantNotes: ['اگر نخ دو بار روی یک دیواره بدون ایجاد X در رو عبور کند، فقط یک مستطیل ساده می‌سازد و پانسمان را وسط ساکت نگه نمی‌دارد.'],
+        qualityChecks: ['طرح X واضح در دهانه ساکت، اسفنج کاملاً مهارشده و گره در سمت باکال ثابت است.'],
+        imageIds: ['img-p4-os-suture-patterns-comparison', 'img-os-flap-suture-svg'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+      {
+        id: 'os-hem-step-3',
+        order: 3,
+        titleFa: 'مقایسه با بخیه ماترس افقی (Horizontal Mattress) و چک لیست مراقبت هموستاز',
+        titleEn: 'Horizontal Mattress Comparison & Post-Op Hemostasis Checklist',
+        explanation:
+          'در کنار ساکت بخیه‌شده، روی پد جراحی کنار مدل یک نمونه بخیه Horizontal Mattress نیز اجرا کنید تا تفاوت بالاآوردن لبه زخم (Eversion) را مقایسه نمایید و چک‌لیست دستورات فیزیکی نگهداری لخته (گاز ۴۵ دقیقه‌ای، پرهیز از تف‌کردن و نی، پرهیز از شستشوی شدید روز اول) را مرور کنید.',
+        substeps: [
+          'بررسی کوتاه‌کردن سرهای نخ به اندازه ۵ میلی‌متر.',
+          'کنترل تقارن و تمیزی گره جراحی (۲ دور در یک جهت + ۱ دور معکوس + ۱ دور تکمیلی).',
+        ],
+        importantNotes: ['مکیدن با نی یا تف‌کردن شدید فشار منفی در دهان ساخته و لخته تازه تشکیل‌شده را از ساکت خارج می‌کند.'],
+        qualityChecks: ['هر دو الگوی بخیه Figure-of-Eight و Horizontal Mattress تمیز، بدون پارگی و گره‌ها قفل شده‌اند.'],
+        imageIds: ['img-p4-os-suture-patterns-comparison'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    clinicalLabNotes: ['استفاده از داروهای ضدانعقاد، تست‌های خونریزی یا داروهای کمکی هموستاتیک موضعی در محیط کلینیکی واقعی نیاز به ارزیابی جامع پزشکی بیمار دارد.'],
+    checkpoints: [
+      {
+        id: 'os-hem-cp-1',
+        title: 'مهار کامل پانسمان ساکت با الگوی X بخیه Figure-of-Eight',
+        description: 'عبور ۴ گذری دقیق بوده، گره در باکال قفل شده و اسفنج در ساکت مهار شده است.',
+        relatedStepIds: ['os-hem-step-1', 'os-hem-step-2', 'os-hem-step-3'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'os-hem-mk-1',
+        title: 'گذاشتن گره روی شکاف باز ساکت یا سفت کشیدن بیش از حد برای بستن کامل حفره',
+        cause: 'تلاش برای به‌هم‌رساندن اجباری دیواره‌های باکال و لینگوال روی ساکت استخوانی خالی.',
+        whyItMatters: 'موجب پارگی حاشیه لثه (Dehiscence) و افتادن بخیه و پانسمان ظرف چند ساعت می‌شود.',
+        prevention: 'کشش ملایم بدهید تا هدف صرفاً ثابت‌ماندن لخته و اسفنج باشد و گره را کنار لثه باکال بگذارید.',
+        relatedStepIds: ['os-hem-step-2'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'os-hem-ev-1',
+        title: 'کیفیت تاشدن پد گازی، قرارگیری پک هموستاتیک و اجرای بخیه Figure-of-Eight',
+        acceptanceThreshold: 'ضربدر متقارن روی ساکت، گره جراحی محکم کنار خط برش، نبود پارگی لبه لثه.',
+        rejectionCriteria: 'الگوی غیرضربدری، گره شل یا بریده‌شدن لبه لثه مدل.',
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'os-hem-del-1',
+        title: 'ساکت با پک اسفنجی مهارشده توسط بخیه Figure-of-Eight به همراه پد گازی تاشده',
+        description: 'تحویل مدل جراحی پس از اجرای بخیه ضربدری و پد فشاری.',
+        requiredCount: 1,
+        criteria: ['الگوی ضربدری دقیق Figure-of-Eight', 'گره جراحی ۳ مرحله‌ای صحیح', 'تناسب ابعاد پد گازی'],
+        isMandatory: true,
+        relatedStepIds: ['os-hem-step-1', 'os-hem-step-2', 'os-hem-step-3'],
+      },
+    ],
+    keywords: ['هموستاز', 'Figure-of-Eight', 'بخیه ضربدری', 'اسفنج هموستاتیک', 'گاز فشاری', 'درای ساکت'],
+    images: ['img-p4-os-suture-patterns-comparison', 'img-os-flap-suture-svg'],
+    referenceIds: ['ref-hupp-7e'],
+    relatedTaskIds: ['os-suturing-knot-tying', 'os-flap-design-elevation', 'os-suture-removal-asepsis'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'os-suture-removal-asepsis',
+    slug: 'oral-surgery-atraumatic-suture-removal-and-asepsis-protocol',
+    categoryId: 'cat-oral-surgery',
+    titleFa: 'اصول آسپتیک کشیدن بخیه دهان (Suture Removal): پاکسازی نخ، برش زیر گره و کشش بی‌درد بدون ورود آلودگی به بافت',
+    titleEn: 'Atraumatic Suture Removal Protocol: Decontamination, Sub-Knot Cutting & Clean Pull',
+    shortDescription:
+      'اجرای تکنیک استاندارد کشیدن بخیه غیرقابل‌جذب روی مدل بخیه‌خورده جراحی: ضدعفونی نخ‌های روی سطح، بلندکردن گره با پنس ظریف، بریدن نخ تنها در یک نقطه زیر گره چسبیده به بافت و کشیدن آرام به سمت خط زخم تا بخش آلوده بیرونی از داخل تونل بافتی عبور نکند.',
+    fullIntroduction:
+      'قسمت بیرونی نخ بخیه که روزها در محیط دهان قرار داشته پوشیده از باکتری و دبری است؛ اگر اپراتور هر دو پایه نخ را ببرد یا نخ را از سمت گره بکشد، بخش آلوده بیرونی از میان کانال ترمیم‌یافته بافتی عبور کرده و احتمال عفونت زیرمخاطی (Suture Abscess) ایجاد می‌کند.',
+    educationalRelevance:
+      'کشیدن بخیه در ظاهر ساده به نظر می‌رسد اما عدم برش در لبه درست زیر گره یا کشیدن از سمت مخالف خط زخم از خطاهای متداول در ارزیابی عملی دانشجویان است.',
+    difficulty: 'introductory',
+    estimatedDuration: '۴۵ دقیقه',
+    modelRequirement: 'مدل جراحی یا پد سیلیکونی دارای ۶ گره بخیه ساده، متراس افقی و ممتد (Continuous)',
+    toothSpecification: 'بدون مداخله دندانی؛ زخم بخیه‌خورده شبیه‌سازی‌شده روی پد یا مدل لثه',
+    learningObjectives: [
+      'تخمین ایمن زمان کشیدن بخیه‌های غیرقابل‌جذب در جراحی دهان (معمولاً ۵ تا ۷ روز پس از جراحی طبق پروتکل)',
+      'پاکسازی دبری و آلودگی شبیه‌سازی‌شده روی نخ با گاز آغشته به ضدعفونی ملایم یا سالین پیش از برش',
+      'بریدن یک پایۀ نخ در تمیزترین نقطه نزدیک سطح بافت (زیر گره) با نوک تیز قیچی اسپنسر/آیریس',
+      'کشیدن گره همیشه به سمت خط زخم (یا از مسیر گره به بالا) به طوری که بخش بیرونی نخ وارد تونل بافتی نشود',
+    ],
+    prerequisites: ['os-suturing-knot-tying', 'ic-ppe-hand-hygiene'],
+    requiredInstruments: ['قیچی ظریف کشیدن بخیه (Spencer Stitch Scissors دارای قلاب نوک یا Iris Scissors)، پنس آدسون/دندانی ظریف، آینه'],
+    requiredMaterials: ['مدل دارای بخیه‌های بسته‌شده از انواع ساده، متراس و ممتد، گاز و محلول تمیزکننده آزمایشگاهی'],
+    instrumentIds: ['inst-needle-holder-scissors', 'inst-cotton-pliers', 'inst-dental-mirror'],
+    materialIds: ['mat-suture-thread', 'mat-ppe-barriers'],
+    preparation: [
+      'شمارش دقیق تعداد گره‌های موجود قبل از کشیدن و تطبیق با پرونده فرضی جراحی.',
+      'آماده‌سازی گاز مرطوب‌شده با سالین یا محلول پاک‌کننده برای تمیزکردن رشته‌های نخ.',
+    ],
+    sections: [
+      {
+        id: 'os-rem-sec-1',
+        titleFa: 'قاعده طلایی مسیر خروج نخ (Never Pull External Suture Through Tissue)',
+        titleEn: 'Aseptic Suture Extraction Path',
+        content:
+          'گره را با پنس بلند کرده و تیغه قیچی را دقیقاً بین گره و سطح بافت در یک طرف برش دهید؛ سپس از همان سمت گره را بکشید تا طول کوتاه نخ تمیز زیر بافت از زیر زخم خارج شود و هیچ بخش بیرونی یا خود گره مجبور به عبور از داخل سوراخ بافتی نشود. همچنین جهت کشش همیشه رو به سوی خط زخم است تا فشار کششی باعث بازشدن لبه ترمیم‌شده نشود.',
+        referenceIds: ['ref-hupp-7e', 'ref-cdc-dental-2016'],
+      },
+    ],
+    steps: [
+      {
+        id: 'os-rem-step-1',
+        order: 1,
+        titleFa: 'بازبینی خط زخم، شمارش بخیه‌ها و پاکسازی اولیه رشته‌های بیرونی',
+        titleEn: 'Wound Inspection, Suture Count & Surface Cleansing',
+        explanation:
+          'مدل بخیه‌شده را زیر نور کامل بررسی کنید، تعداد کل گره‌ها را یادداشت نمایید و با گاز نرم آغشته به سالین رشته‌های بیرونی را از بقایا پاک نمایید.',
+        substeps: [
+          'بررسی وجود نداشتن بخیه فرو رفته داخل بافت یا حلقه شل.',
+          'تمیزکردن آرام بدون کشیدن گره‌ها.',
+        ],
+        importantNotes: ['جاگذاشتن یک حلقه بخیه در عمق پاپیلا به علت عدم شمارش، باعث واکنش جسم خارجی مداوم می‌شود.'],
+        qualityChecks: ['تعداد دقیق بخیه‌ها ثبت شده و نخ‌ها تمیز و کاملاً قابل مشاهده‌اند.'],
+        imageIds: ['img-p4-os-suture-patterns-comparison'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+      {
+        id: 'os-rem-step-2',
+        order: 2,
+        titleFa: 'بلندکردن گره با پنس، بریدن تک‌نقطه‌ای زیر گره و کشیدن به سمت خط زخم',
+        titleEn: 'Sub-Knot Cut & Clean Pull Toward Wound Edge',
+        explanation:
+          'یک سر آزاد نخ یا گره را با پنس ظریف حدود ۱ تا ۲ میلی‌متر بالا بکشید تا بخش تمیز زیرپوستی نخ نمایان شود؛ دقیقاً در آن نقطه نزدیک بافت فقط یک سمت حلقه را قطع کرده و سپس گره را به سمت خط زخم بکشید.',
+        substeps: [
+          'نگه‌داشتن هر بخیه خارج‌شده روی گاز جداگانه برای شمارش تاییدی پایانی.',
+          'اجتناب از کشیدن نخ از سمت مقابل گره یا چرخش ناگهانی.',
+        ],
+        importantNotes: ['در صورت بریدن دو سمت گره، بخش حلقه داخلی درون بافت بدون گره گیر می‌افتد و خارج‌کردن آن دشوار می‌شود.'],
+        qualityChecks: ['تمام حلقه‌های ساده کامل خارج شده‌اند و بخش بیرونی آلوده از کانال بافت عبور نکرده است.'],
+        imageIds: ['img-p4-os-suture-patterns-comparison'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+      {
+        id: 'os-rem-step-3',
+        order: 3,
+        titleFa: 'خارج‌کردن بخیه ممتد (Continuous Suture) و کنترل تطابق شمارش نهایی',
+        titleEn: 'Continuous Suture Removal & Final Verification Count',
+        explanation:
+          'در بخیه ممتد، برای جلوگیری از کشیده شدن طول طولانی نخ آلوده در بافت، نخ را پس از گره ابتدایی در میانه هر حلقه یک بار برش زده و تکه به تکه با کشش از سمت تمیز به طرف گره انتهایی خارج کنید؛ در پایان کل قطعات روی گاز را با تعداد اولیه تطبیق دهید.',
+        substeps: [
+          'جمع‌کردن نخ‌های مستعمل و پد با رعایت دستور دفع پسماند آزمایشگاهی.',
+          'بررسی سلامت لبه پد لثه‌ای بدون پارگی در اثر نوک قیچی.',
+        ],
+        importantNotes: ['در بخیه ممتد قفل‌دار، کشیدن کل نخ با بریدن تنها یک گره در یک انتها نه تنها بسیار دردناک است بلکه کل طول آلوده را از داخل زخم عبور می‌دهد.'],
+        qualityChecks: ['هیچ قطعه نخی زیر مدل باقی نمانده، پد سالم و تمام قطعات شمارش‌شده روی گاز هستند.'],
+        imageIds: ['img-p4-os-suture-patterns-comparison'],
+        referenceIds: ['ref-hupp-7e', 'ref-cdc-dental-2016'],
+      },
+    ],
+    clinicalLabNotes: ['در کلینیک واقعی قبل از کشیدن بخیه، میزان بسته شدن زخم ارزیابی می‌شود و اگر زخم باز شده باشد کشیدن همه بخیه‌ها به تاخیر می‌افتد.'],
+    checkpoints: [
+      {
+        id: 'os-rem-cp-1',
+        title: 'برش دقیق زیر گره و کشیدن بدون عبور بخش بیرونی از کانال بافت',
+        description: 'هر دو نوع بخیه گسسته و ممتد با حفظ مسیر آسپتیک و شمارش ۱۰۰٪ خارج شدند.',
+        relatedStepIds: ['os-rem-step-1', 'os-rem-step-2', 'os-rem-step-3'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'os-rem-mk-1',
+        title: 'بریدن دو طرف گره یا کشیدن گره از سمت دور از گره با گذر بخش بیرونی از زیر بافت',
+        cause: 'ندیدن جهت حلقه یا کشیدن تصادفی سر آزاد مقابل برش.',
+        whyItMatters: 'باعث باقی‌ماندن تکه‌ای از نخ درون زخم یا ورود باکتری سطحی به داخل بافت می‌شود.',
+        prevention: 'همیشه ابتدا گره را ۲ میلی‌متر بالا بکشید، فقط یک پایه زیر گره را ببرید و مستقیماً گره را بیرون بکشید.',
+        relatedStepIds: ['os-rem-step-2'],
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'os-rem-ev-1',
+        title: 'دقت آسپتیک نقطه برش، جهت کشش و شمارش کامل قطعات',
+        acceptanceThreshold: 'برش تک‌نقطه‌ای زیر گره، کشش بدون تنش به خط زخم، حذف کامل بخیه‌های ممتد و تطابق شمارش.',
+        rejectionCriteria: 'برش دوطرفه با گیرماندن نخ در بافت، گذر بخش آلوده، یا آسیب به پد بافت.',
+        referenceIds: ['ref-hupp-7e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'os-rem-del-1',
+        title: 'گاز حاوی تمام قطعات بخیه‌های خارج‌شده همراه با مدل سالم و پاک‌شده',
+        description: 'تحویل پد بخیه‌گشایی‌شده و گاز شمارش قطعات به استاد.',
+        requiredCount: 1,
+        criteria: ['تک‌برش بودن حلقه‌ها', 'صحت تعداد قطعات روی گاز', 'عدم آسیب‌دیدگی مدل بافت نرم'],
+        isMandatory: true,
+        relatedStepIds: ['os-rem-step-1', 'os-rem-step-2', 'os-rem-step-3'],
+      },
+    ],
+    keywords: ['کشیدن بخیه', 'Suture Removal', 'آسپسیس', 'بخیه ممتد', 'خط زخم'],
+    images: ['img-p4-os-suture-patterns-comparison'],
+    referenceIds: ['ref-hupp-7e', 'ref-cdc-dental-2016'],
+    relatedTaskIds: ['os-suturing-knot-tying', 'os-hemostasis-socket-packing', 'ic-ppe-hand-hygiene'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+
+  // =========================================================================
+  // 08. PEDIATRIC DENTISTRY (+5)
+  // =========================================================================
+  {
+    id: 'ped-hall-technique-intro',
+    slug: 'pediatric-hall-technique-non-invasive-ssc-simulation',
+    categoryId: 'cat-pediatric-dentistry',
+    titleFa: 'آشنایی و شبیه‌سازی تکنیک هال (Hall Technique): انتخاب روکش استیل بدون تراش و سمان‌گذاری گلاس آینومر روی مولر شیری',
+    titleEn: 'Hall Technique Simulation: Orthodontic Separator, Non-Prepared SSC Sizing & GI Cementation',
+    shortDescription:
+      'شبیه‌سازی مراحل آزمایشگاهی تکنیک هال برای مولر شیری تایپودونت دارای فضای بین‌دندانی تنگ: جای‌گذاری سپراتور ارتودنسی برای ایجاد فضا، انتخاب سایز دقیق SSC بدون تراش اکلوزال یا پالپی، پرکردن کامل با سمان گلاس آینومر و تایید نشستن یکنواخت با فشار انگشتی شبیه گازگرفتن کودک.',
+    fullIntroduction:
+      'تکنیک هال (Hall Technique) یک روش بیولوژیک غیرتهاجمی بر پایه مهروموم کردن پوسیدگی غیرپالپال بدون بی‌حسی و بدون فرز زدن روی مولرهای شیری است. با قطع دسترسی باکتری‌ها به قندهای محیط دهان، پیشرفت ضایعه متوقف می‌شود و اکلوژن کودک ظرف چند هفته تطابق می‌یابد.',
+    educationalRelevance:
+      'اگر روکش استیل بدون ایجاد فضای سپراتور یا در سایز بیش‌ازحد بزرگ انتخاب شود، هم تداخل شدید با اکلوژن می‌سازد و هم لبه لثه‌ای آن به لثه اطراف فشار وارد می‌کند؛ این تمرین دقت انتخاب سایز SSC بدون تراش را آموزش می‌دهد.',
+    difficulty: 'introductory',
+    estimatedDuration: '۶۰ دقیقه',
+    modelRequirement: 'تایپودونت دندان‌های شیری (Primary Dentition Typodont) همراه با کش سپراتور ارتودنسی، جعبه کامل SSC و گلاس آینومر لوتینگ',
+    toothSpecification: 'مولر اول یا دوم شیری فک پایین (#74 یا #75 / D یا E)',
+    learningObjectives: [
+      'شناخت اندیکاسیون‌ها و کنتراندیکاسیون‌های آموزشی تکنیک هال (ضایعات بدون درگیری پالپ و ریشه روی مولر شیری)',
+      'قراردادن کش سپراتور الاستیک در کانتاکت مزیال و دیستال با پنس سپراتور یا دو نخ دندان',
+      'انتخاب کوچک‌ترین روکش استیل پیش‌ساخته (SSC) که بدون تراش از تمام کاسپ‌ها عبور کرده و روی خط کانتور طوقی فنرمانند چفت (Click) شود',
+      'پرهیز از کات یا کریمپ‌شدن بی‌مورد در روکش‌های ازپیش-کانتورشده و سمان‌گذاری با گلاس آینومر لوتینگ همراه با فشار متوازن و پاکسازی سمان اضافه',
+    ],
+    prerequisites: ['ped-ssc-crown-prep', 'ped-morphology-cavity'],
+    requiredInstruments: ['پنس سپراتور ارتودنسی، پنس کانتور و کریمپ، آینه، سوند و اسپاتول سمان'],
+    requiredMaterials: ['کش سپراتور الاستیک، روکش استیل پیش‌کانتورشده کودکان (SSC)، سمان گلاس آینومر لوتینگ، پد اختلاط و گاز'],
+    instrumentIds: ['inst-ssc-crimping-pliers', 'inst-ortho-pliers', 'inst-dental-mirror'],
+    materialIds: ['mat-glass-ionomer', 'mat-typodont-resin-teeth'],
+    preparation: [
+      'چک‌کردن کانتاکت مزیال و دیستال مولر شیری و قراردادن کش سپراتور برای بازکردن فضای بین‌دندانی مدل.',
+      'اندازه‌گیری عرض مزیودیستال دندان با خط‌کش/کالیپر پیش از تست سایز روکش.',
+    ],
+    sections: [
+      {
+        id: 'ped-hall-sec-1',
+        titleFa: 'چرا در تکنیک هال تراش دندان و برداشت پوسیدگی انجام نمی‌شود؟',
+        titleEn: 'Biological Caries Sealing Principle in Hall Technique',
+        content:
+          'برخلاف روش مرسوم SSC که مینای اکلوزال و پروگزیمال تراشیده و پوسیدگی برداشته می‌شود، در تکنیک هال تنها از یک روکش پیش‌کانتورشده پر از سمان گلاس آینومر برای ایزولاسیون کامل ضایعه استفاده می‌شود. اکلوژن به طور موقت ۰٫۵ تا ۱٫۵ میلی‌متر باز می‌شود و در کودک واقعی ظرف ۲ تا ۴ هفته با جابه‌جایی دنتوآلوئولار متعادل می‌گردد.',
+        referenceIds: ['ref-mcdonald-11e', 'ref-aapd-pediatric-manual'],
+      },
+    ],
+    steps: [
+      {
+        id: 'ped-hall-step-1',
+        order: 1,
+        titleFa: 'قراردادن سپراتور بین‌دندانی و آزمایش سایز کوچک‌ترین SSC بدون تراش',
+        titleEn: 'Separator Simulation & Pre-Trimmed SSC Sizing',
+        explanation:
+          'فضای کانتاکت را با سپراتور (در تایپودونت با رهاکردن اندک پیچ دندان یا سپراتور بین‌دندانی) مهیا کنید؛ کوچک‌ترین سایز روکش که بتواند روی تمام کاسپ‌ها بنشیند را انتخاب نمایید (باید با فشار متوسط روی کمر دندان گیر کند ولی خودبه‌خود تا ته نیفتد).',
+        substeps: [
+          'تمیزکردن هر روکش امتحانی که انتخاب نشده پیش از بازگرداندن به جعبه.',
+          'بررسی نرسیدن بیش‌ازحد لبه روکش به عمق لثه مصنوعی (حداکثر ۱ م‌م زیر لبه لثه مدل).',
+        ],
+        importantNotes: ['در شبیه‌سازی، انتخاب سایز بسیار بزرگ (Over-sized) نه تنها گیر اولیه ندارد بلکه به لثه اطراف آسیب می‌رساند و در کانتاکت گیر می‌کند.'],
+        qualityChecks: ['روکش انتخابی با صدای تیک یا مقاومت فنری ملایم در کمر تاج متوقف و با فشار انگشت می‌نشیند.'],
+        imageIds: ['img-p4-ped-hall-technique-crown-demo', 'img-p4-ped-preformed-ssc-crown'],
+        referenceIds: ['ref-mcdonald-11e', 'ref-aapd-pediatric-manual'],
+      },
+      {
+        id: 'ped-hall-step-2',
+        order: 2,
+        titleFa: 'پرکردن کامل روکش با گلاس آینومر و نشاندن متقارن روی دندان',
+        titleEn: 'GI Cement Loading & Even Seating',
+        explanation:
+          'سمان گلاس آینومر لوتینگ را مطابق بروشور (IFU) تا قوام خامه‌ای مخلوط کرده، از پایین به بالا داخل روکش پر کنید تا حباب هوا حبس نشود؛ سپس روکش را در مسیر صحیح روی دندان نشانده و با رول پنبه (یا گاز) فشار محکم و یکنواخت اکلوزال اعمال کنید تا سمان از تمام ۳۶۰ درجه سرریز شود.',
+        substeps: [
+          'بررسی نشستن لینگوال و باکال هم‌زمان بدون کج‌شدن روکش.',
+          'حفظ فشار ثابت در حین زمان گیرش اولیه سمان طبق دستور کارخانه.',
+        ],
+        importantNotes: ['خالی‌ماندن گوشه‌های داخلی روکش بدون سمان باعث شکستگی یا نشت میکروبی زیر روکش می‌شود؛ باید کاملاً پر باشد تا سمان از کل محیط بیرون بزند.'],
+        qualityChecks: ['سمان به طور یکنواخت از هر چهار طرف لبه‌ها سرریز شده و محور روکش موازی قوس است.'],
+        imageIds: ['img-p4-ped-hall-technique-crown-demo', 'img-p4-ped-ssc-glass-ionomer-cementation'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+      {
+        id: 'ped-hall-step-3',
+        order: 3,
+        titleFa: 'پاکسازی سمان اضافه، عبور نخ دندان گره‌خورده و ارزیابی لبه طوقی',
+        titleEn: 'Excess Cement Removal & Interproximal Floss Check',
+        explanation:
+          'سمان اضافه روی باکال و لینگوال را پس از رسیدن به مرحله لاستیکی با سوند یا پنبه مرطوب بردارید، نخ دندان گره‌خورده را از امبراژور مزیال و دیستال بگذرانید و موقعیت لبه روکش و میزان بازماندن موقت اکلوژن را ثبت کنید.',
+        substeps: [
+          'بررسی نبود ذره سمان در شیار لثه‌ای مدل.',
+          'ثبت شماره سایز SSC و یادداشت مقایسه تکنیک هال و تراش استاندارد.',
+        ],
+        importantNotes: ['پاک‌کردن سمان در حالت کاملاً آبکی با پنبه خیس می‌تواند سمان لبه مارجین را بشوید؛ کمی صبر تا حالت خمیری نرم بهتر است.'],
+        qualityChecks: ['امبراژورها پاک، روکش محکم و متوازن بر تاج و بدون هیچ تکان‌خوردگی نشسته است.'],
+        imageIds: ['img-p4-ped-hall-technique-crown-demo'],
+        referenceIds: ['ref-aapd-pediatric-manual'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی بیمار واقعی، کودک پیش از کاربرد تکنیک هال حتماً باید دارای رادیوگرافی بدون شواهد درگیری پالپ یا آبسه فورکیشن باشد.'],
+    checkpoints: [
+      {
+        id: 'ped-hall-cp-1',
+        title: 'انتخاب کوچک‌ترین سایز متناسب SSC بدون تراش و سمان‌گذاری بدون حباب',
+        description: 'روکش با گیر فنری نشسته، سمان از کل ۳۶۰ درجه سرریز و پاک شده است.',
+        relatedStepIds: ['ped-hall-step-1', 'ped-hall-step-2', 'ped-hall-step-3'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'ped-hall-mk-1',
+        title: 'انتخاب سایز گشاد برای راحت جاافتادن بدون سپراتور، یا نیمه‌پرکردن روکش با سمان',
+        cause: 'تلاش برای جاانداختن آسان روکش در تماس‌های تنگ بدون بازکردن فضا.',
+        whyItMatters: 'باعث از بین رفتن گیر مکانیکی و نشت باکتریایی زیر روکش می‌شود.',
+        prevention: 'همیشه ابتدا فضا را با سپراتور باز کرده، کوچک‌ترین سایز متناسب را برگزینید و روکش را تا لبه پر سمان کنید.',
+        relatedStepIds: ['ped-hall-step-1', 'ped-hall-step-2'],
+        referenceIds: ['ref-aapd-pediatric-manual'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'ped-hall-ev-1',
+        title: 'تناسب سایز SSC، تراز محور روکش و تمیزی کامل سمان اضافه',
+        acceptanceThreshold: 'روکش هم‌محور قوس، عدم جابه‌جایی، پرشدن کامل با سمان و نبود بقایا بین دندان‌ها.',
+        rejectionCriteria: 'روکش کج یا لق، فشرده‌شدن شدید به لثه یا جا ماندن تکه‌های سفت سمان.',
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'ped-hall-del-1',
+        title: 'مولر شیری دارای روکش استیل سمان‌شده به روش هال روی تایپودونت کودکان',
+        description: 'تحویل تایپودونت کودکان با گزارش شماره سایز SSC و چک‌لیست پاکسازی سمان.',
+        requiredCount: 1,
+        criteria: ['تناسب سایز و کمر روکش', 'هم‌محوری با دندان‌های مجاور', 'تمیزی سمان پروگزیمال'],
+        isMandatory: true,
+        relatedStepIds: ['ped-hall-step-1', 'ped-hall-step-2', 'ped-hall-step-3'],
+      },
+    ],
+    keywords: ['تکنیک هال', 'Hall Technique', 'روکش استیل شیری', 'SSC', 'سپراتور', 'گلاس آینومر'],
+    images: ['img-p4-ped-hall-technique-crown-demo', 'img-p4-ped-preformed-ssc-crown', 'img-p4-ped-ssc-glass-ionomer-cementation'],
+    referenceIds: ['ref-mcdonald-11e', 'ref-aapd-pediatric-manual'],
+    relatedTaskIds: ['ped-ssc-crown-prep', 'ped-pulpotomy-bioceramic-sim', 'ped-space-maintainers-band-loop'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'ped-pulpotomy-bioceramic-sim',
+    slug: 'pediatric-primary-molar-pulpotomy-with-bioceramic-mta-simulation',
+    categoryId: 'cat-pediatric-dentistry',
+    titleFa: 'پالپوتومی کرونالی مولر شیری و قرارگیری پوشش بایوسرامیک/MTA روی دهانه کانال‌های ریشه',
+    titleEn: 'Primary Molar Pulpotomy Simulation: Chamber Unroofing, Coronal Pulp Removal & Bioceramic Putty Placement',
+    shortDescription:
+      'برداشتن کامل سقف اتاق پالپ بدون صدمه به کف بسیار نازک و محدب فورکیشن مولر شیری، پاکسازی کامل شاخک‌ها و پالپ کرونالی با اکسکاواتور تیز، شبیه‌سازی قرارگیری بتونه بایوسرامیک/MTA روی دهانه‌های ریشه و مهروموم روی آن با گلاس آینومر تقویت‌شده پیش از SSC.',
+    fullIntroduction:
+      'اتاق پالپ دندان‌های شیری نسبت به تاج بزرگ‌تر و شاخک‌های پالپی به‌ویژه شاخک مزیوباکال به سطح بیرونی بسیار نزدیک‌تر است، در حالی که کف اتاق پالپ نازک‌تر بوده و روی جوانه دندان دائمی قرار دارد. پالپوتومی موفق تنها بافت پالپ تاجی را بدون باقی‌گذاشتن تکه‌های پنهان زیر برآمدگی دیواره و بدون سوراخ‌کردن کف فورکیشن برمی‌دارد.',
+    educationalRelevance:
+      'جاگذاشتن لبه‌های سقف پالپ (Pulp Chamber Overhangs) در مولر شیری مانع دید مستقیم به دهانه‌ها و فشردن یکنواخت ماده پالپوتومی (MTA یا بایوسرامیک) شده و باعث تغییر رنگ و شکست درمان می‌شود.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۹۰ دقیقه',
+    modelRequirement: 'دندان مولر اول/دوم شیری تایپودونت دارای محفظه پالپ و پالپ رنگی شبیه‌سازی‌شده با امکان رادیوگرافی پس از کار',
+    toothSpecification: 'مولر دوم شیری پایین (#75 یا #85 / E)',
+    learningObjectives: [
+      'رعایت اصول آناتومیک حفره دسترسی مولر شیری با حفظ ضخامت کافی دیواره‌های جانبی برای نگهداری روکش SSC بعدی',
+      'برداشتن ۱۰۰٪ سقف اتاق پالپ با فرز ایمن سرغیربرنده بدون پرفوراسیون کف بسیار نازک فورکیشن',
+      'خارج‌کردن تمیز پالپ کرونالی با اکسکاواتور قاشقی بزرگ تیز (یا فرز راند کم‌سرعت بدون ورود به داخل دهانه کانال‌ها)',
+      'قرارگیری لایه ۲ تا ۳ میلی‌متری بتونه بایوسرامیک/MTA روی کف اتاق پالپ و مهروموم رویی با گلاس آینومر یا ZOE تقویت‌شده',
+    ],
+    prerequisites: ['ped-morphology-cavity', 'endo-access-molar'],
+    requiredInstruments: ['توربین و فرز راند/سرغیربرنده، اکسکاواتور قاشقی تیز #17/#18، آملگام‌کریر کوچک یا اپلیکاتور بایوسرامیک و پلاگر صاف'],
+    requiredMaterials: ['بتونه بایوسرامیک (یا خمیر MTA آموزشی)، گلاس آینومر یا ZOE، گلوله‌های پنبه مرطوب و خشک، دندان مولر شیری تایپودونت'],
+    instrumentIds: ['inst-spoon-excavator', 'inst-high-low-handpiece', 'inst-endo-spreader-plugger'],
+    materialIds: ['mat-bioceramic-putty-endo', 'mat-glass-ionomer', 'mat-zoe-formocresol-mta', 'mat-typodont-resin-teeth'],
+    preparation: [
+      'بررسی رادیوگرافی اولیه مدل برای تخمین ارتفاع سقف و کف اتاق پالپ و وجود جوانه دندان پرمولر دائمی زیر ریشه‌ها.',
+      'نصب رابردم تک‌دندانی یا آماده‌سازی ایزولاسیون تایپودونت.',
+    ],
+    sections: [
+      {
+        id: 'ped-pulp-sec-1',
+        titleFa: 'چرا کف اتاق پالپ مولر شیری نباید با فرز توربین لمس شود؟',
+        titleEn: 'Furcation Floor Fragility in Primary Molars',
+        content:
+          'فاصله کف اتاق پالپ تا انشعاب ریشه‌های مولر شیری (که محل قرارگیری جوانه دندان پرمولر دائمی در حال تکامل است) بسیار کم و اغلب دارای کانال‌های فرعی کف است؛ لذا پس از افتادن به اتاق پالپ هرگز با فرز توربین کف را عمیق‌تر نکنید و بقایای پالپ رنگی شبیه‌سازی‌شده را فقط با اکسکاواتور قاشقی بردارید.',
+        referenceIds: ['ref-mcdonald-11e', 'ref-aapd-pediatric-manual'],
+      },
+    ],
+    steps: [
+      {
+        id: 'ped-pulp-step-1',
+        order: 1,
+        titleFa: 'برداشتن سقف اتاق پالپ (Deroufing) و بررسی با سوند از زیر شاخک‌ها',
+        titleEn: 'Complete Chamber Deroufing without Floor Trauma',
+        explanation:
+          'در محدوده مرکزی تاج مولر شیری وارد اتاق پالپ شوید و سپس با حرکت کششی رو به بیرون (Upstroke) سقف اتاق پالپ را کامل بردارید تا دیواره حفره به کف اتاق پالپ به طور یکسره باز شود و هیچ سقف معلقی روی شاخک مزیوباکال باقی نماند.',
+        substeps: [
+          'عبوردادن سر خمیده اکسپلورر در امتداد ۴ دیواره از پایین به بالا برای اطمینان از نبود لبه گیر (Overhang).',
+          'نگاه مستقیم به دهانه‌های مزیال و دیستال بدون نیاز به تراش کف.',
+        ],
+        importantNotes: ['تخریب شدید ریدج مارجینال و دیواره‌های تاج در هنگام دسترسی، سبب بی‌ثباتی روکش استیل پایانی خواهد شد.'],
+        qualityChecks: ['سقف به طور کامل برداشته شده و کف فورکیشن کاملاً سالم و بدون گودال فرز است.'],
+        imageIds: ['img-p4-ped-pulpotomy-layering-steps', 'img-p4-ped-pulpotomy-preop-radiograph'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+      {
+        id: 'ped-pulp-step-2',
+        order: 2,
+        titleFa: 'خارج‌کردن پالپ تاجی رنگی با اکسکاواتور قاشقی و کنترل هموستاز شبیه‌سازی‌شده',
+        titleEn: 'Coronal Pulp Amputation with Spoon Excavator',
+        explanation:
+          'با اکسکاواتور قاشقی بزرگ و تیز روی دیواره و تا دهانه‌های کانال، تمام ماده پالپ تاجی رنگی مدل را به صورت یک‌تکه جدا کنید بدون آن‌که وارد عمق کانال ریشه (پالپکتومی) شوید؛ سپس با پلیت پنبه مرطوب کف را تمیز و خشک نمایید.',
+        substeps: [
+          'شستشوی حفره با آب/سالین شبیه‌سازی‌شده و خشک‌کردن ملایم با گلوله پنبه.',
+          'مشاهده سطح تمیز دهانه‌های ریشه‌ای بدون بقایای تیره پالپ تاجی زیر لبه‌ها.',
+        ],
+        importantNotes: ['در شبیه‌سازی، فشار زیاد اکسکاواتور روی کف نازک می‌تواند کف مدل را بشکند؛ فشار به سمت دیواره‌های جانبی اعمال شود.'],
+        qualityChecks: ['هیچ بقایایی از پالپ تاجی بر دیواره‌ها یا زیر لبه‌ها نمانده است.'],
+        imageIds: ['img-p4-ped-pulpotomy-layering-steps'],
+        referenceIds: ['ref-mcdonald-11e', 'ref-aapd-pediatric-manual'],
+      },
+      {
+        id: 'ped-pulp-step-3',
+        order: 3,
+        titleFa: 'قرارگیری لایه بایوسرامیک/MTA روی دهانه کانال‌ها و بیس محافظ گلاس آینومر',
+        titleEn: 'Bioceramic Putty Placement & GI Base Sealing',
+        explanation:
+          'بتونه بایوسرامیک آماده (یا MTA مخلوط‌شده طبق IFU) را با پلاگر و گلوله پنبه مرطوب به ضخامت ۲ تا ۳ میلی‌متر به آرامی روی دهانه‌های ریشه و کف پالپ بدون حباب فشرده کنید؛ سپس روی آن را با بیس گلاس آینومر یا ZOE تقویت‌شده تا سطح اکلوزال پر کرده و در صورت آماده‌بودن برای SSC تراش روکش را انجام دهید.',
+        substeps: [
+          'بررسی رادیوگرافی شبیه‌سازی‌شده یا مقطع کنترلی مدل برای اطمینان از تراکم یکنواخت ماده روی دهانه‌ها.',
+          'تمیزکردن دیواره‌های اکلوزالی از آثار اضافه پانسمان پیش از ترمیم نهایی.',
+        ],
+        importantNotes: ['در استفاده از پودر و مایع MTA سنتی رعایت نسبت دقیق کارخانه برای جلوگیری از شن‌ریزی و تاخیر گیرش الزامی است.'],
+        qualityChecks: ['ماده بایوسرامیک/MTA بدون حباب دهانه‌ها را پوشانده و بیس بالایی مهروموم کامل ایجاد کرده است.'],
+        imageIds: ['img-p4-ped-pulpotomy-bioceramic-placement', 'img-p4-ped-pulpotomy-postop-radiograph', 'img-p4-ped-pulpotomy-layering-steps'],
+        referenceIds: ['ref-aapd-pediatric-manual', 'ref-mcdonald-11e'],
+      },
+    ],
+    clinicalLabNotes: ['بر اساس دستورالعمل AAPD، در پالپوتومی‌های کلینیکی بایوسرامیک‌ها/MTA و فریک‌سولفات یا فرموکرزول بسته به پروتکل بخش و ارزیابی خونریزی پالپ انتخاب می‌شوند؛ این تمرین صرفاً تکنیک مکانیکی مدل را آموزش می‌دهد.'],
+    checkpoints: [
+      {
+        id: 'ped-pulp-cp-1',
+        title: 'حذف ۱۰۰٪ سقف پالپ، سلامت کف فورکیشن و تراکم متوازن بایوسرامیک',
+        description: 'دهانه‌های کانال پاک، کف بدون پرفوراسیون و لایه بایوسرامیک و بیس گلاس آینومر یکنواخت است.',
+        relatedStepIds: ['ped-pulp-step-1', 'ped-pulp-step-2', 'ped-pulp-step-3'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'ped-pulp-mk-1',
+        title: 'تماس فرز توربین با کف نازک پالپ یا جاگذاشتن تکه‌های پالپ تاجی زیر لبه‌های سقف',
+        cause: 'تلاش برای پاک‌کردن سریع با توربین به جای اکسکاواتور و عدم چک‌کردن با اکسپلورر.',
+        whyItMatters: 'باعث سوراخ‌شدن کف فورکیشن به سوی جوانه پرمولر زیرین و عفونت ثانویه می‌شود.',
+        prevention: 'برای پاک‌کردن توده‌ها از اکسکاواتور تیز استفاده کنید و سقف را با حرکت کششی رو به بیرون کامل بردارید.',
+        relatedStepIds: ['ped-pulp-step-1', 'ped-pulp-step-2'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'ped-pulp-ev-1',
+        title: 'سلامت کف اتاق پالپ، برداشت کامل سقف و تراکم لایه‌های بایوسرامیک و بیس',
+        acceptanceThreshold: 'نبود پرفوراسیون در کف، نبود سقف معلق، ضخامت ۲-۳ م‌م بایوسرامیک یکدست و بیس مهروموم‌شده.',
+        rejectionCriteria: 'پرفوراسیون فورکیشن، حباب بزرگ زیر بایوسرامیک، یا دیواره شکسته غیرقابل نگهداری برای SSC.',
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'ped-pulp-del-1',
+        title: 'مولر شیری پالپوتومی‌شده دارای لایه بایوسرامیک و بیس مهروموم (آماده یا همراه SSC)',
+        description: 'تحویل دندان روی مدل تایپودونت همراه با ثبت گام‌های لایه‌گذاری.',
+        requiredCount: 1,
+        criteria: ['سلامت کامل کف فورکیشن', 'حذف کامل سقف و پالپ تاجی', 'لایه منظم بایوسرامیک و بیس'],
+        isMandatory: true,
+        relatedStepIds: ['ped-pulp-step-1', 'ped-pulp-step-2', 'ped-pulp-step-3'],
+      },
+    ],
+    keywords: ['پالپوتومی', 'مولر شیری', 'بایوسرامیک', 'MTA', 'فورکیشن', 'اکسکاواتور قاشقی'],
+    images: ['img-p4-ped-pulpotomy-layering-steps', 'img-p4-ped-pulpotomy-bioceramic-placement', 'img-p4-ped-pulpotomy-postop-radiograph'],
+    referenceIds: ['ref-mcdonald-11e', 'ref-aapd-pediatric-manual'],
+    relatedTaskIds: ['ped-morphology-cavity', 'ped-ssc-crown-prep', 'ped-hall-technique-intro'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'ped-space-maintainers-band-loop',
+    slug: 'pediatric-band-and-loop-space-maintainer-fabrication',
+    categoryId: 'cat-pediatric-dentistry',
+    titleFa: 'ساخت فضانگهدار ثابت بند و لوپ (Band and Loop Space Maintainer): انتخاب بند، خم‌کردن لوپ، لحیم و سمان‌گذاری آزمایشگاهی',
+    titleEn: 'Band & Loop Space Maintainer: Band Adaptation, .036" Wire Loop Bending, Soldering & Finishing',
+    shortDescription:
+      'جای‌گذاری کش سپراتور و انطباق بند استنلس‌استیل روی مولر پایه (دوم شیری یا اول دائمی)، ریختن کست انتقال (Transfer Cast)، خم‌کردن سیم ۰٫۰۳۶ اینچی به شکل لوپ U-شکل بدون فشار به بافت لثه و هم‌سطح با کمر دندان مجاور، تثبیت و پالیش آزمایشگاهی.',
+    fullIntroduction:
+      'از دست رفتن زودرس مولر اول شیری باعث حرکت مزیالی مولر دوم شیری و کاهش طول قوس (Arch Perimeter) و در نتیجه نهفتگی پرمولر زیرین می‌شود. فضانگهدار بند و لوپ رایج‌ترین ابزار حفظ فضای یک‌طرفه است که ساخت دقیق آن مانع فرورفتن سیم در لثه و یا مانع رویش دندان دائمی زیرین می‌گردد.',
+    educationalRelevance:
+      'اگر لوپ بیش‌ازحد باریک خم شود مانع رویش پرمولر زیرین شده، اگر خیلی پهن باشد گونه یا زبان را زخم می‌کند و اگر روی ریدج بچسبد باعث پرولایفرشن مخاطی لثه می‌شود.',
+    difficulty: 'advanced',
+    estimatedDuration: '۱۱۰ دقیقه',
+    modelRequirement: 'تایپودونت مخلوط کودکان با فقدان مولر اول شیری (#74 یا #84)، بند ارتودنسی/پدو پیش‌ساخته، سیم استیل ۰٫۹ م‌م (.036") و کست کار انتقال',
+    toothSpecification: 'بند روی مولر دوم شیری (#75) با حفظ فضای مولر اول شیری (#74) تا دیستال کانین شیری (#73)',
+    learningObjectives: [
+      'انتخاب بند مناسب مولر شیری و نشاندن دقیق آن با Band Pusher و Band Seater (۱ م‌م پایین‌تر از ریدج مارجینال و بدون آویز لثه‌ای)',
+      'گرفتن قالب آلژینات و تثبیت ایمن بند درون قالب برای ریختن کست کاری (Working Cast) در جایگاه دقیق',
+      'خم‌کردن لوپ سیم استنلس‌استیل ۰٫۰۳۶ اینچ (۰٫۹ م‌م) با عرض باکولینگوال کافی برای عبور تاج پرمولر آتی، فاصله ۱ م‌م از لثه و تماس دقیق در نقطه کانتاکت زیرین سطح دیستال کانین شیری',
+      'طراحی اتصال گسترده سیم به یک‌سوم میانی دیواره باکال و لینگوال بند و آماده کردن برای لحیم‌کاری/پالیش بدون زائده تیز',
+    ],
+    prerequisites: ['ped-pulp-space-maintainer', 'ortho-wire-bending-appliances'],
+    requiredInstruments: ['پوشر بند و بایت‌استیک بندسیتر، انبردست خم‌کن سه-فکه (Three-prong) و بردبیک، سیم‌چین سنگین، تری قالب و کست کار گچی'],
+    requiredMaterials: ['بندهای پیش‌ساخته مولر، سیم استیل ۰٫۰۳۶ اینچ (.036" SS)، گچ سنگ، موم چسب، لحیم نقره و فلاکس (یا نمایش تثبیت آزمایشگاهی) و سمان گلاس آینومر'],
+    instrumentIds: ['inst-band-pusher-distal-cutter', 'inst-ortho-pliers', 'inst-rubber-bowl-mixing'],
+    materialIds: ['mat-ortho-ss-wire', 'mat-alginate-impression', 'mat-dental-gypsum', 'mat-glass-ionomer'],
+    preparation: [
+      'چک وجود فضای آزاد بین‌دندانی برای عبور دیواره بند در دیستال مولر دوم شیری.',
+      'اندازه‌گیری عرض تقریبی تاج پرمولر اول آتی روی قوس برای تنظیم عرض بازوهای باکال و لینگوال لوپ.',
+    ],
+    sections: [
+      {
+        id: 'ped-bl-sec-1',
+        titleFa: 'چهار مشخصه استاندارد طراحی لوپ در بند و لوپ',
+        titleEn: 'Four Design Rules for Space Maintainer Loop',
+        content:
+          '۱) عرض باکولینگوال لوپ باید حداقل به اندازه عرض تاج پرمولر رویش‌یافتنی (حدود ۷٫۵ تا ۸٫۵ میلی‌متر) باشد؛ ۲) بازوهای لوپ حدود ۱ میلی‌متر بالاتر از بافت مخاط ریدج بگذرند تا در لثه فرو نروند؛ ۳) بخش قدامی لوپ دقیقاً زیر منطقه کانتاکت روی سطح دیستال کانین بدون سر خوردن به لثه قرار گیرد (گاهی دارای توقف اکلوزالی کوچک یا گسترش مناسب)؛ ۴) بازوها با تمام طول تماس جانبی روی یک‌سوم میانی بند لحیم شوند.',
+        referenceIds: ['ref-mcdonald-11e', 'ref-proffit-6e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'ped-bl-step-1',
+        order: 1,
+        titleFa: 'انتخاب و انطباق بند روی مولر شیری، قالب‌گیری انتقال و ریختن کست کار',
+        titleEn: 'Band Fitting, Transfer Impression & Working Cast Pouring',
+        explanation:
+          'کوچک‌ترین بندی را که به نرمی با پوشر بند و بایت‌استیک می‌نشیند بر مولر دوم شیری تطبیق دهید (لبه اکلوزال ۱ م‌م زیر سطح ریدج مارجینال)؛ سپس با آلژینات قالب بگیرید، بند را از دندان خارج و با دقت کامل درون جایگاه بند در قالب بنشانید و با پین/موم چسب تثبیت و کست گچی را بریزید.',
+        substeps: [
+          'بررسی عدم لغزش بند هنگام ریختن گچ با ویبره ملایم.',
+          'اطمینان از خشک و تمیزبودن بند روی کست پس از جداشدن قالب.',
+        ],
+        importantNotes: ['کج‌نشاندن بند داخل قالب پیش از گچ‌ریزی باعث می‌شود لوپ نهایی در دهان/فانتوم اصلاً بر دندان پایه ننشیند.'],
+        qualityChecks: ['بند روی کست دقیقاً هم‌موقعیت مدل تایپودونت است و کست عاری از حباب در ناحیه ریدج است.'],
+        imageIds: ['img-p4-ped-space-maintainers-types', 'img-ped-ssc-space-svg'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+      {
+        id: 'ped-bl-step-2',
+        order: 2,
+        titleFa: 'خم‌کردن لوپ .036" با فاصله ۱ م‌م از لثه و نشستن دقیق روی دیستال کانین',
+        titleEn: '0.036" Wire Loop Bending with Ridge Clearance & Canine Contact',
+        explanation:
+          'سیم استیل ۰٫۹ میلی‌متری را ابتدا در قوس قدامی U-شکل متناسب با سطح دیستال کانین شیری خم کنید به طوری که دقیقاً زیر نقطه تماس کانین بنشیند (نه روی شیب لثه‌ای که زیر لثه بلغزد)؛ سپس دو بازو را به طرف عقب به موازات ریدج با ۱ م‌م فاصله از گچ هدایت و با انطباق کامل به دیواره باکال و لینگوال بند برسانید.',
+        substeps: [
+          'بررسی پهنای کافی بین دو بازوی لوپ جهت امکان رویش آینده پرمولر.',
+          'اجتناب از ایجاد زاویه‌های تیز در پیچ سیم یا خراشیدن روی کست گچی.',
+        ],
+        importantNotes: ['اگر بخش قدامی لوپ نوک‌تیز باشد یا روی شیب لثه‌ای کانین بنشیند، پس از سمان‌گذاری به سمت آپیکال لغزیده و وارد لثه می‌شود.'],
+        qualityChecks: ['لوپ در قدام دقیقاً بر کانین مماس، پهنای داخلی ≥ ۸ م‌م، فاصله از ریدج ۱ م‌م و تماس کامل روی بند برقرار است.'],
+        imageIds: ['img-p4-ped-space-maintainers-types'],
+        referenceIds: ['ref-mcdonald-11e', 'ref-proffit-6e'],
+      },
+      {
+        id: 'ped-bl-step-3',
+        order: 3,
+        titleFa: 'تثبیت و لحیم‌کاری/اتصال آزمایشگاهی روی بند، پالیش و بررسی نشست روی تایپودونت',
+        titleEn: 'Solder Joint Alignment, Finishing & Final Typodont Try-in',
+        explanation:
+          'اتصال بازوها به میانه دیواره باکال و لینگوال بند را با پتی یا موم چسب محافظ حرارتی تثبیت کرده و مراحل لحیم نقره و فلاکس (یا تثبیت آزمایشگاهی طبق امکانات بخش) را تکمیل، سپس اتصال‌ها را بدون پله یا تیزی با لاستیک پالیش فلز براق کرده و فضانگهدار را روی تایپودونت امتحان کنید.',
+        substeps: [
+          'شستشوی باقی‌مانده فلاکس و پالیش کامل بدون نازک‌کردن سیم.',
+          'تایید عدم تداخل اکلوژن در مدل مقابل پیش از سمان‌گذاری موقت آزمایشگاهی.',
+        ],
+        importantNotes: ['در شبیه‌سازی کار با تورچ لحیم‌کاری، حرارت‌دادن مستقیم طولانی باعث بازپخت (Annealing) و نرم‌شدن سیم می‌شود؛ شعله را کنترل‌شده به بند بدهید نه مستقیم به نوک سیم.'],
+        qualityChecks: ['بند و لوپ به نرمی روی مولر می‌نشیند، به کانین تکیه دارد و در حرکات فک تداخلی ایجاد نمی‌کند.'],
+        imageIds: ['img-p4-ped-space-maintainers-types', 'img-ped-ssc-space-svg'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    clinicalLabNotes: ['برنامه پیگیری بالینی فضانگهدارهای ثابت کودکان شامل کنترل دوره‌ای سلامت بند، تمیزی سمان و چک رادیوگرافیک رویش دندان جانشین زیرین است.'],
+    checkpoints: [
+      {
+        id: 'ped-bl-cp-1',
+        title: 'تطابق دقیق لوپ روی دیستال کانین، عرض کافی رویش و فاصله ۱ میلی‌متری از ریدج',
+        description: 'فضانگهدار روی تایپودونت نشسته، پهنای کافی برای پرمولر داشته و به بافت نرم فشار نمی‌آورد.',
+        relatedStepIds: ['ped-bl-step-1', 'ped-bl-step-2', 'ped-bl-step-3'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'ped-bl-mk-1',
+        title: 'خم‌کردن لوپ تنگ (کمتر از عرض پرمولر) یا چسباندن بازوی سیم روی سطح گچ ریدج',
+        cause: 'گرفتن کست بدون اندازه‌گیری عرض دندان جانشین و نخم‌کردن پله عمودی لوپ.',
+        whyItMatters: 'باعث گیرکردن پرمولر زیر سیم هنگام رویش یا فرورفتن سیم درون لثه کودک می‌شود.',
+        prevention: 'روی گچ با مداد یک لایه موم ۱ م‌م رلیف یا خط‌کشی فاصله ۱ م‌م بگذارید و پهنای ۸ میلی‌متری را اندازه بزنید.',
+        relatedStepIds: ['ped-bl-step-2'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'ped-bl-ev-1',
+        title: 'دقت انتقال بند، هندسه لوپ ۰٫۰۳۶ و پالیش و نشست روی مدل',
+        acceptanceThreshold: 'فاصله ۱ م‌م از لثه، پهنای مناسب، تکیه دقیق روی دیستال کانین و نشست بدون لقی بند.',
+        rejectionCriteria: 'فشار سیم بر لثه، لوپ تنگ، اتصال شل یا تیزی در ناحیه بند.',
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'ped-bl-del-1',
+        title: 'فضانگهدار بند و لوپ ساخته‌شده و پالیش‌شده مستقر بر تایپودونت کودکان',
+        description: 'تحویل کست کاری و تایپودونت دارای بند و لوپ نشسته برای ارزیابی نهایی.',
+        requiredCount: 1,
+        criteria: ['پهنای صحیح لوپ', 'فاصله ۱ م‌م از ریدج', 'نقطه تماس تمیز روی کانین و پالیش صاف'],
+        isMandatory: true,
+        relatedStepIds: ['ped-bl-step-1', 'ped-bl-step-2', 'ped-bl-step-3'],
+      },
+    ],
+    keywords: ['فضانگهدار', 'بند و لوپ', 'Band and Loop', 'دندان شیری', 'سیم ۰٫۰۳۶', 'کست انتقال'],
+    images: ['img-p4-ped-space-maintainers-types', 'img-ped-ssc-space-svg'],
+    referenceIds: ['ref-mcdonald-11e', 'ref-proffit-6e'],
+    relatedTaskIds: ['ped-pulp-space-maintainer', 'ortho-wire-bending-appliances', 'ortho-hawley-appliance-design'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'ped-strip-crown-anterior',
+    slug: 'pediatric-celluloid-strip-crown-anterior-composite-restoration',
+    categoryId: 'cat-pediatric-dentistry',
+    titleFa: 'بازسازی تاج انسیزور شیری با روکش سلولوئیدی شفاف (Celluloid Strip Crown) و کامپوزیت رزین',
+    titleEn: 'Anterior Primary Incisor Restoration Using Celluloid Strip Crown & Resin Composite',
+    shortDescription:
+      'تراش محافظه‌کارانه انسیزور شیری بالا برای گیر مکانیکی، انتخاب و کوتاه‌کردن دقیق قالب شفاف سلولوئیدی (Strip Crown Form)، ایجاد سوراخ تخلیه هوا در گوشه انسیزالی، پرکردن با کامپوزیت نچسب بدون حباب، پلیمریزاسیون دوجهته و جداکردن تمیز قالب شفاف.',
+    fullIntroduction:
+      'پوسیدگی‌های شدید اوایل کودکی (ECC) اغلب چهار انسیزور شیری بالا را در چندین سطح درگیر می‌کند. ماتریکس سلولوئیدی شفاف (Strip Crown) ضمن فراهم کردن نمای زیبایی کامل، پوشش ۳۶۰ درجه سریع را با کامپوزیت رزین ممکن می‌سازد، به شرط آن‌که حباب در لبه انسیزالی محبوس نشود و اورهنگ لثه‌ای ایجاد نگردد.',
+    educationalRelevance:
+      'جاانداختن سوراخ کوچک خروج هوا (Vent Hole) در لبه اینسیزالی ماتریکس سلولوئیدی و یا فراموش‌کردن پاک‌کردن اضافات کامپوزیت قبل از تابش نور، باعث حباب بزرگ انسیزالی یا چسبیدن صخره‌مانند کامپوزیت به لثه اطراف می‌شود.',
+    difficulty: 'intermediate',
+    estimatedDuration: '۷۵ دقیقه',
+    modelRequirement: 'تایپودونت دندان‌های شیری بالا دارای انسیزور سانترال شیری (#51 یا #61) آماده تراش و کیت فرم‌های سلولوئیدی شفاف',
+    toothSpecification: 'سانترال شیری بالا (#51 یا #61 / E یا F)',
+    learningObjectives: [
+      'کاهش ۱ تا ۱٫۵ میلی‌متری انسیزال، بازکردن ملایم پروگزیمال با لبه‌های همگرا و پخ چمفر ملایم در طوق لثه‌ای',
+      'انتخاب قالب سلولوئیدی هم‌عرض مزیودیستال، کوتاه‌کردن لبه لثه‌ای تا ۱ م‌م زیر لثه مدل و سوراخ‌کردن گوشه انسیزال-پالاتال با سوند برای خروج هوا',
+      'پاس‌دادن اسید اچ/باندینگ یونیورسال، پرکردن قالب از کامپوزیت بدون حباب و نشاندن موازی قوس دندانی',
+      'برداشتن اضافات کامپوزیت سرریز در طوق پیش از پلیمریزاسیون و جداکردن قالب شفاف پس از نوردهی کامل لبیال و پالاتال',
+    ],
+    prerequisites: ['ped-morphology-cavity', 'op-class-iii-iv-anterior'],
+    requiredInstruments: ['توربین و فرز الماسی فلیم/سوزنی نازک، قیچی ظریف منحنی (Crown & Collar Scissors)، سوند تیز، ابزار کامپوزیت و لایت‌کیور LED'],
+    requiredMaterials: ['فرم‌های روکش سلولوئیدی انسیزور شیری، کامپوزیت رزین دندانی، اسید اچ ۳۷٪، باندینگ و نوار پرداخت'],
+    instrumentIds: ['inst-crown-prep-burs', 'inst-light-curing-unit', 'inst-dycal-composite-instruments', 'inst-explorer'],
+    materialIds: ['mat-resin-composite', 'mat-universal-bonding', 'mat-finishing-polishing-discs', 'mat-typodont-resin-teeth'],
+    preparation: [
+      'چک طول و عرض انسیزور شیری هم‌قرینه در سمت مقابل پیش از تراش برای انتخاب سایز ماتریکس.',
+      'آغشته‌کردن سطح داخلی فرم سلولوئیدی یا تمیزی کامل با الکل پیش از پرکردن با کامپوزیت.',
+    ],
+    sections: [
+      {
+        id: 'ped-strip-sec-1',
+        titleFa: 'منطق سوراخ تخلیه (Vent Hole) و پاکسازی پیش از کیور',
+        titleEn: 'Incisal Vent Hole & Pre-Cure Flash Removal Rationale',
+        content:
+          'وقتی قالب پر از کامپوزیت روی دندان فشار داده می‌شود، هوای داخل قالب باید از جایی خارج شود وگرنه زیر لبه انسیزالی حبس می‌شود؛ با زدن یک سوراخ کوچک با سر سوند در زاویه اینسیزومزیال یا اینسیزودیستال قالب، هوا و اضافه خمیر به آسانی بیرون می‌آید. سپس پاک‌کردن اضافات خیس لبه لثه با سوند قبل از کیور، ۳۰ دقیقه تراش پس‌ازپخت را حذف می‌کند.',
+        referenceIds: ['ref-mcdonald-11e', 'ref-aapd-pediatric-manual'],
+      },
+    ],
+    steps: [
+      {
+        id: 'ped-strip-step-1',
+        order: 1,
+        titleFa: 'تراش محافظه‌کارانه ۳۶۰ درجه و کوتاه‌کردن فرم سلولوئیدی با سوراخ تهویه',
+        titleEn: 'Conservative Crown Prep, Collar Trimming & Vent Hole Creation',
+        explanation:
+          'لبه انسیزال را ۱ م‌م کوتاه، کانتاکت‌های مزیال و دیستال را به موازات هم با چمفر سبک باز و سطح لبیال/پالاتال را ۰٫۵ م‌م تراش دهید؛ قالب شفاف هم‌عرض دندان مجاور را بریده تا لبه دندان را تمیز بپوشاند و یک سوراخ کوچک با سوند روی زاویه انسیزال-پالاتال بزنید.',
+        substeps: [
+          'تست خشک نشستن قالب بدون خم‌شدگی روی دندان تراش‌خورده و بررسی هم‌محوری با سانترال مجاور.',
+          'ایجاد یک شیار یا لبه کوچک سرویکالی در صورت نیاز به گیر مکانیکی بیشتر.',
+        ],
+        importantNotes: ['در دندان‌های شیری قدامی تاج کوتاه است؛ از کوتاه‌کردن بیش‌ازحد طول تاج حین کاهش انسیزالی بپرهیزید.'],
+        qualityChecks: ['فرم سلولوئیدی متقارن و هم‌طول با دندان مجاور روی تراش می‌نشیند و سوراخ تهویه باز است.'],
+        imageIds: ['img-ped-primary-chart-svg', 'img-op-composite-layering-svg'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+      {
+        id: 'ped-strip-step-2',
+        order: 2,
+        titleFa: 'باندینگ، پرکردن قالب بدون حباب، جای‌گذاری و پاکسازی حاشیه پیش از نوردهی',
+        titleEn: 'Bonding, Bubble-Free Loading, Seating & Flash Cleanup',
+        explanation:
+          'سطح تراش را اچ، شستشو و باندینگ را اعمال و کیور نمایید؛ قالب شفاف را تا دو-سوم با کامپوزیت پر کرده و روی دندان بنشانید تا اضافه خمیر از طوق و سوراخ تهویه بیرون بیاید؛ سپس بلافاصله تمام اضافه خمیر لثه‌ای را با نوک سوند قبل از زدن نور پاک کنید.',
+        substeps: [
+          'فشردن کامپوزیت داخل فرم با ابزار پلاستیکی از لبه طوق به سمت انسیزال تا حفره هوا نماند.',
+          'حفظ هم‌محوری دقیق خط وسط و شیب لبیال در هنگام فشار ملایم.',
+        ],
+        importantNotes: ['پاک‌نکردن اضافات خمیر در مرز لثه قبل از نوردهی، باعث گیرکردن مارجین سفت داخل شیار لثه و خونریزی شدید لثه در محیط بالینی می‌شود.'],
+        qualityChecks: ['اضافات سرویکال پیش از نور پاک شده، موقعیت تاج متقارن و هیچ حبابی زیر پوسته شفاف دیده نمی‌شود.'],
+        imageIds: ['img-op-composite-layering-svg', 'img-p4-op-composite-light-curing'],
+        referenceIds: ['ref-aapd-pediatric-manual'],
+      },
+      {
+        id: 'ped-strip-step-3',
+        order: 3,
+        titleFa: 'پلیمریزاسیون لبیال و پالاتال، کندن پوسته سلولوئیدی و پالیش حاشیه طوقی',
+        titleEn: 'Dual-Surface Curing, Strip Form Peeling & Cervical Polishing',
+        explanation:
+          'نوردهی کامل را هم از سمت لبیال و هم پالاتال با دستگاه لایت‌کیور مطابق زمان سازنده انجام دهید؛ سپس با نوک سوند یا تیغ بسیار کوچک از سمت پالاتال، پوسته پلاستیکی را شکافته و از روی کامپوزیت بکنید، مارجین سرویکال را با دیسک نرم چک و اکلوژن و کانتاکت را کنترل کنید.',
+        substeps: [
+          'صاف‌کردن نقطه خروج سوراخ تهویه در زاویه انسیزالی با دیسک نازک.',
+          'بررسی عبور روان نخ دندان در مزیال و دیستال.',
+        ],
+        importantNotes: ['سطح کامپوزیت زیر فرم سلولوئیدی ذاتاً فوق‌العاده براق و صیقلی است؛ تا حد امکان لبیال صاف را با فرز خشن خط نیندازید و فقط لبه طوقی را پرداخت کنید.'],
+        qualityChecks: ['سطح لبیال آینه‌ای بدون حباب، کانتور متقارن با دندان هم‌نام و لبه طوقی عاری از اورهنگ است.'],
+        imageIds: ['img-p4-op-composite-light-curing'],
+        referenceIds: ['ref-mcdonald-11e', 'ref-aapd-pediatric-manual'],
+      },
+    ],
+    clinicalLabNotes: ['بر روی کودکان واقعی کنترل رطوبت و خونریزی لثه با حلقه نخ یا باندینگ مناسب پیش‌شرط کلیدی موفقیت Strip Crown است.'],
+    checkpoints: [
+      {
+        id: 'ped-strip-cp-1',
+        title: 'نبود حباب در زاویه انسیزال، قرینه‌بودن تاج و تمیزی کامل طوق لثه',
+        description: 'روکش سلولوئیدی با سوراخ تهویه نشسته، اضافات قبل از نور پاک شده و سطح براق تحویل شده است.',
+        relatedStepIds: ['ped-strip-step-1', 'ped-strip-step-2', 'ped-strip-step-3'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'ped-strip-mk-1',
+        title: 'فراموش‌کردن سوراخ تهویه یا نوردهی پیش از تمیزکردن اضافه خمیر در شیار لثه',
+        cause: 'شتاب‌زدگی هنگام نشستن قالب پر از کامپوزیت.',
+        whyItMatters: 'باعث ایجاد حباب بزرگ در لبه برنده و یا برجا ماندن طوق ضخیم کامپوزیتی چسبنده در زیر لثه می‌شود.',
+        prevention: 'حتماً قبل از پرکردن قالب، سوراخ تهویه بزنید و پیش از روشن‌کردن لایت‌کیور اضافه خمیر لثه‌ای را با سوند بردارید.',
+        relatedStepIds: ['ped-strip-step-1', 'ped-strip-step-2'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'ped-strip-ev-1',
+        title: 'زیبایی و تقارن تاج، نبود حباب و پیوستگی ۳۶۰ درجه طوق',
+        acceptanceThreshold: 'جلای بدون خراش لبیال، نداشتن حباب، هم‌طولی با سانترال مجاور و نبود اورهنگ لثه‌ای.',
+        rejectionCriteria: 'حباب بزرگ در لبه انسیزال، کجی محور طولی تاج، یا اورهنگ ضخیم در طوق لثه.',
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'ped-strip-del-1',
+        title: 'انسیزور شیری بازسازی‌شده نهایی با استریپ‌کراون روی تایپودونت کودکان',
+        description: 'تحویل تایپودونت همراه با پوسته سلولوئیدی جداشده و کنترل نخ دندان.',
+        requiredCount: 1,
+        criteria: ['تقارن عرض و طول', 'نبود حباب هوا', 'تمیزی خط طوق و کانتاکت'],
+        isMandatory: true,
+        relatedStepIds: ['ped-strip-step-1', 'ped-strip-step-2', 'ped-strip-3'].map((s, i) => `ped-strip-step-${i + 1}`),
+      },
+    ],
+    keywords: ['استریپ کراون', 'Strip Crown', 'انسیزور شیری', 'سلولوئیدی', 'سوراخ تهویه', 'کامپوزیت'],
+    images: ['img-ped-primary-chart-svg', 'img-p4-op-composite-light-curing'],
+    referenceIds: ['ref-mcdonald-11e', 'ref-aapd-pediatric-manual'],
+    relatedTaskIds: ['ped-morphology-cavity', 'op-class-iii-iv-anterior', 'mat-composites-cements'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+  {
+    id: 'ped-pit-fissure-sealant',
+    slug: 'pediatric-pit-and-fissure-sealant-application-protocol',
+    categoryId: 'cat-pediatric-dentistry',
+    titleFa: 'اجرای استاندارد فیشور سیلانت (Pit & Fissure Sealant) روی مولر دائمی اول تازه رویش‌یافته در مدل',
+    titleEn: 'Pit & Fissure Sealant Protocol: Cleaning, Acid Etching, Bubble-Free Flow & Occlusion Check',
+    shortDescription:
+      'تمیزکردن کامل شیارهای عمیق اکلوزال با برس پروپی بدون فلوراید یا پودر پومایس، ایزولاسیون سفت با رابردم، اسید اچینگ کامل شیارها به رنگ سفید گچی مات، هدایت دقیق سیلانت رزینی درون چاله‌ها و شیارها با جلوگیری از حباب هوا و چک ارتفاع اکلوژن پس از کیور.',
+    fullIntroduction:
+      'بیش از ۸۰٪ پوسیدگی‌های کودکان و نوجوانان در شیارهای عمیق و چاله‌های اکلوزال (Pits & Fissures) مولرهای دائمی رخ می‌دهد، جایی که پرزهای مسواک به عمق آن نمی‌رسند. سیلانت یک سد میکرو-مکانیکی بی‌نقص ایجاد می‌کند به شرط آن‌که آلودگی رطوبتی حین اچینگ رخ ندهد و سطح پس از اچ کاملاً ظاهر گچی مات داشته باشد.',
+    educationalRelevance:
+      'استفاده از خمیر پروفی حاوی روغن/گلیسرین یا فلوراید قبل از اسید اچینگ یا پرکردن بیش‌ازحد شیارها (Overfilling) که برآمدگی اکلوزالی می‌سازد و هم‌زمان لایه سیلانت را از جای خود می‌کند، مهم‌ترین علل شکست زودرس سیلانت در آموزش دانشجویان است.',
+    difficulty: 'introductory',
+    estimatedDuration: '۶۰ دقیقه',
+    modelRequirement: 'تایپودونت مخلوط یا مولر دائمی اول (#16/#36) دارای شیارهای عمیق و کلمپ رابردم',
+    toothSpecification: 'مولر دائمی اول پایین (#36 یا #46) با شیارهای سالم و عمیق',
+    learningObjectives: [
+      'تمیزکردن مکانیکی شیارها با برس فنجانی و دوغاب ساده پومایس (یا آب و هوا) بدون خمیرهای چرب یا حاوی فلوراید',
+      'نصب صحیح رابردم یا کنترل دقیق ایزولاسیون رطوبت برای جلوگیری از آلودگی پروتئینی بزاق مصنوعی بر مینای اچ‌شده',
+      'اجرای اسید فسفریک ۳۷٪ برای ۲۰-۳۰ ثانیه تا مشاهده ظاهر سفید گچی مات (Frosty White) در کل طول شیارها و فرورفتگی باکال',
+      'قرارگیری سیلانت با نوک اپلیکاتور/سوند درون مرکز شیار بدون حبس حباب و پرهیز از پوشاندن شیب بالای کاسپ‌ها، سپس کیور و چک اکلوژن',
+    ],
+    prerequisites: ['op-instruments-isolation', 'ped-morphology-cavity'],
+    requiredInstruments: ['آنگل کم‌سرعت با برس پروپی/پوینت نایلونی، سوند ظریف، سرنگ اسید اچ، اپلیکاتور سیلانت و دستگاه لایت‌کیور'],
+    requiredMaterials: ['رزین فیشور سیلانت سفید یا شفاف، ژل اسید فسفریک ۳۷٪، پودر پومایس بدون فلوراید، کاغذ آرتیکولیشن، کیت رابردم'],
+    instrumentIds: ['inst-rubber-dam-kit', 'inst-light-curing-unit', 'inst-explorer', 'inst-high-low-handpiece'],
+    materialIds: ['mat-pit-fissure-sealant', 'mat-etch-adhesive', 'mat-typodont-resin-teeth'],
+    preparation: [
+      'ایزولاسیون کامل مولر هدف با رابردم یا رول پنبه تثبیت‌شده در مدل.',
+      'تایید عدم وجود پوسیدگی عاجی مخفی (Cavitated Lesion) در بررسی بصری و لمسی شیار.',
+    ],
+    sections: [
+      {
+        id: 'ped-seal-sec-1',
+        titleFa: 'حساسیت رطوبتی پس از اچ و خطای Overfilling',
+        titleEn: 'Post-Etch Moisture Sensitivity & Overfilling Avoidance',
+        content:
+          'حتی تماس لحظه‌ای رطوبت یا بزاق روی مینای اچ‌شده منفذهای میکروسکوپی ایجادشده توسط اسید را پر از گلیکوپروتئین کرده و پیوند سیلانت را فوری از بین می‌برد (در صورت تماس باید دوباره ۵ تا ۱۰ ثانیه ری‌اچ کرد). سیلانت باید محدود به چاهک‌ها و شیارها باشد نه پوشاندن تمام شیب‌های کاسپ.',
+        referenceIds: ['ref-aapd-pediatric-manual', 'ref-mcdonald-11e'],
+      },
+    ],
+    steps: [
+      {
+        id: 'ped-seal-step-1',
+        order: 1,
+        titleFa: 'پاکسازی شیارها با پومایس بدون فلوراید، شستشو و ایزولاسیون خشک',
+        titleEn: 'Pumice Fissure Cleaning & Strict Isolation',
+        explanation:
+          'با برس پروپی و مخلوط ساده پودر پومایس و آب سطح شیارهای اکلوزال را تمیز کرده، سپس با اسپری آب فراوان کل ذرات پودر را از عمق شیار بشویید، با سوند چک کنید دانه‌ای گیر نکرده باشد و پس از خشک‌کردن با هوا، رابردم را مستقر نمایید.',
+        substeps: [
+          'بررسی تمیزبودن هوای پوآر یونیت (عدم خروج قطره آب یا روغن کمپرسور روی سطح).',
+          'شامل‌کردن شیار باکال مولر پایین در صورت عمیق‌بودن.',
+        ],
+        importantNotes: ['خمیر پروفی تجاری رایج اغلب حاوی گلیسیرین و فلوراید است که مانع اچینگ یکنواخت مینا می‌شود؛ از دوغاب ساده پومایس و آب استفاده کنید.'],
+        qualityChecks: ['شیارها کاملاً پاک از ذرات پومایس و دندان با رابردم عایق‌بندی شده است.'],
+        imageIds: ['img-op-rubber-dam', 'img-op-selective-etch-svg'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+      {
+        id: 'ped-seal-step-2',
+        order: 2,
+        titleFa: 'اسید اچینگ شیارها، شستشوی کامل و تایید نمای سفید گچی مات (Frosty White)',
+        titleEn: 'Acid Etching & Frosty White Enamel Verification',
+        explanation:
+          'ژل اسید فسفریک ۳۷٪ را روی تمام شیارهای هدف و ۲ م‌م دیواره اطراف قرار دهید و با حرکت آرام نوک برس/سوند از حبس هوا درون چاله‌ها جلوگیری کنید؛ بعد از ۲۰ ثانیه با اسپری آب به مدت ۱۰ تا ۱۵ ثانیه کاملاً بشویید و با جریان هوای خشک تا مشاهده نمای سفید گچی مات خشک کنید.',
+        substeps: [
+          'در صورت شفاف‌ماندن بخشی از شیار پس از خشک‌شدن، تکرار کوتاه اچینگ در آن نقطه.',
+          'اجتناب از دست‌زدن به سطح اچ‌شده با پنبه یا دستکش.',
+        ],
+        importantNotes: ['بر روی مدل‌های رزینی تایپودونت، از دندان‌های مخصوص سیلانت یا مینای مدل طبق راهنمای آزمایشگاه استفاده می‌شود و زمان شستشو و خشک‌کردن دقیق رعایت می‌گردد.'],
+        qualityChecks: ['ظاهر گچی مات و یکنواخت در امتداد تمام شیارهای اصلی و فرعی مشاهده می‌شود.'],
+        imageIds: ['img-op-selective-etch-svg'],
+        referenceIds: ['ref-aapd-pediatric-manual'],
+      },
+      {
+        id: 'ped-seal-step-3',
+        order: 3,
+        titleFa: 'پخش جریان سیلانت بدون حباب با نوک سوند، پلیمریزاسیون و کنترل با کاغذ آرتیکولیشن',
+        titleEn: 'Bubble-Free Sealant Placement, Curing & Occlusion Check',
+        explanation:
+          'مقدار کمی سیلانت را از یک سر شیار بچکانید و با نوک سوند با حرکت بسیار آرام آن را داخل کل شبکه شیارها جاری کنید تا هوا از مسیر روبه‌رو فرار کند (به اندازه کافی که فقط شیار را پر کند نه کاسپ‌ها را)؛ ۲۰ ثانیه صبر برای نفوذ به تگ‌ها بدهید، طبق زمان IFU نوردهی کنید، لایه رویی چسبنده را پاک، با سوند تست گیر کنید و با کاغذ آرتیکولیشن بلندی اکلوژن را چک نمایید.',
+        substeps: [
+          'کشیدن سر سوند روی تمام لبه‌های سیلانت: نباید پله یا جای خالی قابل گیرکردن یا کنده‌شدن وجود داشته باشد.',
+          'کاهش نقاط احتمالی بلند اکلوزالی با فرز پرداخت فینیشینگ بسیار نرم.',
+        ],
+        importantNotes: ['تست گیرکشیدن با سوند پس از کیور نشان می‌دهد که آیا حباب زیرسطحی مانده یا لبه سیلانت از دندان کنده می‌شود.'],
+        qualityChecks: ['سطح شیارها به نرمی پر شده، عاری از حباب و پله، و اکلوژن بدون تماس بلند تنظیم شده است.'],
+        imageIds: ['img-p4-op-composite-light-curing'],
+        referenceIds: ['ref-aapd-pediatric-manual', 'ref-mcdonald-11e'],
+      },
+    ],
+    clinicalLabNotes: ['بر اساس گایدلاین بالینی AAPD، فیشور سیلانت یک مداخله اصلی پیشگیری برای سطوح اکلوزال مستعد و پوسیدگی‌های اولیه غیرحفره‌ای مینا است.'],
+    checkpoints: [
+      {
+        id: 'ped-seal-cp-1',
+        title: 'نمای گچی مات، عدم حبس حباب در شیارها و نبود تداخل اکلوزالی',
+        description: 'سیلانت بدون پله و حباب تمامی شیارهای عمیق را پوشانده و در آزمون سوند کاملاً پایدار است.',
+        relatedStepIds: ['ped-seal-step-1', 'ped-seal-step-2', 'ped-seal-step-3'],
+        referenceIds: ['ref-aapd-pediatric-manual'],
+      },
+    ],
+    commonMistakes: [
+      {
+        id: 'ped-seal-mk-1',
+        title: 'آلودگی رطوبت حین اچینگ، ریختن حجم اضافی (Overfill) یا حباب هوا در گودی مرکزی',
+        cause: 'ریختن سیلانت یک‌جا وسط فوسا بدون هدایت جریان با سوند یا عجله پیش از تایید خشکی مینا.',
+        whyItMatters: 'موجب افتادن فوری سیلانت ظرف چند هفته یا ایجاد پله بلند اکلوزالی می‌شود.',
+        prevention: 'سیلانت را از یک لبه بریزید و با نوک سوند آرام در طول شیار بکشید و حجم آن را زیر سطح کاسپ‌ها نگه دارید.',
+        relatedStepIds: ['ped-seal-step-2', 'ped-seal-step-3'],
+        referenceIds: ['ref-mcdonald-11e'],
+      },
+    ],
+    evaluationCriteria: [
+      {
+        id: 'ped-seal-ev-1',
+        title: 'دقت پرکردن شیار، عدم حباب، نگهداری در تست سوند و سلامت اکلوژن',
+        acceptanceThreshold: 'پوشش کامل شیارهای هدف بدون Overfill روی شیب کاسپ، عاری از حباب و مقاومت کامل در تست سوند.',
+        rejectionCriteria: 'کنده شدن لبه سیلانت با سوند، حباب قابل مشاهده، یا بلندی اکلوزالی روی کاسپ.',
+        referenceIds: ['ref-aapd-pediatric-manual'],
+      },
+    ],
+    deliverables: [
+      {
+        id: 'ped-seal-del-1',
+        title: 'مولر دائمی اول فیشورسیلانت‌شده همراه با تایید عدم حباب و نبود پله',
+        description: 'تحویل مدل تایپودونت جهت تست سوند و کاغذ آرتیکولیشن توسط استاد.',
+        requiredCount: 1,
+        criteria: ['پرکردن تمیز کل شیارهای اصلی و فرعی', 'نبود حباب', 'اکلوژن بدون تداخل'],
+        isMandatory: true,
+        relatedStepIds: ['ped-seal-step-1', 'ped-seal-step-2', 'ped-seal-step-3'],
+      },
+    ],
+    keywords: ['فیشور سیلانت', 'Sealant', 'اسید اچ', 'نمای گچی', 'رابردم', 'چاله و شیار'],
+    images: ['img-op-selective-etch-svg', 'img-p4-op-composite-light-curing', 'img-op-rubber-dam'],
+    referenceIds: ['ref-aapd-pediatric-manual', 'ref-mcdonald-11e'],
+    relatedTaskIds: ['ped-morphology-cavity', 'op-instruments-isolation', 'mat-composites-cements'],
+    contentStatus: 'needs-review',
+    verificationStatus: 'source-verified',
+    imageStatus: 'image-integrated',
+    academicReviewStatus: 'academic-review-pending',
+    lastReviewed: null,
+  },
+];

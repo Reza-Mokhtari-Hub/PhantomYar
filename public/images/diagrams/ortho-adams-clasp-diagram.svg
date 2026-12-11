@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Adams Clasp Anatomy & Removable Orthodontic Wire Bending Components">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; rx: 14; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.5; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="44" text-anchor="end" class="h1">اجزای کلسپ آدامز و کمان لبی در ارتودنسی متحرک</text>
+  <text x="922" y="65" text-anchor="end" class="sub">Adams Clasp Anatomy & Removable Orthodontic Wire Bending Components</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+      <rect class="panel" x="28" y="96" width="904" height="420"/>
+      <rect x="210" y="185" width="240" height="210" rx="38" class="enamel"/>
+      <path d="M 225 250 L 225 215 L 255 215 L 255 248 L 395 248 L 395 215 L 425 215 L 425 250" fill="none" stroke="#0F2544" stroke-width="5"/>
+      <path d="M 255 248 L 255 360 L 210 420 M 395 248 L 395 360 L 440 420" fill="none" stroke="#0D9488" stroke-width="4.5"/>
+      <text x="325" y="285" text-anchor="middle" class="lbl">مولر یا پرمولر پایه (Anchor Tooth)</text>
+      <text x="325" y="228" text-anchor="middle" class="lbl-sm">پل اصلی (Bridge)</text>
+      <text x="155" y="215" text-anchor="middle" class="lbl-sm">Arrowhead (مزیوباکال)</text>
+      <text x="495" y="215" text-anchor="middle" class="lbl-sm">Arrowhead (دیستوباکال)</text>
+      <text x="325" y="438" text-anchor="middle" class="lbl-sm">بازوهای اکلوزالی و پایه‌های رتنتیو داخل آکریل</text>
+
+      <rect x="575" y="145" width="325" height="325" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="737" y="182" text-anchor="middle" class="lbl">نکات استاندارد خم‌کردن سیم ۰٫۷ میلی‌متر</text>
+      <text x="880" y="225" text-anchor="end" class="lbl-sm">۱. تماس سرهای آروهِد در آندرکات مزیوباکال و دیستوباکال</text>
+      <text x="880" y="260" text-anchor="end" class="lbl-sm">۲. زاویه پل حدود ۴۵ درجه با سطح باکال (بدون مزاحمت)</text>
+      <text x="880" y="295" text-anchor="end" class="lbl-sm">۳. عبور بازوها از آمبراژورهای اکلوزال بدون تداخل بایت</text>
+      <text x="880" y="330" text-anchor="end" class="lbl-sm">۴. خم انتهایی رتنتیو با فاصله ۰٫۵–۱ میلی‌متر از کست گچی</text>
+      <text x="880" y="375" text-anchor="end" class="lbl-sm">ابزار: پنس آدامز، بیرد بیک (Bird Beak) و سیم‌چین</text>
+      <text x="737" y="430" text-anchor="middle" class="en">Adams Clasp · Z-Spring · Hawley Labial Bow</text>
+    
+  <text x="480" y="544" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

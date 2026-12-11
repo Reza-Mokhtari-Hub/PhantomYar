@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Angle Molar Classification (Class I, II & III)">
+  <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
+  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
+  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Angle Molar Classification (Class I, II & III)</text>
+  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">طبقه‌بندی اکلوژن انگل (کلاس I، کلاس II و کلاس III)</text>
+  <g transform="translate(0,0)">
+    
+      <g>
+        <rect x="95" y="120" width="170" height="220" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.5"/>
+        <rect x="145" y="160" width="70" height="50" fill="#FFFFFF" stroke="#0F2544" stroke-width="2"/>
+        <rect x="145" y="218" width="70" height="50" fill="#FEF9C3" stroke="#0F2544" stroke-width="2"/>
+        <rect x="315" y="120" width="170" height="220" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+        <rect x="355" y="160" width="70" height="50" fill="#FFFFFF" stroke="#0F2544" stroke-width="2"/>
+        <rect x="385" y="218" width="70" height="50" fill="#FEF9C3" stroke="#0F2544" stroke-width="2"/>
+        <rect x="535" y="120" width="170" height="220" rx="12" fill="#EFF6FF" stroke="#0F2544" stroke-width="1.5"/>
+        <rect x="595" y="160" width="70" height="50" fill="#FFFFFF" stroke="#0F2544" stroke-width="2"/>
+        <rect x="565" y="218" width="70" height="50" fill="#FEF9C3" stroke="#0F2544" stroke-width="2"/>
+      </g>
+    
+  </g>
+  
+    <g transform="translate(176,225)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    </g>
+    <g transform="translate(400,225)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+    </g>
+    <g transform="translate(624,225)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+    </g>
+  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(30,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Class I (MB Cusp in Buccal Groove) — کلاس I (رابطه نرمال مولر)</text>
+    </g><g transform="translate(415,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Class II (Mandibular Molar Distal) — کلاس II (دیستوکلوژن)</text>
+    </g><g transform="translate(30,439)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Class III (Mandibular Molar Mesial) — کلاس III (مزیوکلوژن)</text>
+    </g>
+</svg>

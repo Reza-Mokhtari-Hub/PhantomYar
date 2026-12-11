@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Ultrasonic Tip Active Zones">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .metal { fill: #CBD5E1; stroke: #475569; stroke-width: 1.8; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .dim { stroke: #0D9488; stroke-width: 1.8; stroke-dasharray: 4 3; fill: none; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="43" text-anchor="end" class="h1">توزیع انرژی در نوک قلم اولتراسونیک (۲ تا ۳ م‌م انتهایی) و ساییدگی قلم</text>
+  <text x="922" y="64" text-anchor="end" class="sub">Ultrasonic Tip Active Zones (Last 2–3 mm) & Tip Wear Calibration Guide</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+        <rect class="panel" x="24" y="96" width="912" height="418" rx="14"/>
+        <path d="M 150 245 L 540 245 Q 690 245 770 280 L 760 295 Q 675 268 540 272 L 150 272 Z" class="metal"/>
+        <rect x="685" y="235" width="90" height="72" rx="8" fill="none" stroke="#0D9488" stroke-width="3" stroke-dasharray="5 3"/>
+        <text x="730" y="220" text-anchor="middle" class="lbl">ناحیه فعال: ۲–۳ م‌م انتهایی</text>
+        <rect x="90" y="355" width="250" height="82" rx="10" class="teal-soft"/><text x="215" y="401" text-anchor="middle" class="lbl">ساییدگی ۰ م‌م: ۱۰۰٪ کارایی</text>
+        <rect x="360" y="355" width="250" height="82" rx="10" class="amber-soft"/><text x="485" y="401" text-anchor="middle" class="lbl">ساییدگی ۱ م‌م: ۲۵٪ افت توان</text>
+        <rect x="630" y="355" width="250" height="82" rx="10" class="rose-soft"/><text x="755" y="401" text-anchor="middle" class="lbl">ساییدگی ۲ م‌م: ۵۰٪ افت (نیاز تعویض)</text>
+        
+  <text x="480" y="545" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

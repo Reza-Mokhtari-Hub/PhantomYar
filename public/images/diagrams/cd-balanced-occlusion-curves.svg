@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Balanced Occlusion Curves">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .metal { fill: #CBD5E1; stroke: #475569; stroke-width: 1.8; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .dim { stroke: #0D9488; stroke-width: 1.8; stroke-dasharray: 4 3; fill: none; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="43" text-anchor="end" class="h1">قوس‌های جبرانی اسپی (Spee) و ویلسون (Wilson) و تماس‌های اکلوژن متعادل</text>
+  <text x="922" y="64" text-anchor="end" class="sub">Compensating Curves of Spee & Wilson in Bilateral Balanced Denture Occlusion</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+        <rect class="panel" x="24" y="96" width="444" height="418" rx="14"/>
+        <text x="246" y="126" text-anchor="middle" class="lbl">قوس قدامی-خلفی (Curve of Spee)</text>
+        <path d="M 80 280 Q 240 365 400 220" stroke="#0F2544" stroke-width="4" fill="none"/>
+        <rect x="95" y="268" width="24" height="22" rx="4" class="enamel"/>
+        <rect x="145" y="294" width="28" height="24" rx="4" class="enamel"/>
+        <rect x="200" y="308" width="32" height="24" rx="4" class="enamel"/>
+        <rect x="262" y="296" width="34" height="24" rx="4" class="enamel"/>
+        <rect x="330" y="262" width="36" height="24" rx="4" class="enamel"/>
+        <path d="M 100 350 L 380 350" class="dim"/>
+        <text x="246" y="405" text-anchor="middle" class="lbl-sm">شیب قدامی-خلفی در ناحیه مولر دوم برای تعادل در پروترژن</text>
+        <text x="246" y="430" text-anchor="middle" class="en">Anterior-Posterior Compensating Curve</text>
+        <rect class="panel" x="492" y="96" width="444" height="418" rx="14"/>
+        <text x="714" y="126" text-anchor="middle" class="lbl">قوس طرفی (Curve of Wilson) و تعادل دوطرفه</text>
+        <path d="M 555 235 Q 714 335 875 235" stroke="#0D9488" stroke-width="4" fill="none"/>
+        <rect x="570" y="215" width="44" height="36" rx="6" class="teal-soft"/>
+        <rect x="815" y="215" width="44" height="36" rx="6" class="teal-soft"/>
+        <circle cx="592" cy="233" r="5" fill="#0F2544"/><circle cx="837" cy="233" r="5" fill="#0F2544"/>
+        <text x="714" y="370" text-anchor="middle" class="lbl-sm">تماس هم‌زمان سمت کاری (Working) و غیرکاری (Balancing)</text>
+        <text x="714" y="395" text-anchor="middle" class="lbl-sm">جلوگیری از بلندشدن دنچر هنگام حرکات طرفی</text>
+        <text x="714" y="430" text-anchor="middle" class="en">Bilateral Balanced Occlusion Stability</text>
+        
+  <text x="480" y="545" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

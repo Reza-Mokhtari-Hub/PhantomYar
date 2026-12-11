@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Sterilization Monitoring Indicators">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .metal { fill: #CBD5E1; stroke: #475569; stroke-width: 1.8; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .dim { stroke: #0D9488; stroke-width: 1.8; stroke-dasharray: 4 3; fill: none; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="43" text-anchor="end" class="h1">نظارت بر استریلیزاسیون: نشانگرهای مکانیکی، شیمیایی (کلاس ۱ تا ۶) و بیولوژیک</text>
+  <text x="922" y="64" text-anchor="end" class="sub">Sterilization Monitoring Triad: Mechanical, Chemical (Class 1–6) & Biological Spore Tests</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+        <rect class="panel" x="24" y="96" width="292" height="418" rx="14"/>
+        <text x="170" y="132" text-anchor="middle" class="lbl">۱. پایش مکانیکی (هر سیکل)</text>
+        <rect x="64" y="165" width="212" height="110" rx="10" class="blue-soft"/>
+        <text x="170" y="210" text-anchor="middle" class="lbl">دما · فشار · زمان</text>
+        <text x="170" y="240" text-anchor="middle" class="en">134°C / 2 bar / Printout</text>
+        <text x="170" y="340" text-anchor="middle" class="lbl-sm">کنترل پرینت یا نمایشگر دستگاه</text>
+        <rect class="panel" x="334" y="96" width="292" height="418" rx="14"/>
+        <text x="480" y="132" text-anchor="middle" class="lbl">۲. پایش شیمیایی (هر پک)</text>
+        <rect x="374" y="165" width="212" height="110" rx="10" class="amber-soft"/>
+        <text x="480" y="210" text-anchor="middle" class="lbl">تغییر رنگ داخلی و بیرونی</text>
+        <text x="480" y="240" text-anchor="middle" class="en">Class 1 Tape + Class 5 Integrator</text>
+        <text x="480" y="340" text-anchor="middle" class="lbl-sm">تایید نفوذ بخار به درون پاکت</text>
+        <rect class="panel" x="644" y="96" width="292" height="418" rx="14"/>
+        <text x="790" y="132" text-anchor="middle" class="lbl">۳. پایش بیولوژیک (هفتگی)</text>
+        <rect x="684" y="165" width="212" height="110" rx="10" class="teal-soft"/>
+        <text x="790" y="210" text-anchor="middle" class="lbl">تست اسپور ژئوباسیلوس</text>
+        <text x="790" y="240" text-anchor="middle" class="en">Geobacillus stearothermophilus</text>
+        <text x="790" y="340" text-anchor="middle" class="lbl-sm">تنها اثبات قطعی استریل‌شدن بار</text>
+        
+  <text x="480" y="545" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Tooth Cross-Section & Supporting Structures">
+  <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
+  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
+  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Tooth Cross-Section & Supporting Structures</text>
+  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">ساختار لایه‌ای دندان و پریودنشیوم در برش طولی</text>
+  <g transform="translate(0,0)">
+    
+      <rect x="200" y="235" width="400" height="145" rx="14" fill="#FDE68A" opacity="0.35" stroke="#D97706" stroke-width="1.5"/>
+      <path d="M220 235 Q300 220 350 245 Q400 260 450 245 Q500 220 580 235 L580 265 L220 265 Z" fill="#FDA4AF" opacity="0.65" stroke="#E11D48" stroke-width="1.5"/>
+      <path d="M315 245 L335 370 Q355 385 375 350 L400 295 L425 350 Q445 385 465 370 L485 245 Z" fill="#FEF9C3" stroke="#D97706" stroke-width="2"/>
+      <path d="M295 235 C270 165 295 92 360 88 C385 86 400 105 400 105 C400 105 415 86 440 88 C505 92 530 165 505 235 Z" fill="#FFFFFF" stroke="#0F2544" stroke-width="3"/>
+      <path d="M318 235 C300 175 318 118 365 115 C385 114 400 130 400 130 C400 130 415 114 435 115 C482 118 500 175 482 235 L462 355 Q448 368 435 342 L400 278 L365 342 Q352 368 338 355 Z" fill="#FEF08A" stroke="#CA8A04" stroke-width="2"/>
+      <path d="M362 215 C355 170 368 152 385 155 C395 158 400 172 400 172 C400 172 405 158 415 155 C432 152 445 170 438 215 L448 352 L438 354 L415 245 L385 245 L362 354 L352 352 Z" fill="#F87171" stroke="#B91C1C" stroke-width="1.5"/>
+      <text x="595" y="135" font-size="12" font-weight="700" fill="#0F2544">Crown / تاج</text>
+      <line x1="560" y1="90" x2="560" y2="235" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text x="595" y="310" font-size="12" font-weight="700" fill="#0F2544">Root / ریشه</text>
+      <line x1="560" y1="245" x2="560" y2="375" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 3"/>
+    
+  </g>
+  
+    <g transform="translate(384,110)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    </g>
+    <g transform="translate(328,170)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+    </g>
+    <g transform="translate(400,185)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+    </g>
+    <g transform="translate(280,240)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+    </g>
+    <g transform="translate(304,300)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+    </g>
+    <g transform="translate(240,315)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">6</text>
+    </g>
+    <g transform="translate(192,340)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">7</text>
+    </g>
+    <g transform="translate(400,370)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">8</text>
+    </g>
+  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(30,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Enamel — مینای دندان</text>
+    </g><g transform="translate(415,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Dentin — عاج</text>
+    </g><g transform="translate(30,439)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Pulp Chamber — اتاقک پالپ</text>
+    </g><g transform="translate(415,439)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">CEJ — اتصال سمانتوم-مینا</text>
+    </g><g transform="translate(30,463)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">5</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Cementum — سمانتوم</text>
+    </g><g transform="translate(415,463)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">6</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">PDL Space — رباط پریودنتال</text>
+    </g>
+</svg>

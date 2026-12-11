@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Composite Light Curing Principles">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .metal { fill: #CBD5E1; stroke: #475569; stroke-width: 1.8; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .dim { stroke: #0D9488; stroke-width: 1.8; stroke-dasharray: 4 3; fill: none; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="43" text-anchor="end" class="h1">اصول لایت‌کیورینگ کامپوزیت: زاویه ۹۰°، فاصله ۱–۲ م‌م و عمق پلیمریزاسیون</text>
+  <text x="922" y="64" text-anchor="end" class="sub">LED Light Curing Geometry: Perpendicular Tip Positioning, 2mm Incremental Depth & Radiometer</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+        <rect class="panel" x="24" y="96" width="912" height="418" rx="14"/>
+        <path d="M 320 270 L 640 270 L 620 430 L 340 430 Z" class="dentin"/>
+        <rect x="410" y="275" width="140" height="45" class="teal-soft"/>
+        <polygon points="435,140 525,140 510,235 450,235" class="navy"/>
+        <polygon points="450,235 510,235 550,280 410,280" fill="#93C5FD" opacity="0.65"/>
+        <text x="480" y="302" text-anchor="middle" class="lbl">لایه ≤ ۲ م‌م</text>
+        <text x="680" y="210" class="lbl">فاصله نزدیک (۱–۲ م‌م) با شیلد نارنجی</text>
+        <text x="680" y="245" class="lbl-sm">زاویه تابش عمود (۹۰°) روی سطح ترمیم</text>
+        <text x="480" y="465" text-anchor="middle" class="lbl-sm">کاهش زاویه یا افزایش فاصله به ۶ م‌م شدت انرژی را به شدت کم کرده و مونومر واکنش‌نداده بر جای می‌گذارد.</text>
+        
+  <text x="480" y="545" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

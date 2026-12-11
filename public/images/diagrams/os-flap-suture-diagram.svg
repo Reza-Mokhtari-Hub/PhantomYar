@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Educational Flap Design Geometry & Simple Interrupted Suture Model">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; rx: 14; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.5; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="44" text-anchor="end" class="h1">نمودار آموزشی اصول فلپ جراحی و بخیه ساده منقطع روی پد آموزشی</text>
+  <text x="922" y="65" text-anchor="end" class="sub">Educational Flap Design Geometry & Simple Interrupted Suture Model</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+      <rect class="panel" x="28" y="96" width="440" height="420"/>
+      <text x="248" y="128" text-anchor="middle" class="lbl">طراحی اصولی فلپ (نمایش شماتیک آموزشی)</text>
+      <path d="M 80 220 L 420 220 L 420 410 L 80 410 Z" class="gingiva"/>
+      <polygon points="130,220 350,220 385,365 110,365" class="amber-soft"/>
+      <line x1="130" y1="220" x2="110" y2="365" stroke="#0F2544" stroke-width="3"/>
+      <text x="248" y="290" text-anchor="middle" class="lbl">قاعده فلپ پهن‌تر از رأس</text>
+      <text x="248" y="315" text-anchor="middle" class="lbl-sm">تضمین خون‌رسانی لبه فلپ (Broad Base)</text>
+      <text x="248" y="442" text-anchor="middle" class="lbl-sm">برش عمود بر استخوان سالم و دوری از ساختارهای حیاتی</text>
+      <text x="248" y="466" text-anchor="middle" class="en">Envelope vs Triangular Flap (Diagrammatic Study Only)</text>
+
+      <rect class="panel" x="492" y="96" width="440" height="420"/>
+      <text x="712" y="128" text-anchor="middle" class="lbl">الگوی بخیه ساده منقطع روی پد سیلیکونی</text>
+      <rect x="540" y="190" width="344" height="200" rx="12" fill="#FFE4E6" stroke="#9F1239" stroke-width="2"/>
+      <line x1="712" y1="190" x2="712" y2="390" stroke="#0F2544" stroke-width="3"/>
+      <path d="M 655 245 Q 712 225 769 245" stroke="#0F2544" stroke-width="3.5" fill="none"/>
+      <path d="M 655 295 Q 712 275 769 295" stroke="#0F2544" stroke-width="3.5" fill="none"/>
+      <path d="M 655 345 Q 712 325 769 345" stroke="#0F2544" stroke-width="3.5" fill="none"/>
+      <circle cx="655" cy="245" r="4" fill="#0D9488"/>
+      <circle cx="655" cy="295" r="4" fill="#0D9488"/>
+      <circle cx="655" cy="345" r="4" fill="#0D9488"/>
+      <text x="712" y="428" text-anchor="middle" class="lbl-sm">فاصله ورود و خروج سوزن برابر (حدود ۳–۴ میلی‌متر از لبه برش)</text>
+      <text x="712" y="452" text-anchor="middle" class="lbl-sm">قرارگیری گره در یک طرف خط برش، نه روی شکاف زخم</text>
+      <text x="712" y="475" text-anchor="middle" class="en">2-1-1 Instrument Tie · Gentle Edge Approximation</text>
+    
+  <text x="480" y="544" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

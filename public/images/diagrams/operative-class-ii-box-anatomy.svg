@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Class II Cavity Preparation Anatomy (Occlusal Step & Proximal Box)">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; rx: 14; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.5; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="44" text-anchor="end" class="h1">اجزای داخلی حفره کلاس II (باکس پروگزیمال و استپ اکلوزال)</text>
+  <text x="922" y="65" text-anchor="end" class="sub">Class II Cavity Preparation Anatomy (Occlusal Step & Proximal Box)</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+      <rect class="panel" x="28" y="96" width="440" height="420"/>
+      <text x="248" y="124" text-anchor="middle" class="lbl">نمای اکلوزال (Occlusal View)</text>
+      <path d="M 110 210 C 110 155, 385 155, 385 210 L 385 375 C 385 435, 110 435, 110 375 Z" class="enamel"/>
+      <path d="M 165 255 C 165 230, 210 225, 235 255 L 305 255 L 305 225 L 378 225 L 378 360 L 305 360 L 305 330 L 235 330 C 210 360, 165 355, 165 330 Z" class="teal-soft"/>
+      <line x1="305" y1="225" x2="305" y2="360" stroke="#0F2544" stroke-width="2" stroke-dasharray="5,4"/>
+      <text x="210" y="296" text-anchor="middle" class="lbl">Dovetail (قفل اکلوزال)</text>
+      <text x="341" y="296" text-anchor="middle" class="lbl">Proximal Box</text>
+      <text x="265" y="246" text-anchor="middle" class="en">Isthmus (1/4–1/3 ICD)</text>
+      <text x="341" y="208" text-anchor="middle" class="lbl-sm">پاک‌کردن تماس پروگزیمال با دندان مجاور</text>
+      <line x1="380" y1="225" x2="420" y2="200" class="arrow"/>
+      <text x="248" y="465" text-anchor="middle" class="lbl-sm">دیواره‌های باکال و لینگوال باکس همگرا به سمت اکلوزال</text>
+      <text x="248" y="488" text-anchor="middle" class="en">Buccal/Lingual Reverse Curve &amp; 90-deg Cavosurface Margin</text>
+
+      <rect class="panel" x="492" y="96" width="440" height="420"/>
+      <text x="712" y="124" text-anchor="middle" class="lbl">برش طولی مزیودیستال (Mesiodistal Section)</text>
+      <path d="M 555 200 L 870 200 L 855 445 L 570 445 Z" class="enamel"/>
+      <path d="M 580 232 L 845 232 L 835 430 L 590 430 Z" class="dentin"/>
+      <path d="M 650 315 C 650 295, 765 295, 765 315 L 755 430 L 660 430 Z" class="pulp"/>
+      <path d="M 615 200 L 615 268 L 760 268 L 760 342 L 870 342 L 870 200 Z" fill="#E0F2FE" stroke="#0F2544" stroke-width="2.5"/>
+      <path d="M 744 268 Q 760 268 760 284" stroke="#D97706" stroke-width="3.5" fill="none"/>
+      <text x="685" y="256" text-anchor="middle" class="lbl-sm">Pulpal Floor (کف پالپال)</text>
+      <text x="816" y="334" text-anchor="middle" class="lbl-sm">Gingival Floor</text>
+      <text x="718" y="306" text-anchor="end" class="lbl-sm">Axial Wall</text>
+      <text x="728" y="284" text-anchor="end" class="lbl-sm" fill="#B45309">Axio-pulpal Line Angle (گردشده)</text>
+      <text x="710" y="392" text-anchor="middle" class="lbl-sm" fill="#9F1239">اتاقک پالپ (Pulp Chamber)</text>
+    
+  <text x="480" y="544" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

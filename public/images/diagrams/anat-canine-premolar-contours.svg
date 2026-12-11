@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Canine and Premolar Contours">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .navy-stroke { stroke: #0F2544; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .teal-stroke { stroke: #0D9488; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .enamel { fill: #F1F5F9; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.5; }
+      .metal { fill: #CBD5E1; stroke: #475569; stroke-width: 1.8; }
+      .h1 { font-family: Tahoma, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #0D9488; }
+      .lbl { font-family: Tahoma, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: Tahoma, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .en { font-family: Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .note { font-family: Tahoma, Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .dim { stroke: #0D9488; stroke-width: 1.8; stroke-dasharray: 4 3; fill: none; }
+      .arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="16"/>
+  <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="922" y="43" text-anchor="end" class="h1">کانتورهای تاج و مشخصات مزیال/دیستال کانین و پره‌مولرها</text>
+  <text x="922" y="64" text-anchor="end" class="sub">Canine & Premolar Crown Contours, Cusp Ridges & Mesial Developmental Depression</text>
+  <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
+  
+        <rect class="panel" x="24" y="96" width="444" height="418" rx="14"/>
+        <text x="246" y="124" text-anchor="middle" class="lbl">کانین ماگزیلا (نمای لبیال و پروگزیمال)</text>
+        <path d="M 135 280 C 130 205 160 160 190 150 C 215 162 240 205 235 280 C 228 345 205 430 190 455 C 175 430 142 345 135 280 Z" class="enamel"/>
+        <path d="M 190 150 L 185 275" stroke="#0D9488" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="136" cy="240" r="6" fill="#0D9488"/><text x="54" y="244" class="lbl-sm">کانتور مزیال (بلندتر)</text>
+        <circle cx="234" cy="258" r="6" fill="#D97706"/><text x="250" y="262" class="lbl-sm">کانتور دیستال (سرویکالی‌تر)</text>
+        <text x="246" y="485" text-anchor="middle" class="lbl-sm">اسلوپ مزیال کاسپ کوتاه‌تر از اسلوپ دیستال است</text>
+        <rect class="panel" x="492" y="96" width="444" height="418" rx="14"/>
+        <text x="714" y="124" text-anchor="middle" class="lbl">پره‌مولر اول ماگزیلا (نمای مزیال)</text>
+        <path d="M 650 280 C 645 210 660 165 680 155 C 700 175 715 190 730 168 C 750 178 765 215 760 280 L 748 430 L 725 360 L 695 360 L 668 430 Z" class="enamel"/>
+        <path d="M 655 245 Q 672 268 656 292" fill="none" stroke="#E11D48" stroke-width="3"/>
+        <text x="772" y="255" class="lbl-sm">تقعر رشدی مزیال</text>
+        <text x="772" y="273" class="en">(Mesial Concavity)</text>
+        <text x="714" y="470" text-anchor="middle" class="lbl-sm">دارای دو ریشه باکال و پالاتال + شیار حاشیه‌ای مزیال</text>
+        <text x="714" y="490" text-anchor="middle" class="en">Canine fossa &amp; cervical embrasure protection</text>
+        
+  <text x="480" y="545" text-anchor="middle" class="note">نمودار شماتیک آموزشی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — جایگزین دستورالعمل بالینی روی بیمار نیست)</text>
+</svg>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Cross-System Dental Quadrants (FDI / Universal / Palmer)">
+  <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
+  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
+  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Cross-System Dental Quadrants (FDI / Universal / Palmer)</text>
+  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">نقشه تطبیقی کوادرانت‌های FDI، Universal و Palmer</text>
+  <g transform="translate(0,0)">
+    
+      <line x1="400" y1="74" x2="400" y2="380" stroke="#D97706" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <line x1="60" y1="226" x2="740" y2="226" stroke="#0F2544" stroke-width="2.5"/>
+      <rect x="65" y="92" width="315" height="118" rx="12" fill="#DBEAFE" stroke="#0F2544" stroke-width="1.5"/>
+      <rect x="420" y="92" width="315" height="118" rx="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+      <rect x="420" y="242" width="315" height="118" rx="12" fill="#DBEAFE" stroke="#0F2544" stroke-width="1.5"/>
+      <rect x="65" y="242" width="315" height="118" rx="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+      <text x="220" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#0F2544">Patient Right Maxilla (Q1)</text>
+      <text x="220" y="176" text-anchor="middle" font-size="12" fill="#334155">FDI: 18..11 | Univ: 1..8 | Prim: 55..51</text>
+      <text x="577" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#0F766E">Patient Left Maxilla (Q2)</text>
+      <text x="577" y="176" text-anchor="middle" font-size="12" fill="#334155">FDI: 21..28 | Univ: 9..16 | Prim: 61..65</text>
+      <text x="577" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#0F2544">Patient Left Mandible (Q3)</text>
+      <text x="577" y="330" text-anchor="middle" font-size="12" fill="#334155">FDI: 31..38 | Univ: 17..24 | Prim: 71..75</text>
+      <text x="220" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#0F766E">Patient Right Mandible (Q4)</text>
+      <text x="220" y="330" text-anchor="middle" font-size="12" fill="#334155">FDI: 48..41 | Univ: 25..32 | Prim: 85..81</text>
+    
+  </g>
+  
+    <g transform="translate(224,140)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    </g>
+    <g transform="translate(576,140)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+    </g>
+    <g transform="translate(576,300)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+    </g>
+    <g transform="translate(224,300)">
+      <circle r="13" fill="#0F766E" opacity="0.18"/>
+      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+    </g>
+    <g transform="translate(400,220)">
+      <circle r="13" fill="#D97706" opacity="0.18"/>
+      <circle r="9" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+    </g>
+  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(30,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Maxillary Right Q1 (18–11 | #1–#8) — فک بالا راست (کوادرانت ۱)</text>
+    </g><g transform="translate(415,415)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Maxillary Left Q2 (21–28 | #9–#16) — فک بالا چپ (کوادرانت ۲)</text>
+    </g><g transform="translate(30,439)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Mandibular Left Q3 (31–38 | #17–#24) — فک پایین چپ (کوادرانت ۳)</text>
+    </g><g transform="translate(415,439)">
+      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Mandibular Right Q4 (48–41 | #25–#32) — فک پایین راست (کوادرانت ۴)</text>
+    </g><g transform="translate(30,463)">
+      <circle cx="8" cy="-4" r="7" fill="#D97706"/>
+      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">5</text>
+      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Dental Midline — خط میانی صورت</text>
+    </g>
+</svg>

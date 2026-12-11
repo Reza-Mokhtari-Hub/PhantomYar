@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F2544" />
+  <!-- Subtle clinical grid ring -->
+  <circle cx="256" cy="256" r="184" stroke="#1E3A63" stroke-width="4" stroke-dasharray="10 10" />
+  <!-- Stylized Molar / Phantom Crown Silhouette -->
+  <path
+    d="M174 152C146 152 126 174 126 206C126 244 146 278 162 322C171 348 179 382 199 382C216 382 223 340 236 318C243 306 249 302 256 302C263 302 269 306 276 318C289 340 296 382 313 382C333 382 341 348 350 322C366 278 386 244 386 206C386 174 366 152 338 152C312 152 292 166 272 170C261 172 251 172 240 170C220 166 200 152 174 152Z"
+    fill="#F8FAFC"
+  />
+  <!-- Precision Occlusal / Axis Guide Accent in Teal -->
+  <path
+    d="M196 202C212 214 234 220 256 220C278 220 300 214 316 202"
+    stroke="#0D9488"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+  <path
+    d="M256 176V268"
+    stroke="#0D9488"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+  <!-- Precision Measurement Dot -->
+  <circle cx="256" cy="220" r="14" fill="#0F2544" stroke="#14B8A6" stroke-width="6" />
+</svg>
