@@ -473,7 +473,7 @@ function collectPublicImages(dir: string, rootDir: string, out: Set<string>) {
   }
 }
 
-test('14. Phase 5 complete educational dataset: 14 modules, 154 tasks, 64 instruments, 48 materials, 228 unique images, 79 atlas, 62 references, 528 glossary, 272 questions, 10 competencies, 12 paths & 0 issues', () => {
+test('14. Phase 5 complete educational dataset: 14 modules, 154 tasks, 64 instruments, 48 materials, 394 unique images, 79 atlas, 62 references, 528 glossary, 272 questions, 10 competencies, 12 paths & 0 issues', () => {
   const categories = defaultContentRepository.getCategories();
   const tasks = defaultContentRepository.getTasks();
   const instruments = defaultContentRepository.getInstruments();
@@ -491,7 +491,7 @@ test('14. Phase 5 complete educational dataset: 14 modules, 154 tasks, 64 instru
   assert.equal(instruments.length, 64);
   assert.equal(materials.length, 48);
   assert.equal(references.length, 62);
-  assert.equal(images.length, 228);
+  assert.equal(images.length, 394);
   assert.equal(glossaryTerms.length, 528);
   assert.equal(questions.length, 272);
   assert.equal(competencies.length, 10);
@@ -508,7 +508,7 @@ test('14. Phase 5 complete educational dataset: 14 modules, 154 tasks, 64 instru
   const publicDir = path.resolve(process.cwd(), 'public');
   const availablePublicPaths = new Set<string>();
   collectPublicImages(path.join(publicDir, 'images'), publicDir, availablePublicPaths);
-  assert.ok(availablePublicPaths.size >= 228);
+  assert.ok(availablePublicPaths.size >= 394);
 
   const seenPaths = new Set<string>();
   const seenHashes = new Set<string>();

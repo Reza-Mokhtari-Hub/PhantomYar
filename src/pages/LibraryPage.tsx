@@ -552,6 +552,7 @@ export const LibraryPage: React.FC = () => {
                               src={primaryImage.localPath}
                               alt={primaryImage.altFa}
                               loading="lazy"
+                              referrerPolicy="no-referrer"
                               className={`w-full h-full ${
                                 primaryImage.imageType === 'diagram' ||
                                 primaryImage.localPath.endsWith('.svg')
@@ -670,6 +671,7 @@ export const LibraryPage: React.FC = () => {
                               src={primaryImage.localPath}
                               alt={primaryImage.altFa}
                               loading="lazy"
+                              referrerPolicy="no-referrer"
                               className={`w-full h-full ${
                                 primaryImage.imageType === 'diagram' ||
                                 primaryImage.localPath.endsWith('.svg')

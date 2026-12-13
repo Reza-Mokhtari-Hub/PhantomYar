@@ -669,7 +669,7 @@ export const KNOWLEDGE_QUESTIONS_PART_3: KnowledgeCheckQuestion[] = [
   },
   {
     id: 'q-p5-lbl-11',
-    categoryId: 'cat-oral-radiology',
+    categoryId: 'cat-orthodontics',
     questionType: 'label-identification',
     difficulty: 'intermediate',
     promptFa: 'در دیاگرام تریسینگ سفالومتری لترال، کدام برچسب نشان‌دهنده نقطه میانی سِلّا تورسیکا (مرکز زین ترکی در استخوان اسفنوئید) است که به‌عنوان مبنای خط جمجمه‌ای SN به‌کار می‌رود؟',
@@ -747,7 +747,7 @@ export const KNOWLEDGE_QUESTIONS_PART_3: KnowledgeCheckQuestion[] = [
     correctOptionIndex: 0,
     explanationFa: 'چون سنسور سیمی CMOS در اتوکلاو آسیب می‌بیند، پوشاندن آن با غلاف محافظ تمیز و ضدعفونی با دستمال معتبر پس از بازکردن کاور الزامی است.',
     relatedTaskId: 'ic-radiology-barrier-protocol',
-    relatedImageId: 'img-p4-rad-xcp-color-codes-alara',
+    relatedImageId: 'img-p5-svg-ic-duwl',
     competencyId: 'comp-01-infection-control',
     conceptTagFa: 'باریر حسگر رادیوگرافی',
     referenceIds: ['ref-cdc-dental-2016', 'ref-white-pharoah-8e'],
@@ -982,7 +982,7 @@ export const KNOWLEDGE_QUESTIONS_PART_3: KnowledgeCheckQuestion[] = [
   },
   {
     id: 'q-p5-inst-14',
-    categoryId: 'cat-oral-radiology',
+    categoryId: 'cat-orthodontics',
     questionType: 'instrument-identification',
     difficulty: 'introductory',
     promptFa: 'برای برش ایمن و مسطح کردن دقیق پایه‌های کست گچی ارتودنسی در زوایای استاندارد ۲۵، ۶۵ و ۹۰ درجه، کدام دستگاه لابراتواری مجهز به جریان مداوم آب لازم است؟',
@@ -1055,7 +1055,7 @@ export const KNOWLEDGE_QUESTIONS_PART_3: KnowledgeCheckQuestion[] = [
     correctOptionIndex: 0,
     explanationFa: 'آینه سطح قدامی (Front-Surface) بازتاب را روی سطح بیرونی شیشه انجام می‌دهد و بر خلاف آینه پشتی هیچ سایه دوتایی ایجاد نمی‌کند.',
     relatedTaskId: 'erg-indirect-vision-transfer',
-    relatedImageId: 'img-p5-wm-inst-mirror-explorer',
+    relatedImageId: 'img-inst-dental-mirror',
     competencyId: 'comp-02-ergonomics-vision',
     conceptTagFa: 'آینه سطح قدامی',
     referenceIds: ['ref-modern-dental-14e'],
@@ -1530,7 +1530,7 @@ export const KNOWLEDGE_QUESTIONS_PART_3: KnowledgeCheckQuestion[] = [
   },
   {
     id: 'q-p5-anat-06',
-    categoryId: 'cat-dental-anatomy',
+    categoryId: 'cat-endodontics',
     questionType: 'anatomy-identification',
     difficulty: 'intermediate',
     promptFa: 'بر اساس طبقه‌بندی کانالی ورتوچی (Vertucci)، در ریشه مزیوباکال مولر اول بالا یا ریشه مزیال مولر پایین، اگر دو کانال مجزا از اتاق پالپ خارج شوند ولی پیش از آپکس به یک فورامن مشترک بپیوندند، کدام تیپ ورتوچی است؟',
@@ -1710,7 +1710,7 @@ export const KNOWLEDGE_QUESTIONS_PART_3: KnowledgeCheckQuestion[] = [
   },
   {
     id: 'q-p5-anat-16',
-    categoryId: 'cat-endodontics',
+    categoryId: 'cat-pediatric-dentistry',
     questionType: 'anatomy-identification',
     difficulty: 'introductory',
     promptFa: 'تعداد استاندارد دندان‌های مولر اول و دوم شیری در یک دهان کامل کودک بدون دندان اضافی چند عدد و در چه نواحی است؟',

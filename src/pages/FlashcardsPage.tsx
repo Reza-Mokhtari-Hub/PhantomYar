@@ -440,6 +440,7 @@ export const FlashcardsPage: React.FC = () => {
                 <img
                   src={activeImage.localPath}
                   alt={activeImage.altFa}
+                  referrerPolicy="no-referrer"
                   className="max-h-36 w-auto object-contain rounded-lg bg-white p-1.5"
                 />
               )}

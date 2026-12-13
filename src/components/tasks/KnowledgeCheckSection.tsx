@@ -153,6 +153,7 @@ export const KnowledgeCheckSection: React.FC<KnowledgeCheckSectionProps> = ({
                       src={linkedImage.localPath}
                       alt={linkedImage.altFa}
                       loading="lazy"
+                      referrerPolicy="no-referrer"
                       className={`w-full h-full ${
                         linkedImage.imageType === 'diagram' ||
                         linkedImage.localPath.endsWith('.svg')

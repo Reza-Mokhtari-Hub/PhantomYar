@@ -327,6 +327,7 @@ export const PhantomLabPage: React.FC = () => {
                           <img
                             src={stepImg.localPath}
                             alt={stepImg.altFa}
+                            referrerPolicy="no-referrer"
                             className="w-full h-full object-contain p-1"
                             loading="lazy"
                           />

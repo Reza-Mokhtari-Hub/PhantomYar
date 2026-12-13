@@ -519,6 +519,7 @@ export const ExamsPage: React.FC = () => {
                   <img
                     src={currentQImage.localPath}
                     alt={currentQImage.altFa}
+                    referrerPolicy="no-referrer"
                     className="max-h-56 w-auto object-contain rounded-lg"
                   />
                   <button
@@ -815,6 +816,7 @@ export const ExamsPage: React.FC = () => {
             <img
               src={zoomImgSrc.src}
               alt={zoomImgSrc.alt}
+              referrerPolicy="no-referrer"
               className="max-h-[75vh] w-auto mx-auto object-contain"
             />
           </div>

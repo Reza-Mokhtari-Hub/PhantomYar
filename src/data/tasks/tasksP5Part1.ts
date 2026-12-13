@@ -160,7 +160,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'op-c2c-del-1', title: 'ترمیم کامل کلاس II کامپوزیتی روی مولر/پرمولر', description: 'ارائه دندان فانتوم همراه با تست نخ دندان.', requiredCount: 1, criteria: ['نقطه تماس محکم و پرداخت بدون خط سفید'], isMandatory: true, relatedStepIds: ['op-c2c-step-3'] },
     ],
-    images: ['img-op-sectional-matrix-svg', 'img-p5-svg-op-incremental', 'img-p5-wm-op-composite-clinical'],
+    images: ['img-cand-012-sectional-ring', 'img-cand-003-adjacent-class-ii', 'img-op-sectional-matrix-svg', 'img-p5-svg-op-incremental', 'img-p5-wm-op-composite-clinical'],
     referenceIds: ['ref-summitt-4e', 'ref-sturdevant-7e', 'ref-ada-caries-classification'],
     relatedTaskIds: ['op-posterior-composite-prep', 'op-class-ii-proximal-box'],
     contentStatus: 'needs-review',
@@ -218,7 +218,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'endo-irr-del-1', title: 'بلوک شفاف پاک‌سازی‌شده و خشک', description: 'ارائه بلوک آماده پرکردن همراه با کن کاغذی خشک نهایی.', requiredCount: 1, criteria: ['نبود حباب و باقی‌مانده رنگ در اپکس'], isMandatory: true, relatedStepIds: ['endo-irr-step-3'] },
     ],
-    images: ['img-p5-svg-endo-wl', 'img-p5-svg-endo-niti'],
+    images: ['img-cand-021-endo-pui-irrigation', 'img-p5-svg-endo-wl', 'img-p5-svg-endo-niti'],
     referenceIds: ['ref-cohen-12e', 'ref-torabinejad-6e', 'ref-aae-guide-clinical'],
     relatedTaskIds: ['endo-wl-cleaning-obturation', 'endo-rotary-niti-glidepath'],
     contentStatus: 'needs-review',
@@ -274,7 +274,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'endo-wv-del-1', title: 'دندان یا بلوک پرشده با گرافی کنترل نهایی', description: 'ارزیابی چشمی و رادیوگرافیک تراکم پرکردگی.', requiredCount: 1, criteria: ['عدم وجود حفره یا اورفیل'], isMandatory: true, relatedStepIds: ['endo-wv-step-3'] },
     ],
-    images: ['img-p5-wm-rad-endo-wl', 'img-endo-blausen-rootcanal'],
+    images: ['img-cand-022-warm-vertical', 'img-p5-wm-rad-endo-wl', 'img-endo-blausen-rootcanal'],
     referenceIds: ['ref-cohen-12e', 'ref-ingle-7e', 'ref-aae-guide-clinical'],
     relatedTaskIds: ['endo-wl-cleaning-obturation', 'endo-working-length-radiograph'],
     contentStatus: 'needs-review',
@@ -330,7 +330,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'endo-ret-del-1', title: 'کانال تخلیه‌شده با گرافی تأیید تخلیه', description: 'تحویل نمونه به همراه فایل مشخص‌کننده طول بازیابی‌شده.', requiredCount: 1, criteria: ['نبود باقیمانده ماده پرکردنی در دیواره'], isMandatory: true, relatedStepIds: ['endo-ret-step-3'] },
     ],
-    images: ['img-p5-svg-endo-errors', 'img-p5-wm-rad-endo-wl'],
+    images: ['img-cand-023-endo-retreatment', 'img-p5-svg-endo-errors', 'img-p5-wm-rad-endo-wl'],
     referenceIds: ['ref-cohen-12e', 'ref-torabinejad-6e', 'ref-pmc-siddheswaran-2022'],
     relatedTaskIds: ['endo-procedural-errors-management', 'endo-wl-cleaning-obturation'],
     contentStatus: 'needs-review',
@@ -388,7 +388,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'fp-pc-del-1', title: 'دندان دارای فایبرپست، بیلدآپ هسته و تراش نهایی روکش', description: 'تحویل نمونه آماده قالب‌گیری با نمایش واضح فرول.', requiredCount: 1, criteria: ['حفظ فرول ۱٫۵–۲ م‌م و نبودن پله مارجینال'], isMandatory: true, relatedStepIds: ['fp-pc-step-3'] },
     ],
-    images: ['img-p5-svg-fp-crown-margin', 'img-p5-wm-fp-crown-clinical'],
+    images: ['img-cand-033-fiber-post-core', 'img-p5-svg-fp-crown-margin', 'img-p5-wm-fp-crown-clinical'],
     referenceIds: ['ref-shillingburg-4e', 'ref-rosenstiel-6e'],
     relatedTaskIds: ['fp-anterior-all-ceramic', 'endo-wl-cleaning-obturation'],
     contentStatus: 'needs-review',
@@ -444,7 +444,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'fp-cem-del-1', title: 'روکش سمان‌شده تمیز با برگه تایید مراحل Try-in', description: 'نمایش روکش نهایی روی تایپودونت بدون اضافات سمان.', requiredCount: 1, criteria: ['مارجین بسته و سالکوس تمیز'], isMandatory: true, relatedStepIds: ['fp-cem-step-3'] },
     ],
-    images: ['img-p5-svg-fp-provisional', 'img-p5-wm-inst-probe-clinical', 'img-p5-svg-mat-cements'],
+    images: ['img-cand-034-fp-crown-fit-margin', 'img-p5-svg-fp-provisional', 'img-p5-wm-inst-probe-clinical', 'img-p5-svg-mat-cements'],
     referenceIds: ['ref-rosenstiel-6e', 'ref-shillingburg-4e', 'ref-phillips-13e'],
     relatedTaskIds: ['fp-provisional-direct-technique', 'mat-cement-mixing-slab'],
     contentStatus: 'needs-review',
@@ -502,7 +502,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'cd-bm-del-1', title: 'قالب نهایی بردرمولدشده و واش‌خورده آماده باکسینگ', description: 'تحویل قالب بالا و پایین آماده ریختن مستر کست.', requiredCount: 2, criteria: ['حاشیه‌های گرد کامل بدون حباب'], isMandatory: true, relatedStepIds: ['cd-bm-step-3'] },
     ],
-    images: ['img-p5-svg-cd-max', 'img-p5-svg-cd-mand', 'img-cd-landmarks-tray-svg'],
+    images: ['img-cand-044-border-molding', 'img-p5-svg-cd-max', 'img-p5-svg-cd-mand', 'img-cd-landmarks-tray-svg'],
     referenceIds: ['ref-zarb-boucher-13e', 'ref-craig-14e'],
     relatedTaskIds: ['cd-custom-tray-final-cast', 'cd-posterior-palatal-seal'],
     contentStatus: 'needs-review',
@@ -558,7 +558,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'cd-rep-del-1', title: 'دنچر تعمیرشده همراه با شاخص گچی کنترل', description: 'تحویل پروتز پرداخت‌شده روی شاخص گچی.', requiredCount: 1, criteria: ['صافی کامل خط تعمیر و حفظ اکلوژن'], isMandatory: true, relatedStepIds: ['cd-rep-step-3'] },
     ],
-    images: ['img-p5-svg-mat-acrylic', 'img-p5-svg-cd-flasking'],
+    images: ['img-cand-045-cd-denture-repair', 'img-p5-svg-mat-acrylic', 'img-p5-svg-cd-flasking'],
     referenceIds: ['ref-zarb-boucher-13e', 'ref-phillips-13e'],
     relatedTaskIds: ['cd-flasking-acryl-processing', 'mat-acrylic-resin-manipulation'],
     contentStatus: 'needs-review',
@@ -616,7 +616,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'rpd-blk-del-1', title: 'مستر کست بلوک‌اوت و ریلیف‌شده آماده دوپلیکاسیون', description: 'تحویل کست همراه با ثبت سه نقطه Tripoding.', requiredCount: 1, criteria: ['صافی کامل موم و وضوح Tissue Stop'], isMandatory: true, relatedStepIds: ['rpd-blk-step-3'] },
     ],
-    images: ['img-p5-svg-rpd-surveyor', 'img-rpd-wax-pattern'],
+    images: ['img-cand-054-rpd-wax-blockout', 'img-p5-svg-rpd-surveyor', 'img-rpd-wax-pattern'],
     referenceIds: ['ref-mccracken-13e', 'ref-stewart-4e'],
     relatedTaskIds: ['rpd-kennedy-surveying', 'rpd-wax-pattern-evaluation'],
     contentStatus: 'needs-review',
@@ -672,7 +672,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'rpd-ir-del-1', title: 'کست طراحی‌شده + نقشه کاغذی کلاس I و II', description: 'تحویل کست با رسم خط فولکروم و جایگاه رست غیرمستقیم.', requiredCount: 2, criteria: ['صحت خط فولکروم و دندان اتکایی'], isMandatory: true, relatedStepIds: ['rpd-ir-step-3'] },
     ],
-    images: ['img-p5-svg-rpd-kennedy', 'img-p5-svg-rpd-rest'],
+    images: ['img-cand-055-rpd-indirect-retainer', 'img-p5-svg-rpd-kennedy', 'img-p5-svg-rpd-rest'],
     referenceIds: ['ref-mccracken-13e', 'ref-stewart-4e'],
     relatedTaskIds: ['rpd-kennedy-surveying', 'rpd-rest-seat-preparation'],
     contentStatus: 'needs-review',
@@ -711,7 +711,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     steps: [
       { id: 'rpd-fin-step-1', order: 1, titleFa: 'موم‌آپ زین، خط خاتمه آکریلیک و قرارگیری در مفل', titleEn: 'Saddle Wax-Up & Flask Investment', explanation: 'حجم موم را دقیقاً منطبق با خط خاتمه داخلی و خارجی فریم‌ورک فرم داده و فریم‌ورک را با شیب بدون آندرکات در گچ نیمه اول مفل بگذارید.', substeps: ['پوشاندن بازوهای کلاسپ با لایه محافظ گچ استون در نیمه اول مفل.'], importantNotes: ['بازوی کلاسپ بیرون‌زده هنگام پرس آکریل خم خواهد شد.'], qualityChecks: ['کلاسپ‌ها کاملاً درون گچ نیمه پایین تثبیت و سطوح مومی کاملاً آشکار است.'], imageIds: ['img-rpd-metal-framework'], referenceIds: ['ref-mccracken-13e'] },
       { id: 'rpd-fin-step-2', order: 2, titleFa: 'جوش‌آب، پکینگ آکریلیک و خروج ایمن از مفل', titleEn: 'Boil-Out, Acrylic Packing & Gentle Deflasking', explanation: 'پس از حذف موم با آب جوش و اعمال جداکننده (بدون تماس با دندان‌ها)، آکریلیک را در فاز خمیری پک و پخت کرده و سپس گچ را تکه‌تکه ببرید.', substeps: ['اجتناب از ضربه مستقیم چکش به سمت کلاسپ‌ها.'], importantNotes: ['تست Trial Pack با سلفون برای پاک‌سازی زوائد پلاستیکی پیش از پخت نهایی.'], qualityChecks: ['فریم‌ورک و دندان‌ها سالم و بدون ترک یا جابه‌جایی از مفل خارج می‌شوند.'], imageIds: ['img-p5-svg-cd-flasking'], referenceIds: ['ref-craig-14e'] },
-      { id: 'rpd-fin-step-3', order: 3, titleFa: 'پرداخت خط اتصال فلز به آکریل و ارزیابی روی مستر کست', titleEn: 'Metal-Acrylic Finish Line Polishing & Cast Seating', explanation: 'لبه آکریل را هم‌تراز Finish Line فلزی تراشیده و پامیس کنید بدون آنکه چرخ پرداخت بازوهای کلاسپ را نازک یا کج نماید.', substeps: ['بررسی نشست بی‌لقی روی کست دوم (Master Cast Check).'], importantNotes: ['چرخ‌پارچه و نمد به‌راحتی به زیر کلاسپ گیر کرده و فریم‌ورک را پرتاب یا خم می‌کند؛ همیشه در جهت نوک کلاسپ حرکت کنید نه خلاف آن.'], qualityChecks: ['هم‌سطحی صاف بین آکریل و فلز و حفظ فرم اصلی کلاسپ‌ها.'], imageIds: ['img-p5-wm-rpd-framework-model'], referenceIds: ['ref-mccracken-13e'] },
+      { id: 'rpd-fin-step-3', order: 3, titleFa: 'پرداخت خط اتصال فلز به آکریل و ارزیابی روی مستر کست', titleEn: 'Metal-Acrylic Finish Line Polishing & Cast Seating', explanation: 'لبه آکریل را هم‌تراز Finish Line فلزی تراشیده و پامیس کنید بدون آنکه چرخ پرداخت بازوهای کلاسپ را نازک یا کج نماید.', substeps: ['بررسی نشست بی‌لقی روی کست دوم (Master Cast Check).'], importantNotes: ['چرخ‌پارچه و نمد به‌راحتی به زیر کلاسپ گیر کرده و فریم‌ورک را پرتاب یا خم می‌کند؛ همیشه در جهت نوک کلاسپ حرکت کنید نه خلاف آن.'], qualityChecks: ['هم‌سطحی صاف بین آکریل و فلز و حفظ فرم اصلی کلاسپ‌ها.'], imageIds: ['img-p5-wm-rpd-lingual-bar'], referenceIds: ['ref-mccracken-13e'] },
     ],
     checkpoints: [
       { id: 'rpd-fin-cp-1', title: 'سلامت و شکل اصلی بازوهای کلاسپ پس از پخت', description: 'عدم خمیدگی یا شکست در مقایسه با پیش از مفل‌گذاری.', relatedStepIds: ['rpd-fin-step-2'], referenceIds: ['ref-mccracken-13e'] },
@@ -728,7 +728,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'rpd-fin-del-1', title: 'پروتز پارسیل تکمیل و پرداخت‌شده روی کست', description: 'تحویل نمونه نهایی آماده ارزیابی نشست و پرداخت.', requiredCount: 1, criteria: ['حفظ هندسه کلاسپ و صافی آکریلیک'], isMandatory: true, relatedStepIds: ['rpd-fin-step-3'] },
     ],
-    images: ['img-p5-wm-rpd-framework-model', 'img-rpd-metal-framework'],
+    images: ['img-p5-wm-rpd-lingual-bar', 'img-rpd-metal-framework'],
     referenceIds: ['ref-mccracken-13e', 'ref-craig-14e'],
     relatedTaskIds: ['rpd-wax-pattern-evaluation', 'cd-flasking-acryl-processing'],
     contentStatus: 'needs-review',
@@ -768,8 +768,8 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     ],
     steps: [
       { id: 'perio-fur-step-1', order: 1, titleFa: 'نقشه‌برداری عمق افقی فورکیشن با پروب خمیده نابر', titleEn: 'Horizontal Furcation Mapping with Nabers Probe', explanation: 'پروب نابر را از زیر مارجین لثه وارد مدخل باکال/لینگوال/پالاتال کرده و مسیر سقف فورکیشن و تقعر ریشه را ردیابی کنید.', substeps: ['تشخیص جهت مزیوپالاتال ورود به فورکیشن مزیال مولر بالا از سمت پالاتال.'], importantNotes: ['ورود از جهت باکال برای دسترسی به فورکیشن مزیوپالاتال مولر بالا اغلب ناموفق است.'], qualityChecks: ['ثبت صحیح درجه درگیری (Grade I–III) و شناسایی تقعر مزیال ریشه مزیوباکال.'], imageIds: ['img-p5-svg-perio-probe'], referenceIds: ['ref-carranza-13e'] },
-      { id: 'perio-fur-step-2', order: 2, titleFa: 'انطباق نوک کورت مینی و حرکات عمودی-افقی کنترل‌شده', titleEn: 'Mini-Curette Adaptation & Multi-Directional Strokes', explanation: 'پاشنه و یک‌سوم انتهایی تیغه را درون سقف فورکیشن تطبیق داده و با حرکات کوتاه و هم‌پوشان در جهت مایل و افقی رسوب مصنوعی را بردارید.', substeps: ['بررسی لمس سطح صاف در تقعر مزیال پرمولر اول بالا و ریشه مزیوباکال مولرها.'], importantNotes: ['استفاده از تیغه پهن استاندارد با فشار عمودی لبه تیز روی سقف فورکیشن باعث ایجاد پله روی ریشه می‌شود.'], qualityChecks: ['پاک‌سازی کامل رنگ شاخص جرم از گنبد فورکیشن بدون خراش عمقی ریشه.'], imageIds: ['img-p5-svg-perio-gracey'], referenceIds: ['ref-lindhe-7e'] },
-      { id: 'perio-fur-step-3', order: 3, titleFa: 'ارزیابی با اکسپلورر ۱۱/۱۲ و شستشوی ناحیه', titleEn: 'Tactile Verification with ODU 11/12 Explorer', explanation: 'لثه شبیه‌سازی را کنار زده یا با سوند ۱۱/۱۲ تمامی دیواره داخلی ریشه‌های منشعب را از نظر باقی‌مانده زبری بررسی کنید.', substeps: ['مقایسه صافی سطح ریشه‌های باکال و پالاتال.'], importantNotes: ['رعایت تکیه‌گاه محکم انگشتی حتی هنگام تغییر زاویه برای دسترسی پالاتال.'], qualityChecks: ['سطح عاری از جرم و زبری در کل تقعرهای بررسی‌شده.'], imageIds: ['img-p5-wm-perio-calculus-clinical'], referenceIds: ['ref-carranza-13e'] },
+      { id: 'perio-fur-step-2', order: 2, titleFa: 'انطباق نوک کورت مینی و حرکات عمودی-افقی کنترل‌شده', titleEn: 'Mini-Curette Adaptation & Multi-Directional Strokes', explanation: 'پاشنه و یک‌سوم انتهایی تیغه را درون سقف فورکیشن تطبیق داده و با حرکات کوتاه و هم‌پوشان در جهت مایل و افقی رسوب مصنوعی را بردارید.', substeps: ['بررسی لمس سطح صاف در تقعر مزیال پرمولر اول بالا و ریشه مزیوباکال مولرها.'], importantNotes: ['استفاده از تیغه پهن استاندارد با فشار عمودی لبه تیز روی سقف فورکیشن باعث ایجاد پله روی ریشه می‌شود.'], qualityChecks: ['پاک‌سازی کامل رنگ شاخص جرم از گنبد فورکیشن بدون خراش عمقی ریشه.'], imageIds: ['img-p5-svg-perio-gracey', 'img-p4-inst-gracey-curettes'], referenceIds: ['ref-lindhe-7e'] },
+      { id: 'perio-fur-step-3', order: 3, titleFa: 'ارزیابی با اکسپلورر ۱۱/۱۲ و شستشوی ناحیه', titleEn: 'Tactile Verification with ODU 11/12 Explorer', explanation: 'لثه شبیه‌سازی را کنار زده یا با سوند ۱۱/۱۲ تمامی دیواره داخلی ریشه‌های منشعب را از نظر باقی‌مانده زبری بررسی کنید.', substeps: ['مقایسه صافی سطح ریشه‌های باکال و پالاتال.'], importantNotes: ['رعایت تکیه‌گاه محکم انگشتی حتی هنگام تغییر زاویه برای دسترسی پالاتال.'], qualityChecks: ['سطح عاری از جرم و زبری در کل تقعرهای بررسی‌شده.'], imageIds: ['img-p5-wm-perio-probing-sites'], referenceIds: ['ref-carranza-13e'] },
     ],
     checkpoints: [
       { id: 'perio-fur-cp-1', title: 'ورود صحیح از سمت پالاتال برای فورکیشن مزیال ماگزیلا', description: 'رعایت آناتومی مسیر سه فورکیشن مولر بالا.', relatedStepIds: ['perio-fur-step-1'], referenceIds: ['ref-carranza-13e'] },
@@ -786,7 +786,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'perio-fur-del-1', title: 'مدل مولر جرم‌گیری‌شده + چارت فورکیشن تکمیل‌شده', description: 'ارزیابی چشمی و لمسی در نواحی فورکیشن.', requiredCount: 1, criteria: ['پاکیزگی کامل سقف فورکیشن'], isMandatory: true, relatedStepIds: ['perio-fur-step-3'] },
     ],
-    images: ['img-p5-svg-perio-probe', 'img-p5-svg-perio-gracey', 'img-p5-wm-perio-calculus-clinical'],
+    images: ['img-cand-065-perio-nabers-probe', 'img-p5-svg-perio-probe', 'img-p5-svg-perio-gracey', 'img-p4-inst-gracey-curettes'],
     referenceIds: ['ref-carranza-13e', 'ref-lindhe-7e'],
     relatedTaskIds: ['perio-furcation-mobility-assessment', 'perio-subgingival-root-planing'],
     contentStatus: 'needs-review',
@@ -842,7 +842,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'perio-pack-del-1', title: 'سگستنت پانسمان‌گذاری‌شده روی مدل پریودنتال', description: 'ارزیابی ثبات، ضخامت و نبودن اضافات اکلوزال.', requiredCount: 1, criteria: ['گیر مکانیکی مناسب و حاشیه صاف'], isMandatory: true, relatedStepIds: ['perio-pack-step-3'] },
     ],
-    images: ['img-perio-anatomy-svg', 'img-p5-svg-os-suture'],
+    images: ['img-cand-066-perio-coe-pak', 'img-perio-anatomy-svg', 'img-p5-svg-os-suture'],
     referenceIds: ['ref-carranza-13e', 'ref-lindhe-7e'],
     relatedTaskIds: ['perio-anatomy-charting', 'os-suturing-knot-tying'],
     contentStatus: 'needs-review',
@@ -898,7 +898,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'perio-spl-del-1', title: 'سگستنت قدامی اسپلینت‌شده روی مدل', description: 'ارزیابی امبرژورهای باز و صافی سطح لینگوال.', requiredCount: 1, criteria: ['آزادی بین‌دندانی و عدم تیزی لبه'], isMandatory: true, relatedStepIds: ['perio-spl-step-3'] },
     ],
-    images: ['img-p5-svg-ortho-wire', 'img-p5-wm-op-composite-clinical'],
+    images: ['img-cand-067-perio-splint', 'img-p5-svg-ortho-wire', 'img-p5-wm-op-composite-clinical'],
     referenceIds: ['ref-carranza-13e', 'ref-lindhe-7e'],
     relatedTaskIds: ['ortho-wire-bending-appliances', 'perio-plaque-index-oral-hygiene'],
     contentStatus: 'needs-review',

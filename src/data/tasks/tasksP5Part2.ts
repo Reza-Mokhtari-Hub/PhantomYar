@@ -59,7 +59,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'ped-ipt-del-1', title: 'مولر شیری درمان‌شده به روش IPT', description: 'تحویل نمونه پس از چک‌کردن پاک‌سازی DEJ و سپس ترمیم نهایی.', requiredCount: 1, criteria: ['حفظ سلامت سقف پالپ'], isMandatory: true, relatedStepIds: ['ped-ipt-step-3'] },
     ],
-    images: ['img-p5-svg-ped-primary', 'img-p5-svg-op-caries-zones', 'img-p5-svg-op-pulp-prot'],
+    images: ['img-cand-087-ped-indirect-pulp-capping', 'img-p5-svg-ped-primary', 'img-p5-svg-op-caries-zones', 'img-p5-svg-op-pulp-prot'],
     referenceIds: ['ref-aapd-pulp-therapy', 'ref-mcdonald-11e', 'ref-aapd-pediatric-manual'],
     relatedTaskIds: ['ped-pulpotomy-bioceramic-sim', 'op-caries-diagnostic-removal'],
     contentStatus: 'needs-review',
@@ -115,7 +115,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'ped-ds-del-1', title: 'فضانگهدار ساخته و پرداخت‌شده روی کست دندانی', description: 'تحویل مدل آزمایشگاهی LLHA/Nance به همراه محاسبه دیستال شو.', requiredCount: 1, criteria: ['دقت خم سیم و پرداخت دکمه'], isMandatory: true, relatedStepIds: ['ped-ds-step-3'] },
     ],
-    images: ['img-p5-svg-ped-space', 'img-ped-ssc-space-svg', 'img-p5-svg-ortho-wire'],
+    images: ['img-cand-088-ped-distal-shoe-nance', 'img-p5-svg-ped-space', 'img-ped-ssc-space-svg', 'img-p5-svg-ortho-wire'],
     referenceIds: ['ref-mcdonald-11e', 'ref-aapd-pediatric-manual', 'ref-pmc-moslemi-2022'],
     relatedTaskIds: ['ped-space-maintainers-band-loop', 'ortho-wire-bending-appliances'],
     contentStatus: 'needs-review',
@@ -171,7 +171,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'ped-tr-del-1', title: 'مدل قدامی اسپلینت‌شده بر پایه اصول IADT', description: 'تحویل نمونه فانتوم آماده ارزیابی انعطاف و صافی.', requiredCount: 1, criteria: ['استقرار ایمن و سطح صاف دکمه‌ها'], isMandatory: true, relatedStepIds: ['ped-tr-step-3'] },
     ],
-    images: ['img-p5-svg-ortho-wire', 'img-p5-wm-op-composite-clinical'],
+    images: ['img-cand-089-ped-trauma-splint', 'img-p5-svg-ortho-wire', 'img-p5-wm-op-composite-clinical'],
     referenceIds: ['ref-aapd-pediatric-manual', 'ref-mcdonald-11e'],
     relatedTaskIds: ['perio-occlusal-splinting-wire', 'op-class-iii-iv-anterior'],
     contentStatus: 'needs-review',
@@ -229,7 +229,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'ortho-bnd-del-1', title: 'دو مولر بندشده و سمان‌شده روی تایپودونت', description: 'تحویل نمونه با سیم تست عبوری درون باکال تیوب.', requiredCount: 2, criteria: ['فیت محکم بند و بازبودن تیوب'], isMandatory: true, relatedStepIds: ['ortho-bnd-step-3'] },
     ],
-    images: ['img-ortho-braces-parts', 'img-p5-wm-ortho-brackets-clinical'],
+    images: ['img-cand-098-ortho-molar-band', 'img-ortho-braces-parts', 'img-p5-wm-ortho-brackets-clinical'],
     referenceIds: ['ref-proffit-6e', 'ref-graber-7e'],
     relatedTaskIds: ['ortho-typodont-brackets', 'ortho-wire-ligature-elastomeric'],
     contentStatus: 'needs-review',
@@ -285,7 +285,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'ortho-ipr-del-1', title: 'جدول ثبت اندازه‌گیری‌های IPR و قوس اصلاح‌شده', description: 'تحویل تایپودونت همراه با گیج تاییدشده.', requiredCount: 1, criteria: ['صحت ابعاد و نبودن پله'], isMandatory: true, relatedStepIds: ['ortho-ipr-step-3'] },
     ],
-    images: ['img-p5-svg-ortho-angle', 'img-op-selective-etch-svg'],
+    images: ['img-cand-099-ortho-ipr-strips', 'img-p5-svg-ortho-angle', 'img-op-selective-etch-svg'],
     referenceIds: ['ref-proffit-6e', 'ref-graber-7e'],
     relatedTaskIds: ['ortho-cast-occlusion-analysis', 'ortho-thermoplastic-retainer-lab'],
     contentStatus: 'needs-review',
@@ -341,7 +341,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'ortho-tb-del-1', title: 'رکورد بایت مومی سه‌بعدی + کست طراحی‌شده توئین‌بلاک', description: 'تحویل مجموعه روی آرتیکولاتور یا با بایت تاییدشده.', requiredCount: 1, criteria: ['ثبات کامل موم و صحت زاویه طراحی'], isMandatory: true, relatedStepIds: ['ortho-tb-step-3'] },
     ],
-    images: ['img-ortho-angle-ii', 'img-p5-svg-ortho-angle', 'img-p5-wm-ortho-hawley-photo'],
+    images: ['img-cand-100-twin-block', 'img-ortho-angle-ii', 'img-p5-svg-ortho-angle', 'img-p5-wm-ortho-hawley-photo'],
     referenceIds: ['ref-graber-7e', 'ref-proffit-6e'],
     relatedTaskIds: ['ortho-cast-occlusion-analysis', 'ortho-hawley-appliance-design'],
     contentStatus: 'needs-review',
@@ -399,7 +399,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'rad-occ-del-1', title: 'چیدمان تاییدشده مانکن DXTTR برای نمای اکلوزال بالا و پایین', description: 'ارزیابی عملی زوایا توسط مربی یا هم‌تیمی.', requiredCount: 2, criteria: ['صحت زاویه تیوب و جهت گیرنده'], isMandatory: true, relatedStepIds: ['rad-occ-step-2'] },
     ],
-    images: ['img-p5-svg-rad-xcp', 'img-p5-svg-rad-slob'],
+    images: ['img-cand-109-rad-occlusal', 'img-p5-svg-rad-xcp', 'img-p5-svg-rad-slob'],
     referenceIds: ['ref-white-pharoah-8e', 'ref-ada-fda-radiography'],
     relatedTaskIds: ['rad-periapical-bitewing', 'rad-slob-localization'],
     contentStatus: 'needs-review',
@@ -455,7 +455,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'rad-psp-del-1', title: 'پلیت آماده اسکن + کاربرگ تحلیل آرتیفکت‌های دیجیتال', description: 'تحویل گزارش تشخیص خطاها به مربی.', requiredCount: 1, criteria: ['صحت دسته‌بندی آرتیفکت‌ها'], isMandatory: true, relatedStepIds: ['rad-psp-step-3'] },
     ],
-    images: ['img-p5-svg-rad-errors', 'img-p5-svg-ic-spaulding'],
+    images: ['img-cand-217-cmos-psp', 'img-p5-svg-rad-errors', 'img-p5-svg-ic-spaulding'],
     referenceIds: ['ref-white-pharoah-8e', 'ref-cdc-dental-2016', 'ref-pmc-elnawawy-2022'],
     relatedTaskIds: ['rad-equipment-protection', 'rad-radiographic-density-contrast'],
     contentStatus: 'needs-review',
@@ -493,8 +493,8 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     ],
     steps: [
       { id: 'rad-cbct-step-1', order: 1, titleFa: 'تفکیک محورهای Axial، Coronal و Sagittal روی مقاطع نمونه', titleEn: 'Axial, Coronal & Sagittal Plane Identification', explanation: 'در تصاویر تمرینی، جهت بالا/پایین، قدامی/خلفی و باکال/لینگوال را برای هر سه پنجره سه‌بعدی نام‌گذاری و پیکان بزنید.', substeps: ['بررسی قرارداد استاندارد نمایش سمت راست تصویر (در برابر چپ بیمار).'], importantNotes: ['اشتباه در چپ و راست (Laterality) در بررسی مقاطع کرونال خطای فاجعه‌آمیزی در بالین ایجاد می‌کند.'], qualityChecks: ['جهت‌یابی ۱۰۰٪ دقیق باکال، لینگوال، راست و چپ در تمام صفحات.'], imageIds: ['img-p5-svg-rad-slob'], referenceIds: ['ref-white-pharoah-8e'] },
-      { id: 'rad-cbct-step-2', order: 2, titleFa: 'ردیابی کانال مندیبولار، کف سینوس و کانال MB2 مولر بالا', titleEn: 'Tracking Mandibular Canal, Sinus & MB2 Orifice', explanation: 'در سری برش‌های کرونال خلفی پایین کورتکس حلقوی کانال عصب آلوئولار تحتانی و در مقطع محوری مولر اول بالا وجود ریشه مزیوباکال دوم (MB2) را مشخص کنید.', substeps: ['تشخیص سوراخ منتال به صورت گسستگی کورتکس باکال در ناحیه پرمولرها.'], importantNotes: ['در برخی نواحی کورتیکاسیون دیواره کانال عصب نازک است؛ ردیابی از سمت خلفی فک (منبع کانال) آسان‌تر است.'], qualityChecks: ['علامت‌گذاری صحیح محل کانال عصب، کف سینوس ماگزیلا و کانال MB2.'], imageIds: ['img-p5-svg-endo-krasner'], referenceIds: ['ref-cohen-12e'] },
-      { id: 'rad-cbct-step-3', order: 3, titleFa: 'تمایز آرتیفکت فلزی Beam Hardening و ارزیابی اندیکاسیون', titleEn: 'Metal Streak Artifact & Diagnostic Indication', explanation: 'نوارهای تیره و روشن ناشی از ترمیم فلزی/گوتاپرکا را از خطوط واقعی شکست ریشه تفکیک کرده و موارد ضروری تجویز CBCT را طبق راهنمای ADA لیست نمایید.', substeps: ['مقایسه خط شکست واقعی که منحصر به دیواره ریشه است با خط ارتیفکتی که به بیرون دندان امتداد می‌یابد.'], importantNotes: ['آرتیفکت سخت‌شدن پرتو در امتداد ترمیم‌های فلزی و ایمپلنت می‌تواند شکست عمودی ریشه را شبیه‌سازی یا پنهان کند.'], qualityChecks: ['تمایز موفق خط ارتیفکت از شکستگی واقعی و ثبت دقیق قوانین تجویز.'], imageIds: ['img-p5-wm-rad-endo-wl'], referenceIds: ['ref-ada-fda-radiography'] },
+      { id: 'rad-cbct-step-2', order: 2, titleFa: 'ردیابی کانال مندیبولار، کف سینوس و کانال MB2 مولر بالا', titleEn: 'Tracking Mandibular Canal, Sinus & MB2 Orifice', explanation: 'در سری برش‌های کرونال خلفی پایین کورتکس حلقوی کانال عصب آلوئولار تحتانی و در مقطع محوری مولر اول بالا وجود ریشه مزیوباکال دوم (MB2) را مشخص کنید.', substeps: ['تشخیص سوراخ منتال به صورت گسستگی کورتکس باکال در ناحیه پرمولرها.'], importantNotes: ['در برخی نواحی کورتیکاسیون دیواره کانال عصب نازک است؛ ردیابی از سمت خلفی فک (منبع کانال) آسان‌تر است.'], qualityChecks: ['علامت‌گذاری صحیح محل کانال عصب، کف سینوس ماگزیلا و کانال MB2.'], imageIds: ['img-p4-rad-cbct-multiplanar'], referenceIds: ['ref-cohen-12e'] },
+      { id: 'rad-cbct-step-3', order: 3, titleFa: 'تمایز آرتیفکت فلزی Beam Hardening و ارزیابی اندیکاسیون', titleEn: 'Metal Streak Artifact & Diagnostic Indication', explanation: 'نوارهای تیره و روشن ناشی از ترمیم فلزی/گوتاپرکا را از خطوط واقعی شکست ریشه تفکیک کرده و موارد ضروری تجویز CBCT را طبق راهنمای ADA لیست نمایید.', substeps: ['مقایسه خط شکست واقعی که منحصر به دیواره ریشه است با خط ارتیفکتی که به بیرون دندان امتداد می‌یابد.'], importantNotes: ['آرتیفکت سخت‌شدن پرتو در امتداد ترمیم‌های فلزی و ایمپلنت می‌تواند شکست عمودی ریشه را شبیه‌سازی یا پنهان کند.'], qualityChecks: ['تمایز موفق خط ارتیفکت از شکستگی واقعی و ثبت دقیق قوانین تجویز.'], imageIds: ['img-p4-rad-cbct-multiplanar'], referenceIds: ['ref-ada-fda-radiography'] },
     ],
     checkpoints: [
       { id: 'rad-cbct-cp-1', title: 'تعیین دقیق جهت‌های باکال/لینگوال و راست/چپ', description: 'عدم جابه‌جایی طرفین در مقاطع کرونال و محوری.', relatedStepIds: ['rad-cbct-step-1'], referenceIds: ['ref-white-pharoah-8e'] },
@@ -511,7 +511,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'rad-cbct-del-1', title: 'کاربرگ نشانه‌گذاری‌شده مقاطع Axial/Coronal/Sagittal', description: 'تحویل برگه شناسایی کانال، سینوس، MB2 و آرتیفکت.', requiredCount: 1, criteria: ['دقت جهت‌یابی و لندمارک‌ها'], isMandatory: true, relatedStepIds: ['rad-cbct-step-3'] },
     ],
-    images: ['img-p5-svg-rad-slob', 'img-p5-wm-rad-endo-wl'],
+    images: ['img-cand-111-cbct-multiplanar', 'img-p4-rad-cbct-multiplanar', 'img-p5-svg-rad-slob'],
     referenceIds: ['ref-white-pharoah-8e', 'ref-ada-fda-radiography', 'ref-cohen-12e'],
     relatedTaskIds: ['rad-landmarks-errors-interpretation', 'endo-canal-morphology-classification'],
     contentStatus: 'needs-review',
@@ -569,7 +569,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'anat-can-del-1', title: 'مدل موم یا صابون تراش‌خورده کانین بالا (#13)', description: 'تحویل همراه با برگه اندازه‌گیری‌های کولیس.', requiredCount: 1, criteria: ['دقت ابعادی و شاخص‌های پالاتال/لبیال'], isMandatory: true, relatedStepIds: ['anat-can-step-3'] },
     ],
-    images: ['img-p5-svg-anat-cross', 'img-anat-incisor-section-svg'],
+    images: ['img-cand-120-anat-canine-carving', 'img-p5-svg-anat-cross', 'img-anat-incisor-section-svg'],
     referenceIds: ['ref-wheelers-11e', 'ref-woelfel-9e'],
     relatedTaskIds: ['anat-anterior-premolar-carving', 'anat-anterior-tooth-identification'],
     contentStatus: 'needs-review',
@@ -607,7 +607,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     ],
     steps: [
       { id: 'anat-mxm-step-1', order: 1, titleFa: 'ترسیم هندسه لوزی‌شکل اکلوزال، Oblique Ridge و فوساها', titleEn: 'Rhomboidal Occlusal Geometry & Oblique Ridge Mapping', explanation: 'روی مدل و نقشه، چهار کاسپ اصلی، زاویه حاده MB/DL، دو فوسای اصلی (Central و Distal) و برجستگی مایل بین کاسپ MP و DB را مشخص کنید.', substeps: ['مقایسه ابعاد و شیار کارابلی روی سطح مزیولینگوال کاسپ MP.'], importantNotes: ['برجستگی مایل تنها در مسیر شیار Transverse به صورت کم‌عمق عبور می‌کند و نباید کاملاً بریده شود.'], qualityChecks: ['تشخیص ۱۰۰٪ دقیق چهار فوسا (Central, Distal, Mesial/Distal Triangular) و Oblique Ridge.'], imageIds: ['img-p5-svg-anat-max-molar'], referenceIds: ['ref-wheelers-11e'] },
-      { id: 'anat-mxm-step-2', order: 2, titleFa: 'اندازه‌گیری طول تنه ریشه و مدخل‌های سه‌گانه فورکیشن', titleEn: 'Root Trunk Height & Trifurcation Inlet Measurement', explanation: 'فاصله CEJ تا محل انشعاب را در سه سطح باکال (~۴ م‌م)، مزیال (~۳ م‌م) و دیستال (~۵ م‌م) با پروب اندازه‌گیری و تقعر ریشه MB را ثبت کنید.', substeps: ['مقایسه تنه کوتاه‌تر مزیالی و باکال با تنه بلندتر دیستالی و پالاتال.'], importantNotes: ['نزدیک‌ترین فورکیشن به CEJ، فورکیشن مزیوپالاتال یا باکال است و ریشه پالاتال بلندترین و عریض‌ترین ریشه است.'], qualityChecks: ['ثبت دقیق ابعاد سه تنه ریشه و انحنای پالاتال-باکال ریشه پالاتال.'], imageIds: ['img-p5-wm-anat-molar-section'], referenceIds: ['ref-woelfel-9e'] },
+      { id: 'anat-mxm-step-2', order: 2, titleFa: 'اندازه‌گیری طول تنه ریشه و مدخل‌های سه‌گانه فورکیشن', titleEn: 'Root Trunk Height & Trifurcation Inlet Measurement', explanation: 'فاصله CEJ تا محل انشعاب را در سه سطح باکال (~۴ م‌م)، مزیال (~۳ م‌م) و دیستال (~۵ م‌م) با پروب اندازه‌گیری و تقعر ریشه MB را ثبت کنید.', substeps: ['مقایسه تنه کوتاه‌تر مزیالی و باکال با تنه بلندتر دیستالی و پالاتال.'], importantNotes: ['نزدیک‌ترین فورکیشن به CEJ، فورکیشن مزیوپالاتال یا باکال است و ریشه پالاتال بلندترین و عریض‌ترین ریشه است.'], qualityChecks: ['ثبت دقیق ابعاد سه تنه ریشه و انحنای پالاتال-باکال ریشه پالاتال.'], imageIds: ['img-p4-anat-root-cross-sections'], referenceIds: ['ref-woelfel-9e'] },
       { id: 'anat-mxm-step-3', order: 3, titleFa: 'بازسازی مومی Oblique Ridge و تقابل با مولر پایین', titleEn: 'Oblique Ridge Wax-Up & Functional Contact Check', explanation: 'برجستگی مایل و شیارهای فرعی یک نیمه‌اکلوزال بریده‌شده را با تکنیک اضافه‌کردن موم رنگی بازسازی کنید تا در آرتیکولاتور تماس B روی شیب کار کند.', substeps: ['بررسی آزادبودن مسیر عبور کاسپ‌های مقابل از شیارها (Excursive Freedom).'], importantNotes: ['مرتفع‌شدن بیش از حد Oblique Ridge تداخل بالانسینگ مخرب ایجاد می‌کند.'], qualityChecks: ['تقارن ریج مایل با مدل مرجع و تماس‌های متعادل سه‌نقطه‌ای.'], imageIds: ['img-p5-svg-anat-occlusion'], referenceIds: ['ref-okeson-8e'] },
     ],
     checkpoints: [
@@ -625,7 +625,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'anat-mxm-del-1', title: 'مدل واکس‌آپ‌شده مولر اول بالا + برگه اندازه‌گیری تنه ریشه', description: 'تحویل نمونه با نمایش لندمارک‌های پنج‌گانه.', requiredCount: 1, criteria: ['صحت Oblique Ridge و جدول ابعاد ریشه'], isMandatory: true, relatedStepIds: ['anat-mxm-step-3'] },
     ],
-    images: ['img-p5-svg-anat-max-molar', 'img-p5-svg-anat-occlusion', 'img-p5-wm-anat-molar-section'],
+    images: ['img-cand-121-anat-max-molar', 'img-p5-svg-anat-max-molar', 'img-p5-svg-anat-occlusion', 'img-p4-anat-root-cross-sections'],
     referenceIds: ['ref-wheelers-11e', 'ref-woelfel-9e', 'ref-okeson-8e'],
     relatedTaskIds: ['anat-molar-morphology-waxup', 'perio-furcation-scaling-techniques'],
     contentStatus: 'needs-review',
@@ -681,7 +681,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'anat-pp-del-1', title: 'کاربرگ مقایسه شیری-دائمی + جدول تبدیل FDI/Universal', description: 'تحویل کاربرگ تکمیل‌شده پس از معاینه مدل مختلط.', requiredCount: 1, criteria: ['دقت بالا در تبدیل و افتراق مولرها'], isMandatory: true, relatedStepIds: ['anat-pp-step-3'] },
     ],
-    images: ['img-p5-svg-ped-primary', 'img-p5-svg-anat-numbering', 'img-ped-primary-chart-svg'],
+    images: ['img-cand-122-anat-primary-table', 'img-p5-svg-ped-primary', 'img-p5-svg-anat-numbering', 'img-ped-primary-chart-svg'],
     referenceIds: ['ref-wheelers-11e', 'ref-mcdonald-11e', 'ref-fdi-iso3950'],
     relatedTaskIds: ['anat-numbering-landmarks', 'ped-morphology-cavity'],
     contentStatus: 'needs-review',
@@ -739,7 +739,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'mat-pvs-del-1', title: 'قالب PVS دو مرحله‌ای یا یک‌مرحله‌ای تاییدشده', description: 'تحویل قالب به مربی برای بازرسی خط خاتمه و آزادسازی جهت ریختن دای.', requiredCount: 1, criteria: ['ثبت تمیز مارجین و نبودن چسبندگی لاتکس'], isMandatory: true, relatedStepIds: ['mat-pvs-step-3'] },
     ],
-    images: ['img-p5-svg-fp-cord', 'img-p4-mat-elastomer-properties-table'],
+    images: ['img-cand-131-mat-putty-wash', 'img-p5-svg-fp-cord', 'img-p4-mat-elastomer-properties-table'],
     referenceIds: ['ref-phillips-13e', 'ref-craig-14e', 'ref-rosenstiel-6e'],
     relatedTaskIds: ['mat-elastomer-waxes-acrylic', 'fp-impressions-retraction-cord'],
     contentStatus: 'needs-review',
@@ -795,7 +795,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'mat-die-del-1', title: 'کست بخش‌بندی‌شده با دای دیچ‌شده و پیندکس‌شده', description: 'تحویل مدل به همراه دای آماده واکس‌آپ روکش.', requiredCount: 1, criteria: ['ثبات در بیس و وضوح خط خاتمه'], isMandatory: true, relatedStepIds: ['mat-die-step-3'] },
     ],
-    images: ['img-p4-mat-gypsum-stone-cast', 'img-fp-finish-lines-svg'],
+    images: ['img-cand-132-mat-pindex-die', 'img-p4-mat-gypsum-stone-cast', 'img-fp-finish-lines-svg'],
     referenceIds: ['ref-phillips-13e', 'ref-rosenstiel-6e', 'ref-craig-14e'],
     relatedTaskIds: ['mat-alginate-gypsum', 'fp-bridge-provisional-die'],
     contentStatus: 'needs-review',
@@ -851,7 +851,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'mat-shd-del-1', title: 'دو نمونه تست رنگ و لایه‌گذاری عاج/مینا + فرم تشخیص شید', description: 'مقایسه علمی در مقابل نور طبیعی و چراغ آزمایشگاه.', requiredCount: 2, criteria: ['محوشدن خط شکست و کنترل خاکستری‌نشدن'], isMandatory: true, relatedStepIds: ['mat-shd-step-3'] },
     ],
-    images: ['img-p5-wm-op-composite-clinical', 'img-op-composite-layering-svg'],
+    images: ['img-cand-133-mat-vita-shade', 'img-p5-wm-op-composite-clinical', 'img-op-composite-layering-svg'],
     referenceIds: ['ref-phillips-13e', 'ref-summitt-4e', 'ref-craig-14e'],
     relatedTaskIds: ['mat-composites-cements', 'op-class-iii-iv-anterior'],
     contentStatus: 'needs-review',
@@ -1062,7 +1062,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     steps: [
       { id: 'erg-vis-step-1', order: 1, titleFa: 'اندازه‌گیری دقیق Working Distance در حالت نشسته استاندارد', titleEn: 'Neutral Posture Working Distance Measurement', explanation: 'با گردن کاملاً صاف و آرنج‌های چسبیده به پهلو، فاصله از پل بینی تا دندان هدف را وقتی دست‌ها در پوسچر کار هستند اندازه بگیرید.', substeps: ['تکرار اندازه‌گیری ۳ مرتبه برای ثبت میانگین واقعی (معمولاً ۳۵ تا ۴۲ سانتی‌متر).'], importantNotes: ['خرید لوپ با فاصله کاری کوتاه‌تر از اندام واقعی شما باعث قوزکردن همیشگی می‌شود.'], qualityChecks: ['فاصله ثبت‌شده با دید واضح و ساعد افقی سازگار است.'], imageIds: ['img-p5-svg-erg-posture'], referenceIds: ['ref-pmc-talpos-2022'] },
       { id: 'erg-vis-step-2', order: 2, titleFa: 'تنظیم زاویه Declination عدسی/آینه و تست خوانش مقیاس میلی‌متری', titleEn: 'Declination Angle Check & Fine Target Reading', explanation: 'حین نگاه‌کردن از بالای چشمان به سمت دندان بدون خم‌کردن چانه به سینه، زاویه لولا یا تنظیم قاب را چک و خطوط ۰٫۵ میلی‌متری تست را روی مدل بخوانید.', substeps: ['هماهنگ‌کردن هم‌گرایی دو چشم (IPD) برای نبودن تصویر دوتایی.'], importantNotes: ['تصویر دوتایی یا تاری حاشیه پس از ۵ دقیقه نشانه تنظیم ناصحیح فاصله مردمک (IPD) یا فاصله کار است.'], qualityChecks: ['دید تیز و تک‌تصویری بدون خم‌کردن سر بیش از ۱۵ تا ۲۰ درجه.'], imageIds: ['img-p4-erg-posture-neutral-angles'], referenceIds: ['ref-modern-dental-14e'] },
-      { id: 'erg-vis-step-3', order: 3, titleFa: 'کاهش تابش خیره‌کننده و تمرین قانون ۲۰-۲۰-۲۰', titleEn: 'Glare Control & 20-20-20 Visual Recovery Drill', explanation: 'شدت چراغ را روی کار متمرکز کرده (پرهیز از بازتاب سفید شدید روی تایپودونت خیس) و هر ۲۰ دقیقه ۲۰ ثانیه به نقطه‌ای در فاصله ۶ متری نگاه کنید.', substeps: ['استفاده از فیلتر نارنجی لایت‌کیور روی لوپ هنگام کار با رزین کامپوزیت.'], importantNotes: ['تابش چراغ یونیت مستقیم روی رزین کامپوزیت باعث سفت‌شدن زودهنگام ماده در حفره می‌شود.'], qualityChecks: ['عدم خیرگی چشم، فیلتر محافظ و رعایت وقفه‌های استراحت چشمی.'], imageIds: ['img-p5-wm-inst-mirror-explorer'], referenceIds: ['ref-pmc-khan-2013'] },
+      { id: 'erg-vis-step-3', order: 3, titleFa: 'کاهش تابش خیره‌کننده و تمرین قانون ۲۰-۲۰-۲۰', titleEn: 'Glare Control & 20-20-20 Visual Recovery Drill', explanation: 'شدت چراغ را روی کار متمرکز کرده (پرهیز از بازتاب سفید شدید روی تایپودونت خیس) و هر ۲۰ دقیقه ۲۰ ثانیه به نقطه‌ای در فاصله ۶ متری نگاه کنید.', substeps: ['استفاده از فیلتر نارنجی لایت‌کیور روی لوپ هنگام کار با رزین کامپوزیت.'], importantNotes: ['تابش چراغ یونیت مستقیم روی رزین کامپوزیت باعث سفت‌شدن زودهنگام ماده در حفره می‌شود.'], qualityChecks: ['عدم خیرگی چشم، فیلتر محافظ و رعایت وقفه‌های استراحت چشمی.'], imageIds: ['img-erg-phantom-head', 'img-inst-dental-mirror'], referenceIds: ['ref-pmc-khan-2013'] },
     ],
     checkpoints: [
       { id: 'erg-vis-cp-1', title: 'اندازه دقیق Working Distance متناسب با قد اپراتور', description: 'بدون خم‌شدن تنه یا گردن برای واضح‌شدن فوکوس.', relatedStepIds: ['erg-vis-step-1'], referenceIds: ['ref-pmc-talpos-2022'] },
@@ -1079,7 +1079,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'erg-vis-del-1', title: 'کارت تنظیم فاصله کاری و چک‌لیست بینایی ارگونومیک', description: 'ثبت Working Distance، زاویه نگاه و سلامت فوکوس.', requiredCount: 1, criteria: ['هم‌خوانی فاصله کار با پوسچر خنثی'], isMandatory: true, relatedStepIds: ['erg-vis-step-3'] },
     ],
-    images: ['img-p5-svg-erg-posture', 'img-p4-erg-posture-neutral-angles'],
+    images: ['img-cand-153-erg-loupes-declination', 'img-p5-svg-erg-posture', 'img-p4-erg-posture-neutral-angles'],
     referenceIds: ['ref-pmc-talpos-2022', 'ref-modern-dental-14e', 'ref-pmc-khan-2013'],
     relatedTaskIds: ['erg-magnification-lighting-setup', 'erg-microbreaks-stretching-lab'],
     contentStatus: 'needs-review',
@@ -1118,7 +1118,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     steps: [
       { id: 'erg-mot-step-1', order: 1, titleFa: 'تشکیل مثلث پایدار Modified Pen Grasp و بررسی فشار شست', titleEn: 'Modified Pen Grasp & Tactile Pressure Check', explanation: 'گردن ابزار را روی لبه جانبی پد انگشت میانی قرار داده و شست و سبابه را به‌صورت گرد و ریلکس مقابل هم نگه دارید (بدون قفل‌شدن مفصل).', substeps: ['فشار ملایم جهت حفظ حس لمس (Tactile Sensitivity) بدون سفیدشدن بند انگشتان.'], importantNotes: ['سفیدشدن بند اول انگشت سبابه نشان‌دهنده چنگ‌زدن بیش از حد (Death Grip) است.'], qualityChecks: ['انگشتان خمیده با انحنای ملایم C-شکل و پد میانی دقیقاً روی Shank قرار دارد.'], imageIds: ['img-p5-svg-erg-grasp'], referenceIds: ['ref-modern-dental-14e'] },
       { id: 'erg-mot-step-2', order: 2, titleFa: 'تمرین ردیابی خطوط چهار ربع با تغییر فولکروم نزدیک', titleEn: '4-Quadrant Fulcrum Tracking Drill', explanation: 'با نوک اکسپلورر بدون بلندکردن تکیه‌گاه انگشت حلقه، تمام خطوط راهنمای سطوح باکال و پالاتال هر چهار کوادرانت را (بالا با دید غیرمستقیم آینه) دنبال کنید.', substeps: ['انتخاب دندان تکیه‌گاه خشک بر روی همان قوس در فاصله ۱ تا ۲ دندانی.'], importantNotes: ['فولکروم کردن روی لب، گونه یا دندان‌های لق فک مقابل ثبات ابزار را به‌شدت کاهش می‌دهد.'], qualityChecks: ['ثبات پیوسته انگشت حلقه در طول حرکت و نبود لغزش ناخواسته نوک سوند.'], imageIds: ['img-p4-erg-finger-rests-grasps'], referenceIds: ['ref-carranza-13e'] },
-      { id: 'erg-mot-step-3', order: 3, titleFa: 'رولینگ دسته و حرکت یکپارچه مچ-ساعد در زوایای دندان', titleEn: 'Instrument Rolling & Wrist-Forearm Activation', explanation: 'حین عبور از زاویه خطی دیستوباکال به دیستال مولر اول، دسته ابزار را بین شست و سبابه چرخانده (Rolling) و با حرکت کل ساعد پیشروی کنید.', substeps: ['کنترل هم‌زمان موقعیت آینه در دست غیرعامل بدون برخورد به هندپیس.'], importantNotes: ['رول‌نکردن دسته سبب از دست‌رفتن انطباق نوک ابزار در گوشه‌های تاج می‌شود.'], qualityChecks: ['چرخش روان و یکپارچه نوک ابزار همراه با حفظ تماس مداوم تکیه‌گاه.'], imageIds: ['img-p5-wm-inst-mirror-explorer'], referenceIds: ['ref-modern-dental-14e'] },
+      { id: 'erg-mot-step-3', order: 3, titleFa: 'رولینگ دسته و حرکت یکپارچه مچ-ساعد در زوایای دندان', titleEn: 'Instrument Rolling & Wrist-Forearm Activation', explanation: 'حین عبور از زاویه خطی دیستوباکال به دیستال مولر اول، دسته ابزار را بین شست و سبابه چرخانده (Rolling) و با حرکت کل ساعد پیشروی کنید.', substeps: ['کنترل هم‌زمان موقعیت آینه در دست غیرعامل بدون برخورد به هندپیس.'], importantNotes: ['رول‌نکردن دسته سبب از دست‌رفتن انطباق نوک ابزار در گوشه‌های تاج می‌شود.'], qualityChecks: ['چرخش روان و یکپارچه نوک ابزار همراه با حفظ تماس مداوم تکیه‌گاه.'], imageIds: ['img-inst-dental-mirror', 'img-p5-wm-inst-probe-clinical'], referenceIds: ['ref-modern-dental-14e'] },
     ],
     checkpoints: [
       { id: 'erg-mot-cp-1', title: 'وضعیت صحیح انگشت میانی و فقدان چنگ‌زدن افراطی', description: 'پد میانی روی گردن ابزار و نداشتن سفیدشدگی مفصل شست.', relatedStepIds: ['erg-mot-step-1'], referenceIds: ['ref-modern-dental-14e'] },
@@ -1135,7 +1135,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'erg-mot-del-1', title: 'تایید عملی ردیابی ۴ ربع + خودارزیابی چرخش ابزار', description: 'اجرای زنده ۵ دقیقه‌ای زیر نظر هم‌گروهی/مربی.', requiredCount: 1, criteria: ['ثبات فولکروم و نرمی چرخش مچ'], isMandatory: true, relatedStepIds: ['erg-mot-step-3'] },
     ],
-    images: ['img-p5-svg-erg-grasp', 'img-p4-erg-finger-rests-grasps', 'img-p5-wm-inst-mirror-explorer'],
+    images: ['img-cand-154-erg-phantom-grasp', 'img-p5-svg-erg-grasp', 'img-p4-erg-finger-rests-grasps', 'img-inst-dental-mirror'],
     referenceIds: ['ref-modern-dental-14e', 'ref-carranza-13e'],
     relatedTaskIds: ['erg-finger-rest-grasps', 'erg-indirect-vision-transfer'],
     contentStatus: 'needs-review',

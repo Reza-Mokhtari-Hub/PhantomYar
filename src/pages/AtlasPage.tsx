@@ -379,6 +379,7 @@ export const AtlasPage: React.FC = () => {
                       src={primaryImage.localPath}
                       alt={primaryImage.altFa}
                       draggable={false}
+                      referrerPolicy="no-referrer"
                       className="max-h-[420px] w-auto object-contain mx-auto"
                     />
                     {activePlate.supportsHotspots &&
@@ -442,6 +443,7 @@ export const AtlasPage: React.FC = () => {
                       <img
                         src={comparisonImage.localPath}
                         alt={comparisonImage.altFa}
+                        referrerPolicy="no-referrer"
                         className="max-h-[340px] w-auto object-contain"
                       />
                     ) : (
@@ -592,6 +594,7 @@ export const AtlasPage: React.FC = () => {
             <img
               src={primaryImage.localPath}
               alt={primaryImage.altFa}
+              referrerPolicy="no-referrer"
               className="max-h-full max-w-full object-contain"
             />
           </div>

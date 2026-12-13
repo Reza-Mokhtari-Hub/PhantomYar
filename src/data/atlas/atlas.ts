@@ -5460,7 +5460,7 @@ export const ATLAS_ITEMS: AtlasItem[] = [
     "titleFa": "آینه دهانی دید غیرمستقیم و کنارزدن بافت",
     "titleEn": "Front-Surface Dental Mouth Mirror",
     "descriptionFa": "کاربرد آینه دهانی در ارگونومی دندانپزشکی برای دید غیرمستقیم، بازتاب نور، کنارزدن زبان/گونه و ترانزایلومینیشن.",
-    "imageId": "img-p5-wm-inst-mirror-explorer",
+    "imageId": "img-inst-dental-mirror",
     "supportsHotspots": false,
     "structuredCallouts": [
       {

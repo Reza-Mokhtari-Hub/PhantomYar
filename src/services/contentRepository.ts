@@ -300,18 +300,20 @@ export class ContentRepository {
       const img = this.imageById.get(id);
       if (img) results.push(img);
     }
-    return results.sort((a, b) => a.order - b.order);
+    return results;
   }
 
   getImagesForTask(taskId: string): EducationalImage[] {
     const task = this.taskById.get(taskId);
-    const byTaskProp = this.imagesByTaskId.get(taskId) ?? [];
+    const byTaskProp = (this.imagesByTaskId.get(taskId) ?? [])
+      .slice()
+      .sort((a, b) => a.order - b.order);
     const byTaskIds = task ? this.getImagesByIds(task.images) : [];
     const merged = new Map<string, EducationalImage>();
     for (const img of [...byTaskIds, ...byTaskProp]) {
       merged.set(img.id, img);
     }
-    return Array.from(merged.values()).sort((a, b) => a.order - b.order);
+    return Array.from(merged.values());
   }
 
   getImagesForStep(taskId: string, stepId: string): EducationalImage[] {

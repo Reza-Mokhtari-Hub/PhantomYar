@@ -1095,7 +1095,7 @@ export const KNOWLEDGE_QUESTIONS_PART_1: KnowledgeCheckQuestion[] = [
     explanationFa:
       'رزین آکریلی صلب در آندرکات‌های ناخواسته زیر طوق دندان‌ها قفل می‌شود؛ بنابراین آندرکات‌های غیراستفاده حتماً پیش از ساخت بیس با موم بلاک‌اوت می‌شوند.',
     relatedTaskId: 'rpd-acrylic-interim-partial',
-    relatedImageId: 'img-p4-rpd-tissue-fitting-surface-744',
+    relatedImageId: 'img-p4-rpd-acrylic-partial-base-741',
     referenceIds: ['ref-mccracken-13e'],
   },
   {
