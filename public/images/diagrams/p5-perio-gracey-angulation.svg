@@ -1,48 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Gracey Curette Blade-to-Tooth Angulation (0° vs 70° vs >90°)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Gracey Curette Subgingival Angulation (Insertion, Scaling, Trauma Risk)">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Gracey Curette Blade-to-Tooth Angulation (0° vs 70° vs >90°)</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">زوایای کاربردی کورت گریسی (۰° ورود، ۷۰–۸۰° اسکیلینگ، >۹۰° تروما)</text>
-  <g transform="translate(0,0)">
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Gracey Curette Subgingival Angulation (Insertion, Scaling, Trauma Risk)</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">زاویه‌گذاری کورت گریسی در پاکت پریودنتال (ورود، جرم‌گیری و تروما)</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Three panels -->
+    <rect x="34" y="84" width="232" height="278" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="150" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">1. Insertion (0°–20°)</text>
+    <rect x="284" y="84" width="232" height="278" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.8"/>
+    <text x="400" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#0F766E">2. Scaling (70°–80°)</text>
+    <rect x="534" y="84" width="232" height="278" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="650" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">3. Trauma Risk (&gt;90°)</text>
     
-      <rect x="170" y="130" width="55" height="210" rx="8" fill="#FEF9C3" stroke="#0F2544" stroke-width="2"/>
-      <line x1="230" y1="130" x2="230" y2="275" stroke="#0F766E" stroke-width="4"/>
-      <rect x="370" y="130" width="55" height="210" rx="8" fill="#FEF9C3" stroke="#0F2544" stroke-width="2"/>
-      <line x1="425" y1="210" x2="485" y2="170" stroke="#0F766E" stroke-width="5"/>
-      <rect x="570" y="130" width="55" height="210" rx="8" fill="#FEF9C3" stroke="#0F2544" stroke-width="2"/>
-      <line x1="625" y1="210" x2="685" y2="250" stroke="#DC2626" stroke-width="5"/>
+        <!-- Root & Enamel -->
+        <path d="M70,125 L115,125 L115,340 L70,340 Z" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+        <path d="M70,125 L115,125 L115,195 L70,195 Z" fill="url(#gradEnamel)" stroke="#334155" stroke-width="1.5"/>
+        <!-- Gingival pocket wall -->
+        <path d="M160,165 Q145,165 140,210 L135,300 Q125,320 115,318 L115,345 L180,345 L180,165 Z" fill="url(#gradGingiva)" stroke="#BE123C" stroke-width="1.4"/>
+        <!-- Subgingival calculus nodule -->
+        <path d="M115,252 Q127,260 115,272 Z" fill="#78350F"/>
+        
+        <!-- Root & Enamel -->
+        <path d="M320,125 L365,125 L365,340 L320,340 Z" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+        <path d="M320,125 L365,125 L365,195 L320,195 Z" fill="url(#gradEnamel)" stroke="#334155" stroke-width="1.5"/>
+        <!-- Gingival pocket wall -->
+        <path d="M410,165 Q395,165 390,210 L385,300 Q375,320 365,318 L365,345 L430,345 L430,165 Z" fill="url(#gradGingiva)" stroke="#BE123C" stroke-width="1.4"/>
+        <!-- Subgingival calculus nodule -->
+        <path d="M365,252 Q377,260 365,272 Z" fill="#78350F"/>
+        
+        <!-- Root & Enamel -->
+        <path d="M570,125 L615,125 L615,340 L570,340 Z" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+        <path d="M570,125 L615,125 L615,195 L570,195 Z" fill="url(#gradEnamel)" stroke="#334155" stroke-width="1.5"/>
+        <!-- Gingival pocket wall -->
+        <path d="M660,165 Q645,165 640,210 L635,300 Q625,320 615,318 L615,345 L680,345 L680,165 Z" fill="url(#gradGingiva)" stroke="#BE123C" stroke-width="1.4"/>
+        <!-- Subgingival calculus nodule -->
+        <path d="M615,252 Q627,260 615,272 Z" fill="#78350F"/>
+        
+    <!-- Panel 1 Blade: 0-15 deg nearly parallel -->
+    <polygon points="122,226 128,226 125,256 120,256" fill="#0F2544"/>
+    <line x1="125" y1="226" x2="128" y2="140" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+    <text x="150" y="334" text-anchor="middle" font-size="10.5" fill="#1D4ED8">Glides past calculus cleanly</text>
+
+    <!-- Panel 2 Blade: 70-80 deg face-to-root -->
+    <polygon points="366,246 392,238 390,250 366,254" fill="#0F766E"/>
+    <line x1="390" y1="242" x2="386" y2="140" stroke="#0F2544" stroke-width="4" stroke-linecap="round"/>
+    <path d="M366,225 A20,20 0 0,1 384,240" fill="none" stroke="#0F766E" stroke-width="2"/>
+    <text x="408" y="218" font-size="11" font-weight="700" fill="#0F766E">70°–80°</text>
+    <text x="400" y="334" text-anchor="middle" font-size="10.5" fill="#0F766E">Engages calculus effectively</text>
+
+    <!-- Panel 3 Blade: >90 deg cutting soft tissue wall -->
+    <polygon points="618,244 642,262 636,270 615,250" fill="#DC2626"/>
+    <line x1="636" y1="262" x2="646" y2="140" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+    <text x="650" y="334" text-anchor="middle" font-size="10.5" fill="#DC2626">Gouges root / tears pocket</text>
     
   </g>
-  
-    <g transform="translate(200,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(416,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(624,225)">
-      <circle r="13" fill="#DC2626" opacity="0.18"/>
-      <circle r="9" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">0° Pocket Insertion — ورود به پاکت (۰ تا ۲۰ درجه)</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">70–80° Scaling Angulation — زاویه کاری ایده‌آل (۷۰–۸۰°)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#DC2626"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">>90° Soft-Tissue Trauma Risk — زاویه باز (>۹۰° خطر کورتاژ بافت نرم)</text>
-    </g>
+  <g transform="translate(125,240)">
+    <circle r="13" fill="#1D4ED8" opacity="0.22"/>
+    <circle r="9.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(378,244)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(630,256)">
+    <circle r="13" fill="#DC2626" opacity="0.22"/>
+    <circle r="9.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#1D4ED8"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">0° Insertion — ورود به پاکت (۰ تا ۲۰ درجه)</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">70–80° Work — زاویه کاری ایده‌آل (۷۰–۸۰°)</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#DC2626"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">&gt;90° Trauma — زاویه باز (&gt;۹۰° ترومای بافت نرم)</text>
+  </g>
 </svg>

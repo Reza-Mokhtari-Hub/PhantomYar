@@ -1,53 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="One-Handed Needle Recapping Scoop & Sharps Disposal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Dental Sharps &amp; Needle Safety (No Two-Handed Recap, Scoop, 3/4 Limit)">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">One-Handed Needle Recapping Scoop & Sharps Disposal</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">تکنیک یک‌دستی درپوش‌گذاری سرنگ (One-Handed Scoop) و باکس تیز</text>
-  <g transform="translate(0,0)">
-    
-      <rect x="70" y="105" width="205" height="250" rx="14" fill="#EFF6FF" stroke="#0F2544" stroke-width="2"/>
-      <rect x="298" y="105" width="205" height="250" rx="14" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
-      <rect x="526" y="105" width="205" height="250" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
-      <text x="172" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#0F2544">Never Two-Handed Recap</text>
-      <text x="400" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#0F766E">One-Handed Tray Scoop</text>
-      <text x="628" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#D97706">3/4 Full Sharps Box Limit</text>
-      <line x1="275" y1="225" x2="298" y2="225" stroke="#334155" stroke-width="3"/>
-      <line x1="503" y1="225" x2="526" y2="225" stroke="#334155" stroke-width="3"/>
-      <circle cx="172" cy="270" r="34" fill="#FFFFFF" stroke="#0F2544" stroke-width="2.5"/>
-      <rect x="366" y="236" width="68" height="68" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.5"/>
-      <polygon points="628,232 666,304 590,304" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Dental Sharps &amp; Needle Safety (No Two-Handed Recap, Scoop, 3/4 Limit)</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">ایمنی سوزن و وسایل تیز (ممنوعیت درپوش‌گذاری دو دستی و ظرف شارپز)</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Panel 1: NEVER Two-Handed Recap -->
+    <rect x="34" y="88" width="232" height="270" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.6"/>
+    <text x="150" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">1. NEVER Two-Handed Recap</text>
+    <line x1="65" y1="215" x2="145" y2="215" stroke="#475569" stroke-width="6"/>
+    <polygon points="168,207 215,215 168,223" fill="#CBD5E1" stroke="#334155" stroke-width="1.6"/>
+    <!-- Big Red Forbidden circle-slash -->
+    <circle cx="150" cy="215" r="44" fill="none" stroke="#DC2626" stroke-width="5"/>
+    <line x1="118" y1="183" x2="182" y2="247" stroke="#DC2626" stroke-width="5"/>
+    <text x="150" y="310" text-anchor="middle" font-size="10.5" font-weight="700" fill="#DC2626">#1 Cause of Needlestick Injury</text>
+
+    <!-- Panel 2: One-Handed Scoop Technique -->
+    <rect x="284" y="88" width="232" height="270" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+    <text x="400" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#0F766E">2. One-Handed Scoop Method</text>
+    <!-- Flat tray surface -->
+    <rect x="308" y="246" width="184" height="12" rx="3" fill="#CBD5E1"/>
+    <!-- Cap resting flat on tray -->
+    <polygon points="435,230 486,236 486,244 435,246" fill="#99F6E4" stroke="#0F766E" stroke-width="1.8"/>
+    <!-- Syringe scooping into cap with one hand -->
+    <line x1="316" y1="205" x2="432" y2="238" stroke="#0F2544" stroke-width="5"/>
+    <path d="M375,188 Q415,198 426,216" fill="none" stroke="#0F766E" stroke-width="2.5" marker-end="url(#arrTeal)"/>
+    <text x="400" y="310" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">Cap lies flat on tray; zero other hand</text>
+
+    <!-- Panel 3: 3/4 Full Sharps Box Limit -->
+    <rect x="534" y="88" width="232" height="270" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+    <text x="650" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#B45309">3. 3/4 Full Sharps Limit</text>
+    <rect x="598" y="146" width="104" height="132" rx="8" fill="#FEF08A" stroke="#DC2626" stroke-width="2.4"/>
+    <rect x="592" y="136" width="116" height="16" rx="4" fill="#DC2626"/>
+    <!-- 3/4 Fill limit dashed line -->
+    <line x1="598" y1="184" x2="702" y2="184" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <text x="650" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#DC2626">MAX 3/4 FILL</text>
+    <text x="650" y="232" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">Puncture-Proof</text>
+    <text x="650" y="310" text-anchor="middle" font-size="10.5" fill="#B45309">Seal &amp; replace at 3/4 capacity</text>
     
   </g>
-  
-    <g transform="translate(184,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(400,225)">
-      <circle r="13" fill="#D97706" opacity="0.18"/>
-      <circle r="9" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(616,225)">
-      <circle r="13" fill="#0F2544" opacity="0.18"/>
-      <circle r="9" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Never Two-Handed Recap — Never Two-Handed Recap</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#D97706"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">One-Handed Tray Scoop — One-Handed Tray Scoop</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F2544"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">3/4 Full Sharps Box Limit — 3/4 Full Sharps Box Limit</text>
-    </g>
+  <g transform="translate(150,215)">
+    <circle r="13" fill="#DC2626" opacity="0.22"/>
+    <circle r="9.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(415,232)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(650,184)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#DC2626"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">No Two-Handed Recap — ممنوعیت درپوش‌گذاری دو دستی</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">One-Handed Scoop — تکنیک تک‌دستی روی سینی</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">3/4 Sharps Box Limit — حد مجاز پرشدن سه-چهارم ظرف</text>
+  </g>
 </svg>

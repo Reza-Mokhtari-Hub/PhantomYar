@@ -1,55 +1,110 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Anterior Endodontic Access & Lingual Shoulder Removal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Anterior Endodontic Access &amp; Lingual Shoulder Removal">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Anterior Endodontic Access & Lingual Shoulder Removal</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">حفره دسترسی دندان قدامی و حذف شانه لینگوال</text>
-  <g transform="translate(0,0)">
-    
-      <path d="M340 85 Q390 75 435 120 Q465 205 445 265 L418 370 Q400 385 382 370 L365 250 Q335 175 340 85 Z" fill="#FEF9C3" stroke="#0F2544" stroke-width="2.5"/>
-      <path d="M395 140 L412 225 L408 365 L392 365 L385 215 Z" fill="#F87171" stroke="#B91C1C" stroke-width="1.5"/>
-      <polygon points="418,125 452,165 415,245 390,220" fill="#CCFBF1" stroke="#0F766E" stroke-width="2" stroke-dasharray="4 2"/>
-      <line x1="400" y1="70" x2="400" y2="375" stroke="#0F2544" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Anterior Endodontic Access &amp; Lingual Shoulder Removal</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">حفره دسترسی دندان قدامی و حذف شانه لینگوال</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <text x="295" y="232" text-anchor="end" font-size="11" font-weight="700" fill="#475569">LABIAL</text>
+    <text x="505" y="232" text-anchor="start" font-size="11" font-weight="700" fill="#475569">PALATAL</text>
+    <!-- Sagittal Maxillary Central Incisor -->
+    <path d="M352 84 C382 76 418 86 436 122 C448 148 455 178 446 218 L422 365 Q402 378 386 365 L364 222 C345 172 342 120 352 84 Z" fill="url(#gradDentin)" stroke="#0F2544" stroke-width="2.5"/>
+    <!-- Labial & Palatal enamel cap -->
+    <path d="M352 84 C382 76 418 86 436 122 C446 146 452 174 446 205 L432 204 C436 175 430 144 418 124 C405 100 384 94 366 98 C358 126 358 170 368 206 L354 208 C343 166 343 118 352 84 Z" fill="url(#gradEnamel)" stroke="#0F2544" stroke-width="1.5"/>
+    <!-- Pulp chamber & canal -->
+    <path d="M388 126 C394 124 402 128 408 148 L412 225 L408 364 L394 364 L390 220 C385 175 384 136 388 126 Z" fill="url(#gradPulp)" stroke="#BE123C" stroke-width="1.5"/>
+    <!-- Access outline (dotted straight-line access) -->
+    <polygon points="402,102 442,150 412,235 388,225 386,125" fill="#CCFBF1" opacity="0.72" stroke="#0F766E" stroke-width="2" stroke-dasharray="4 3"/>
+    <!-- Lingual shoulder triangle shaded for removal -->
+    <polygon points="410,188 432,188 412,235" fill="#FDE047" stroke="#D97706" stroke-width="2"/>
+    <!-- Straight-line K-file axis -->
+    <line x1="400" y1="74" x2="400" y2="368" stroke="#0F2544" stroke-width="2.5"/>
+    <rect x="394" y="70" width="12" height="14" rx="2" fill="#0F766E"/>
+    <text x="515" y="138" font-size="10.5" font-weight="700" fill="#0F766E">1. Entry above Cingulum</text>
+    <text x="515" y="198" font-size="10.5" font-weight="700" fill="#B45309">2. Remove Lingual Shoulder</text>
     
   </g>
-  
-    <g transform="translate(384,140)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(416,220)">
-      <circle r="13" fill="#D97706" opacity="0.18"/>
-      <circle r="9" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(344,100)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-    <g transform="translate(400,300)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Initial Entry Above Cingulum — نقطه ورود بالای سینگولوم</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#D97706"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Lingual Shoulder — شانه لینگوال (Lingual Shoulder)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Pulp Horn Extension — شاخک‌های پالپ (Pulp Horns)</text>
-    </g><g transform="translate(415,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Straight-Line Access — مسیر دسترسی مستقیم</text>
-    </g>
+  <g transform="translate(434,142)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(418,210)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(388,128)">
+    <circle r="13" fill="#E11D48" opacity="0.22"/>
+    <circle r="9.5" fill="#E11D48" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <g transform="translate(400,295)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Initial Entry Above Cingulum — ورود عمود بالای سی…</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Lingual Shoulder — شانه لینگوال (حذف شود)</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#E11D48"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Pulp Horn Extension — شاخک پالپ (پاکسازی کامل)</text>
+  </g>
+  <g transform="translate(402,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Straight-Line Access — مسیر دسترسی مستقیم</text>
+  </g>
 </svg>

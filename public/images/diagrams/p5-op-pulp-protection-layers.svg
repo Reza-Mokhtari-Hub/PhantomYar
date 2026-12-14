@@ -1,56 +1,109 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Pulp Protection Protocol by Remaining Dentin Thickness">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Pulp Protection Protocol by Remaining Dentin Thickness (RDT)">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Pulp Protection Protocol by Remaining Dentin Thickness</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">لایه‌های محافظت از پالپ بر اساس ضخامت عاج باقی‌مانده (RDT)</text>
-  <g transform="translate(0,0)">
-    
-      <rect x="200" y="95" width="400" height="275" rx="22" fill="#FEF9C3" stroke="#0F2544" stroke-width="2.5"/>
-      <rect x="260" y="100" width="280" height="80" fill="#93C5FD" stroke="#0F2544" stroke-width="2"/>
-      <rect x="280" y="180" width="240" height="45" fill="#99F6E4" stroke="#0F766E" stroke-width="2"/>
-      <ellipse cx="400" cy="245" rx="75" ry="18" fill="#FDE68A" stroke="#D97706" stroke-width="2"/>
-      <path d="M260 285 Q400 265 540 285 L540 365 L260 365 Z" fill="#FCA5A5" stroke="#B91C1C" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Pulp Protection Protocol by Remaining Dentin Thickness (RDT)</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">لایه‌های محافظت از پالپ بر اساس ضخامت عاج باقی‌مانده</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Outer Tooth Enamel & Dentin -->
+    <path d="M180 100 C220 82 285 88 300 108 L500 108 C515 88 580 82 620 100 L610 366 L190 366 Z" fill="url(#gradEnamel)" stroke="#0F2544" stroke-width="2.5"/>
+    <path d="M210 145 L258 145 L268 232 Q345 270 400 268 Q455 270 532 232 L542 145 L590 145 L582 364 L218 364 Z" fill="url(#gradDentin)" stroke="#CA8A04" stroke-width="1.5"/>
+    <!-- Pulp Chamber with high mesial/distal horns -->
+    <path d="M250 364 L268 282 C285 268 320 278 355 294 Q400 272 445 294 C480 278 515 268 532 282 L550 364 Z" fill="url(#gradPulp)" stroke="#BE123C" stroke-width="2"/>
+    <!-- Deep cavity with pinpoint deep spot -->
+    <path d="M255 108 L545 108 L534 226 Q470 250 400 264 Q330 250 266 226 Z" fill="#93C5FD" stroke="#0F2544" stroke-width="2"/>
+    <!-- RMGI Structural Base -->
+    <path d="M268 188 L532 188 L528 228 Q466 248 400 260 Q334 248 272 228 Z" fill="#99F6E4" stroke="#0F766E" stroke-width="2"/>
+    <!-- Spot Ca(OH)2 / MTA Liner ONLY over deepest RDT < 0.5mm -->
+    <ellipse cx="400" cy="252" rx="64" ry="13" fill="#FDE047" stroke="#D97706" stroke-width="2"/>
+    <text x="400" y="152" text-anchor="middle" font-size="12" font-weight="700" fill="#0F2544">Final Composite / Amalgam Restoration</text>
+    <text x="400" y="212" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F766E">RMGI Base (عایق ساختاری و حرارتی)</text>
+    <text x="400" y="330" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">Pulp Chamber</text>
+    <text x="640" y="268" font-size="10.5" font-weight="700" fill="#B91C1C">RDT &lt; 0.5 mm</text>
+    <line x1="635" y1="264" x2="466" y2="255" stroke="#B91C1C" stroke-width="1.5" marker-end="url(#arrRed)"/>
     
   </g>
-  
-    <g transform="translate(400,300)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(400,250)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(400,200)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-    <g transform="translate(400,135)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Deep Pulpal Floor (RDT < 0.5mm) — پالپ و ضخامت عاج < ۰.۵ mm</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Spot Liner — لاینر نقطه‌ای (Ca(OH)2 / MTA)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">RMGI Structural Base — بیس گلاس‌آینومر (RMGI)</text>
-    </g><g transform="translate(415,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Final Restoration — ترمیم نهایی (کامپوزیت/آمالگام)</text>
-    </g>
+  <g transform="translate(400,274)">
+    <circle r="13" fill="#B91C1C" opacity="0.22"/>
+    <circle r="9.5" fill="#B91C1C" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(400,250)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(400,210)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <g transform="translate(400,140)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#B91C1C"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Deep Pulp Floor (RDT &lt; 0.5mm) — عاج باقیمانده کمت…</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Spot Liner Ca(OH)2 / MTA — لاینر نقطه‌ای کلسیم هی…</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">RMGI Structural Base — بیس گلاس‌آینومر (RMGI)</text>
+  </g>
+  <g transform="translate(402,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Final Restoration — ترمیم نهایی کامپوزیت/آمالگام</text>
+  </g>
 </svg>

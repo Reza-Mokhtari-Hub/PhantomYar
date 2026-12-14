@@ -965,7 +965,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'ic-rad-del-1', title: 'چک‌لیست اجرای بی‌نقص چرخه آسپسی رادیولوژی', description: 'تایید تمام مراحل از کاورینگ تا تحویل XCP به شستشو.', requiredCount: 1, criteria: ['صفر خطای آلودگی متقاطع'], isMandatory: true, relatedStepIds: ['ic-rad-step-3'] },
     ],
-    images: ['img-p5-svg-ic-duwl', 'img-p5-wm-ic-autoclave-unit'],
+    images: ['img-cand-143-ic-sensor-barrier', 'img-p5-svg-ic-duwl', 'img-p5-wm-ic-autoclave-unit'],
     referenceIds: ['ref-cdc-dental-2016', 'ref-white-pharoah-8e', 'ref-cdc-hand-hygiene-dental'],
     relatedTaskIds: ['ic-unit-barriers-waste', 'rad-digital-psp-sensor-care'],
     contentStatus: 'needs-review',

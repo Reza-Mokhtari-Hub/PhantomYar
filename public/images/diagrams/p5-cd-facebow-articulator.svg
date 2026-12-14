@@ -1,50 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Facebow Transfer & Semi-Adjustable Articulator Mounting">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Facebow Transfer &amp; Semi-Adjustable Articulator Mounting">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Facebow Transfer & Semi-Adjustable Articulator Mounting</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">ثبت قوس چهره‌ای (Facebow) و مانتینگ روی آرتیکولاتور نیمه‌تنظیم‌شونده</text>
-  <g transform="translate(0,0)">
-    
-      <rect x="240" y="95" width="340" height="260" rx="12" fill="#F1F5F9" stroke="#0F2544" stroke-width="2"/>
-      <line x1="250" y1="125" x2="555" y2="125" stroke="#0F2544" stroke-width="6"/>
-      <line x1="535" y1="125" x2="535" y2="330" stroke="#0F2544" stroke-width="8"/>
-      <line x1="250" y1="330" x2="555" y2="330" stroke="#0F2544" stroke-width="6"/>
-      <line x1="270" y1="125" x2="270" y2="330" stroke="#D97706" stroke-width="4"/>
-      <rect x="330" y="135" width="120" height="45" fill="#E2E8F0" stroke="#334155"/>
-      <rect x="330" y="275" width="120" height="45" fill="#E2E8F0" stroke="#334155"/>
-      <path d="M340 190 L440 190 L440 245 L340 245 Z" fill="#FDA4AF" stroke="#E11D48" stroke-width="1.5"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Facebow Transfer &amp; Semi-Adjustable Articulator Mounting</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">ثبت قوس چهره‌ای (Facebow) و مانتینگ در آرتیکولاتور</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Left: Patient profile + Earbow to Frankfurt Horizontal -->
+    <path d="M120 110 C175 110 218 135 222 185 L235 202 L222 214 L224 232 L212 240 L214 266 C205 292 178 308 145 308 L120 308" fill="#FEF3C7" stroke="#0F2544" stroke-width="2"/>
+    <circle cx="152" cy="196" r="6" fill="#0F2544"/> <!-- Porion / Earrod -->
+    <circle cx="206" cy="184" r="5" fill="#D97706"/> <!-- Orbitale -->
+    <line x1="152" y1="196" x2="232" y2="180" stroke="#0F766E" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <path d="M152 196 L285 226 L218 226" fill="none" stroke="#0F2544" stroke-width="4" stroke-linecap="round"/>
+    <text x="175" y="346" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">Earbow + Orbitale</text>
+    <!-- Arrow to Articulator -->
+    <line x1="305" y1="225" x2="365" y2="225" stroke="#0F766E" stroke-width="2.5" marker-end="url(#arrTeal)"/>
+    <!-- Right: Semi-Adjustable Arcon Articulator Side View -->
+    <!-- Base -->
+    <rect x="385" y="324" width="290" height="16" rx="4" fill="#334155"/>
+    <!-- Posterior condylar upright post & Hinge Axis -->
+    <rect x="635" y="128" width="18" height="196" fill="#64748B" stroke="#0F2544" stroke-width="1.5"/>
+    <circle cx="644" cy="134" r="14" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Upper member -->
+    <rect x="385" y="124" width="275" height="14" rx="4" fill="#334155"/>
+    <!-- Anterior Incisal Guide Pin -->
+    <rect x="400" y="114" width="10" height="214" fill="#D97706" stroke="#0F2544" stroke-width="1.5"/>
+    <!-- Upper & Lower Casts + Bitefork -->
+    <rect x="460" y="138" width="132" height="44" rx="4" fill="#E2E8F0" stroke="#0F2544" stroke-width="1.5"/>
+    <path d="M468 182 L584 182 L578 212 L474 212 Z" fill="#FFFBEB" stroke="#0F2544" stroke-width="1.5"/>
+    <path d="M474 234 L578 234 L584 266 L468 266 Z" fill="#FFE4E6" stroke="#0F2544" stroke-width="1.5"/>
+    <rect x="460" y="266" width="132" height="58" rx="4" fill="#E2E8F0" stroke="#0F2544" stroke-width="1.5"/>
+    <text x="535" y="362" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">Semi-Adjustable Articulator</text>
     
   </g>
-  
-    <g transform="translate(544,130)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(272,110)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(288,240)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Condylar Rods & Hinge Axis — پین‌های کندیلی و محور لولایی</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Third Point Reference (Nasion) — رجیستر قدامی (Nasion / Orbital)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Occlusal Bitefork — چنگک اکلوزال (Bitefork)</text>
-    </g>
+  <g transform="translate(206,184)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(644,134)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(405,224)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Anterior Reference Point — نقطه مرجع قدامی (اربیت…</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Condylar Hinge Axis — محور لولایی کندیل</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Incisal Guide Pin — پین راهنمای انسیزال</text>
+  </g>
 </svg>

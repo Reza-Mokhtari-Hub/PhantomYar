@@ -1,36 +1,100 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Spoon-Shaped Occlusal Rest Seat Geometry (<90° Floor Angle)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="RPD Occlusal Rest Seat Geometry (&lt;90° Floor Angle &amp; Spoon Contour)">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Spoon-Shaped Occlusal Rest Seat Geometry (<90° Floor Angle)</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">هندسه قاشقی‌شکل رست‌سیت اکلوزال و زاویه کمتر از ۹۰ درجه</text>
-  <g transform="translate(0,0)">
-    
-      <path d="M260 155 Q400 130 540 155 L525 340 L275 340 Z" fill="#FEF9C3" stroke="#0F2544" stroke-width="2.5"/>
-      <path d="M265 162 Q335 205 420 190 L420 155 Q340 150 265 162 Z" fill="#CCFBF1" stroke="#0F766E" stroke-width="2.5"/>
-      <path d="M265 162 L245 270" stroke="#334155" stroke-width="6"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">RPD Occlusal Rest Seat Geometry (&lt;90° Floor Angle &amp; Spoon Contour)</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">طراحی نشیمنگاه رست اکلوزال در پروتز پارسیل (زاویه کمتر از ۹۰ درجه)</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Cross-section of abutment premolar/molar -->
+    <path d="M180,330 L190,210 C186,162 208,132 252,135 L335,148 L415,134 C448,132 472,162 465,212 L472,330 Z" fill="url(#gradEnamel)" stroke="#334155" stroke-width="2.2"/>
+    <!-- Dentin core -->
+    <path d="M210,330 L216,200 C222,175 260,165 335,172 C405,165 438,178 442,205 L446,330 Z" fill="url(#gradDentin)" stroke="#CA8A04" stroke-width="1"/>
+    <!-- Spoon-shaped rest seat carved into marginal ridge & fossa -->
+    <path d="M196,158 Q255,198 332,168" fill="none" stroke="#0F2544" stroke-width="2.5"/>
+    <!-- Rest & Minor connector metal framework seated -->
+    <path d="M148,325 L148,175 Q148,142 184,142 L202,146 Q256,192 332,168 Q285,152 215,136 L170,130 Q128,130 128,178 L128,325 Z" fill="url(#gradMetal)" stroke="#0F2544" stroke-width="2"/>
+    <!-- Dashed geometric angle lines -->
+    <line x1="148" y1="210" x2="148" y2="115" stroke="#0F766E" stroke-width="1.8" stroke-dasharray="5,3"/>
+    <line x1="148" y1="146" x2="290" y2="178" stroke="#0F766E" stroke-width="1.8" stroke-dasharray="5,3"/>
+    <!-- Angle arc <90 -->
+    <path d="M148,174 A26,26 0 0,0 173,154" fill="none" stroke="#DC2626" stroke-width="2.4"/>
+    <text x="168" y="198" font-size="12" font-weight="700" fill="#DC2626">&lt; 90°</text>
+    <!-- Marginal ridge reduction caliper -->
+    <line x1="196" y1="126" x2="196" y2="158" stroke="#D97706" stroke-width="2"/>
+    <line x1="186" y1="126" x2="206" y2="126" stroke="#D97706" stroke-width="1.5"/>
+    <line x1="186" y1="158" x2="206" y2="158" stroke="#D97706" stroke-width="1.5"/>
+    <text x="212" y="128" font-size="11.5" font-weight="700" fill="#B45309">1.0–1.5 mm Reduction</text>
+    <!-- Right explanatory panel -->
+    <rect x="505" y="112" width="250" height="200" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="522" y="138" font-size="12" font-weight="700" fill="#0F2544">Occlusal Rest Seat Rules</text>
+    <text x="522" y="166" font-size="11" fill="#334155">1. Spoon-shaped rounded floor</text>
+    <text x="522" y="192" font-size="11" fill="#334155">2. Deepest toward center of tooth</text>
+    <text x="522" y="218" font-size="11" fill="#334155">3. &lt;90° prevents clasp slippage</text>
+    <text x="522" y="244" font-size="11" fill="#334155">4. Width = 1/3 BL cusp tip</text>
+    <text x="522" y="270" font-size="11" fill="#334155">5. 1.5 mm at marginal ridge</text>
     
   </g>
-  
-    <g transform="translate(384,230)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(272,180)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544"><90° Floor-to-Minor Connector Angle — زاویه < ۹۰ درجه با متصل‌کننده فرعی</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">1.5mm Marginal Ridge Reduction — عمق ۱.۰–۱.۵ mm مارجینال ریج</text>
-    </g>
+  <g transform="translate(165,165)">
+    <circle r="13" fill="#DC2626" opacity="0.22"/>
+    <circle r="9.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(246,174)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#DC2626"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">&lt;90° Floor Angle — زاویه کمتر از ۹۰ درجه با پایه</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">1.5mm Marginal Ridge — عمق ۱.۰–۱.۵ mm در مارجینال…</text>
+  </g>
 </svg>

@@ -496,7 +496,7 @@ export const TASKS_PERIO_SURG: PracticalTask[] = [
       },
     ],
     keywords: ['اولتراسونیک', 'پروفیلاکسی', 'تیز کردن کورت', 'Ultrasonic', 'Sharpening'],
-    images: ['img-p5-wm-perio-calculus-clinical', 'img-p4-perio-ultrasonic-scaling-demo', 'img-p4-perio-gracey-areas-sharpening'],
+    images: ['img-cand-196-inst-ultrasonic-scaler', 'img-b7-059-perio-rubber-prophy-cup', 'img-p5-wm-perio-calculus-clinical', 'img-p4-perio-ultrasonic-scaling-demo', 'img-p4-perio-gracey-areas-sharpening'],
     referenceIds: ['ref-carranza-13e'],
     relatedTaskIds: ['perio-hand-scaling-curettes', 'ic-ppe-hand-hygiene'],
     contentStatus: 'needs-review',

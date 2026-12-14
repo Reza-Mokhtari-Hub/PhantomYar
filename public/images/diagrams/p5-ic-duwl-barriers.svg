@@ -1,35 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Dental Unit Waterline Standards & Touch Barriers">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Dental Unit Waterline (DUWL) Flushing &amp; Surface Barriers">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Dental Unit Waterline Standards & Touch Barriers</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">کیفیت خطوط آب یونیت (DUWL ≤500 CFU/mL) و موانع سطوح</text>
-  <g transform="translate(0,0)">
-    
-      <rect x="115" y="135" width="250" height="190" rx="16" fill="#E0F2FE" stroke="#0F2544" stroke-width="2"/>
-      <rect x="435" y="135" width="250" height="190" rx="16" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Dental Unit Waterline (DUWL) Flushing &amp; Surface Barriers</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">فلاشینگ خطوط آب یونیت دندانپزشکی (DUWL) و پوشش سطوح تماس</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Left: DUWL Flushing -->
+    <rect x="38" y="86" width="348" height="274" rx="12" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6"/>
+    <text x="212" y="110" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">DUWL Flushing (20–30 Seconds)</text>
+    <!-- Handpiece tubing & water stream -->
+    <path d="M90,260 Q110,165 185,155 L245,155" fill="none" stroke="#334155" stroke-width="12" stroke-linecap="round"/>
+    <rect x="242" y="144" width="38" height="22" rx="4" fill="url(#gradMetal)" stroke="#0F2544" stroke-width="1.6"/>
+    <!-- Water jet flushing into cuspidor/HVE -->
+    <path d="M280,156 Q315,175 320,235" fill="none" stroke="#3B82F6" stroke-width="4" stroke-dasharray="6,3" marker-end="url(#arrNavy)"/>
+    <path d="M275,240 L355,240 L342,295 L288,295 Z" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
+    <text x="212" y="325" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">Flush air/water syringe &amp; handpieces 20–30s</text>
+
+    <!-- Right: Disposable Surface Barriers -->
+    <rect x="414" y="86" width="348" height="274" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+    <text x="588" y="110" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F766E">Clinical Contact Surface Barriers</text>
+    <!-- Dental Light with plastic wrap sleeves on handles -->
+    <path d="M510,145 Q588,125 666,145 L646,195 L530,195 Z" fill="#E2E8F0" stroke="#475569" stroke-width="1.8"/>
+    <rect x="525" y="195" width="18" height="45" rx="6" fill="#99F6E4" stroke="#0F766E" stroke-width="2" stroke-dasharray="3,2"/>
+    <rect x="633" y="195" width="18" height="45" rx="6" fill="#99F6E4" stroke="#0F766E" stroke-width="2" stroke-dasharray="3,2"/>
+    <!-- Control buttons / chair switches wrapped -->
+    <rect x="488" y="260" width="200" height="40" rx="8" fill="#CCFBF1" stroke="#0F766E" stroke-width="2" stroke-dasharray="4,2"/>
+    <text x="588" y="284" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">Wrapped Handles, Tray &amp; Switches</text>
+    <text x="588" y="325" text-anchor="middle" font-size="10.5" fill="#475569">Change barriers between every patient</text>
     
   </g>
-  
-    <g transform="translate(256,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(544,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">20–30s Line Flushing — فلاشینگ ۲۰–۳۰ ثانیه پیش از کار</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Disposable Surface Barriers — پوشش سطحی سطوح غیرقابل اتوکلاو</text>
-    </g>
+  <g transform="translate(295,192)">
+    <circle r="13" fill="#1D4ED8" opacity="0.22"/>
+    <circle r="9.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(588,280)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#1D4ED8"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">20–30s Line Flushing — فلاشینگ ۲۰–۳۰ ثانیه پیش از…</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Surface Barriers — پوشش یک‌بارمصرف سطوح تماس</text>
+  </g>
 </svg>

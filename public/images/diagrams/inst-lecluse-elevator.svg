@@ -32,7 +32,7 @@
   <rect class="bg" width="960" height="560" rx="16"/>
   <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
   <text x="922" y="43" text-anchor="end" class="h1">الواتور لکلوز (Lecluse Elevator): تیغه سرنیزه‌ای و کاربرد در مولر سوم</text>
-  <text x="922" y="64" text-anchor="end" class="sub">Lecluse Bayonet-Shaped Elevator Anatomy & Crossbar Lever Principle</text>
+  <text x="922" y="64" text-anchor="end" class="sub">Lecluse Bayonet-Shaped Elevator Anatomy &amp; Crossbar Lever Principle</text>
   <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
   
         <rect class="panel" x="24" y="96" width="912" height="418" rx="14"/>

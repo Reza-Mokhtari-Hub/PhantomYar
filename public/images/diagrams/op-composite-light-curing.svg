@@ -32,7 +32,7 @@
   <rect class="bg" width="960" height="560" rx="16"/>
   <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
   <text x="922" y="43" text-anchor="end" class="h1">اصول لایت‌کیورینگ کامپوزیت: زاویه ۹۰°، فاصله ۱–۲ م‌م و عمق پلیمریزاسیون</text>
-  <text x="922" y="64" text-anchor="end" class="sub">LED Light Curing Geometry: Perpendicular Tip Positioning, 2mm Incremental Depth & Radiometer</text>
+  <text x="922" y="64" text-anchor="end" class="sub">LED Light Curing Geometry: Perpendicular Tip Positioning, 2mm Incremental Depth &amp; Radiometer</text>
   <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
   
         <rect class="panel" x="24" y="96" width="912" height="418" rx="14"/>

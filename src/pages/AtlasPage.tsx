@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
+  AlertCircle,
   Bookmark,
   BookOpen,
   Columns2,
@@ -9,6 +10,7 @@ import {
   Maximize2,
   Move,
   RotateCcw,
+  Tag,
   X,
   ZoomIn,
   ZoomOut,
@@ -21,7 +23,7 @@ import {
   getReferencesByIds,
   getTaskById,
 } from '@/src/data';
-import type { EvidenceClassification } from '@/src/types/content';
+import type { EvidenceClassification, GlossaryEntry } from '@/src/types/content';
 import { toPersianDigits } from '@/src/utils/persian';
 import { ReferenceList } from '@/src/components/educational/ReferenceList';
 
@@ -56,8 +58,8 @@ export const AtlasPage: React.FC = () => {
   }, [allAtlas]);
 
   const paramSlug = searchParams.get('item');
-  const initialItem =
-    (paramSlug ? getAtlasItemBySlug(paramSlug) : undefined) ?? allAtlas[0];
+  const paramMatchedItem = paramSlug ? getAtlasItemBySlug(paramSlug) : undefined;
+  const initialItem = paramMatchedItem ?? allAtlas[0];
 
   const [selectedDomainId, setSelectedDomainId] = useState<string>('all');
   const [selectedItemId, setSelectedItemId] = useState<string>(initialItem?.id ?? '');
@@ -69,6 +71,11 @@ export const AtlasPage: React.FC = () => {
   const [compareMode, setCompareMode] = useState(false);
   const [customCompareId, setCustomCompareId] = useState<string>('');
   const [fullscreenOpen, setFullscreenOpen] = useState(false);
+  const [imgError, setImgError] = useState(false);
+  const [cmpImgError, setCmpImgError] = useState(false);
+  const [missingParamSlug, setMissingParamSlug] = useState<string | null>(
+    paramSlug && !paramMatchedItem ? paramSlug : null
+  );
 
   useEffect(() => {
     if (paramSlug) {
@@ -76,7 +83,12 @@ export const AtlasPage: React.FC = () => {
       if (found) {
         setSelectedItemId(found.id);
         setSelectedDomainId('all');
+        setMissingParamSlug(null);
+      } else {
+        setMissingParamSlug(paramSlug);
       }
+    } else {
+      setMissingParamSlug(null);
     }
   }, [paramSlug]);
 
@@ -87,7 +99,7 @@ export const AtlasPage: React.FC = () => {
 
   const activePlate = useMemo(
     () =>
-      allAtlas.find((a) => a.id === selectedItemId) ??
+      filteredPlates.find((a) => a.id === selectedItemId) ??
       filteredPlates[0] ??
       allAtlas[0],
     [allAtlas, filteredPlates, selectedItemId]
@@ -98,6 +110,9 @@ export const AtlasPage: React.FC = () => {
     setActiveHotspotId(activePlate.hotspots?.[0]?.id ?? null);
     setZoom(1);
     setPan({ x: 0, y: 0 });
+    setCustomCompareId('');
+    setImgError(false);
+    setCmpImgError(false);
     recordVisit({
       id: activePlate.id,
       type: 'atlas',
@@ -128,13 +143,29 @@ export const AtlasPage: React.FC = () => {
       ? defaultContentRepository.getImageById(selectedComparisonPlate.imageId)
       : builtInComparisonImage;
 
+  useEffect(() => {
+    setCmpImgError(false);
+  }, [comparisonImage?.id]);
+
   const activeHotspot = activePlate?.hotspots?.find((h) => h.id === activeHotspotId);
 
   const selectPlate = (slug: string, id: string) => {
     setSelectedItemId(id);
+    setMissingParamSlug(null);
     const next = new URLSearchParams(searchParams);
     next.set('item', slug);
     setSearchParams(next, { replace: true });
+  };
+
+  const handleSelectDomain = (domainId: string) => {
+    setSelectedDomainId(domainId);
+    const domainList =
+      domainId === 'all' ? allAtlas : allAtlas.filter((a) => a.domainId === domainId);
+    const stillInList = domainList.find((a) => a.id === selectedItemId);
+    const target = stillInList ?? domainList[0];
+    if (target) {
+      selectPlate(target.slug, target.id);
+    }
   };
 
   const resetViewport = () => {
@@ -167,6 +198,11 @@ export const AtlasPage: React.FC = () => {
   const linkedTasks = activePlate.relatedTaskIds
     .map((tid) => getTaskById(tid))
     .filter((t): t is NonNullable<typeof t> => Boolean(t));
+
+  const linkedGlossaryTerms = (activePlate.relatedGlossaryIds ?? [])
+    .map((gid) => defaultContentRepository.getGlossaryById(gid))
+    .filter((g): g is GlossaryEntry => Boolean(g));
+
   const refs = getReferencesByIds(activePlate.referenceIds);
   const saved = isAtlasSaved(activePlate.id);
 
@@ -188,11 +224,33 @@ export const AtlasPage: React.FC = () => {
         </p>
       </header>
 
+      {missingParamSlug && (
+        <div
+          role="status"
+          className="rounded-xl border border-amber-300 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/40 px-4 py-2.5 flex items-center justify-between gap-3 text-xs text-amber-900 dark:text-amber-200"
+        >
+          <div className="flex items-center gap-2">
+            <AlertCircle className="w-4 h-4 shrink-0 text-amber-600 dark:text-amber-400" />
+            <span>
+              پلاک با شناسه <span dir="ltr" className="font-mono font-semibold">{missingParamSlug}</span> یافت نشد؛ اولین پلاک اطلس نمایش داده شد.
+            </span>
+          </div>
+          <button
+            type="button"
+            onClick={() => setMissingParamSlug(null)}
+            aria-label="بستن پیام"
+            className="p-1 rounded-lg hover:bg-amber-200/50 dark:hover:bg-amber-900/50"
+          >
+            <X className="w-3.5 h-3.5" />
+          </button>
+        </div>
+      )}
+
       {/* Domain Filter Bar */}
       <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
         <button
           type="button"
-          onClick={() => setSelectedDomainId('all')}
+          onClick={() => handleSelectDomain('all')}
           className={`min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap shrink-0 transition-colors ${
             selectedDomainId === 'all'
               ? 'bg-[#0F2544] dark:bg-teal-600 text-white'
@@ -205,7 +263,7 @@ export const AtlasPage: React.FC = () => {
           <button
             key={dom.domainId}
             type="button"
-            onClick={() => setSelectedDomainId(dom.domainId)}
+            onClick={() => handleSelectDomain(dom.domainId)}
             className={`min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap shrink-0 transition-colors ${
               selectedDomainId === dom.domainId
                 ? 'bg-[#0F2544] dark:bg-teal-600 text-white'
@@ -367,7 +425,7 @@ export const AtlasPage: React.FC = () => {
                   zoom > 1 ? 'cursor-grab active:cursor-grabbing' : ''
                 }`}
               >
-                {primaryImage ? (
+                {primaryImage && !imgError ? (
                   <div
                     className="relative inline-block transition-transform duration-150"
                     style={{
@@ -376,10 +434,12 @@ export const AtlasPage: React.FC = () => {
                     }}
                   >
                     <img
+                      key={primaryImage.localPath}
                       src={primaryImage.localPath}
                       alt={primaryImage.altFa}
                       draggable={false}
                       referrerPolicy="no-referrer"
+                      onError={() => setImgError(true)}
                       className="max-h-[420px] w-auto object-contain mx-auto"
                     />
                     {activePlate.supportsHotspots &&
@@ -410,7 +470,10 @@ export const AtlasPage: React.FC = () => {
                       })}
                   </div>
                 ) : (
-                  <div className="text-xs text-slate-400">تصویر در دسترس نیست</div>
+                  <div className="text-xs text-slate-500 dark:text-slate-400 flex flex-col items-center gap-2 p-6 text-center">
+                    <AlertCircle className="w-6 h-6 text-amber-500" />
+                    <span>بارگذاری تصویر پلاک با مشکل مواجه شد یا تصویر موجود نیست.</span>
+                  </div>
                 )}
               </div>
 
@@ -427,7 +490,7 @@ export const AtlasPage: React.FC = () => {
                       className="h-9 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#101E33] text-xs text-slate-800 dark:text-slate-100 max-w-[230px]"
                     >
                       <option value="">
-                        {builtInComparisonImage ? 'مقایسه استاندارد پلاک' : 'انتخاب نمای دیگر برای مقایسه...'}
+                        {builtInComparisonImage ? 'مقایسه استاندارد پلاک (تصویر بالینی)' : 'انتخاب نمای دیگر برای مقایسه...'}
                       </option>
                       {allAtlas
                         .filter((a) => a.id !== activePlate.id)
@@ -439,20 +502,26 @@ export const AtlasPage: React.FC = () => {
                     </select>
                   </div>
                   <div className="flex-1 min-h-[240px] rounded-lg bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex items-center justify-center p-2 overflow-hidden">
-                    {comparisonImage ? (
+                    {comparisonImage && !cmpImgError ? (
                       <img
+                        key={comparisonImage.localPath}
                         src={comparisonImage.localPath}
                         alt={comparisonImage.altFa}
                         referrerPolicy="no-referrer"
+                        onError={() => setCmpImgError(true)}
                         className="max-h-[340px] w-auto object-contain"
                       />
+                    ) : comparisonImage && cmpImgError ? (
+                      <span className="text-xs text-amber-600 dark:text-amber-400 text-center px-4">
+                        تصویر مقایسه در حال حاضر قابل بارگذاری نیست.
+                      </span>
                     ) : (
                       <span className="text-xs text-slate-500 text-center px-4">
                         برای این پلاک تصویر مقایسه پیش‌فرض ثبت نشده است؛ از منوی بالا هر یک از نماهای دیگر را برای مقایسه کنارهم انتخاب کنید.
                       </span>
                     )}
                   </div>
-                  {comparisonImage && (
+                  {comparisonImage && !cmpImgError && (
                     <div className="text-[11px] text-slate-600 dark:text-slate-300">
                       {comparisonImage.captionFa}
                     </div>
@@ -487,7 +556,7 @@ export const AtlasPage: React.FC = () => {
               </div>
             )}
 
-            {/* Structured Callouts (Always shown, primary view when supportsHotspots is false) */}
+            {/* Structured Callouts */}
             <div className="space-y-2.5">
               <div className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-slate-100">
                 <Info className="w-4 h-4 text-teal-700 dark:text-teal-400" />
@@ -498,26 +567,44 @@ export const AtlasPage: React.FC = () => {
                 </span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                {activePlate.structuredCallouts.map((c, idx) => (
-                  <div
-                    key={idx}
-                    className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/30 p-3 space-y-1"
-                  >
-                    <div className="flex items-baseline justify-between gap-2">
-                      <span className="text-xs font-bold text-[#0F2544] dark:text-white">
-                        {c.labelFa}
-                      </span>
-                      {c.labelEn && (
-                        <span dir="ltr" className="text-[11px] text-teal-700 dark:text-teal-400">
-                          {c.labelEn}
+                {activePlate.structuredCallouts.map((c, idx) => {
+                  const matchingSpot = activePlate.supportsHotspots
+                    ? activePlate.hotspots?.[idx]
+                    : undefined;
+                  const isSpotActive = matchingSpot && matchingSpot.id === activeHotspotId;
+                  return (
+                    <div
+                      key={idx}
+                      onClick={() => matchingSpot && setActiveHotspotId(matchingSpot.id)}
+                      className={`rounded-xl border p-3 space-y-1 transition-colors ${
+                        matchingSpot ? 'cursor-pointer' : ''
+                      } ${
+                        isSpotActive
+                          ? 'border-teal-500 bg-teal-50/70 dark:bg-teal-950/30'
+                          : 'border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/30 hover:border-slate-300 dark:hover:border-slate-700'
+                      }`}
+                    >
+                      <div className="flex items-baseline justify-between gap-2">
+                        <span className="text-xs font-bold text-[#0F2544] dark:text-white flex items-center gap-1.5">
+                          {matchingSpot && (
+                            <span className="inline-flex items-center justify-center w-4 h-4 rounded-full bg-[#0F2544] text-white text-[10px] shrink-0">
+                              {toPersianDigits(idx + 1)}
+                            </span>
+                          )}
+                          <span>{c.labelFa}</span>
                         </span>
-                      )}
+                        {c.labelEn && (
+                          <span dir="ltr" className="text-[11px] text-teal-700 dark:text-teal-400">
+                            {c.labelEn}
+                          </span>
+                        )}
+                      </div>
+                      <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                        {c.noteFa}
+                      </p>
                     </div>
-                    <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                      {c.noteFa}
-                    </p>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
 
@@ -535,7 +622,7 @@ export const AtlasPage: React.FC = () => {
               </div>
             )}
 
-            {/* Cross-Links to Tasks & References */}
+            {/* Cross-Links to Tasks, Glossary & References */}
             {linkedTasks.length > 0 && (
               <div className="pt-2 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-2">
                 <span className="text-xs font-bold text-slate-700 dark:text-slate-200">
@@ -548,6 +635,27 @@ export const AtlasPage: React.FC = () => {
                     className="min-h-[38px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-medium text-[#0F2544] dark:text-teal-300 hover:bg-teal-50 dark:hover:bg-teal-950/60 inline-flex items-center"
                   >
                     {t.titleFa}
+                  </Link>
+                ))}
+              </div>
+            )}
+
+            {linkedGlossaryTerms.length > 0 && (
+              <div className="pt-2 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-2">
+                <span className="text-xs font-bold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1">
+                  <Tag className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400" />
+                  <span>واژه‌نامه مرتبط:</span>
+                </span>
+                {linkedGlossaryTerms.map((term) => (
+                  <Link
+                    key={term.id}
+                    to={`/library?tab=glossary&q=${encodeURIComponent(term.termEn)}`}
+                    className="min-h-[34px] px-3 py-1 rounded-xl border border-teal-200 dark:border-teal-800 bg-teal-50/70 dark:bg-teal-950/40 text-xs font-medium text-teal-800 dark:text-teal-300 hover:bg-teal-100 dark:hover:bg-teal-900/60 inline-flex items-center gap-1.5"
+                  >
+                    <span>{term.termFa}</span>
+                    <span dir="ltr" className="text-[10px] opacity-75">
+                      ({term.termEn})
+                    </span>
                   </Link>
                 ))}
               </div>
@@ -566,15 +674,15 @@ export const AtlasPage: React.FC = () => {
         </section>
       </div>
 
-      {/* Fullscreen Modal */}
+      {/* Fullscreen Modal with Interactive Hotspots */}
       {fullscreenOpen && primaryImage && (
         <div
-          className="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-xs flex flex-col p-4 sm:p-6"
+          className="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-xs flex flex-col p-4 sm:p-6 gap-3"
           role="dialog"
           aria-modal="true"
           aria-label={activePlate.titleFa}
         >
-          <div className="flex items-center justify-between gap-4 text-white pb-3">
+          <div className="flex items-center justify-between gap-4 text-white">
             <div>
               <h2 className="text-base font-bold">{activePlate.titleFa}</h2>
               <p dir="ltr" className="text-xs text-slate-300">
@@ -590,16 +698,61 @@ export const AtlasPage: React.FC = () => {
               <X className="w-5 h-5" />
             </button>
           </div>
+
           <div className="flex-1 flex items-center justify-center overflow-auto bg-white rounded-2xl p-4">
-            <img
-              src={primaryImage.localPath}
-              alt={primaryImage.altFa}
-              referrerPolicy="no-referrer"
-              className="max-h-full max-w-full object-contain"
-            />
+            {!imgError ? (
+              <div className="relative inline-block">
+                <img
+                  key={`fs-${primaryImage.localPath}`}
+                  src={primaryImage.localPath}
+                  alt={primaryImage.altFa}
+                  referrerPolicy="no-referrer"
+                  onError={() => setImgError(true)}
+                  className="max-h-[75vh] max-w-full object-contain"
+                />
+                {activePlate.supportsHotspots &&
+                  (activePlate.hotspots ?? []).map((spot, idx) => {
+                    const selected = spot.id === activeHotspotId;
+                    return (
+                      <button
+                        key={spot.id}
+                        type="button"
+                        onClick={() => setActiveHotspotId(spot.id)}
+                        style={{
+                          left: `${spot.xPercent}%`,
+                          top: `${spot.yPercent}%`,
+                        }}
+                        aria-label={`نقطه ${toPersianDigits(idx + 1)}: ${spot.labelFa}`}
+                        className={`absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full border-2 text-xs font-bold flex items-center justify-center shadow-lg transition-transform ${
+                          selected
+                            ? 'bg-teal-600 text-white border-white scale-125 z-10'
+                            : 'bg-[#0F2544]/90 text-white border-white/90 hover:scale-110'
+                        }`}
+                      >
+                        {toPersianDigits(idx + 1)}
+                      </button>
+                    );
+                  })}
+              </div>
+            ) : (
+              <div className="text-sm text-slate-500">تصویر در دسترس نیست</div>
+            )}
           </div>
+
+          {activePlate.supportsHotspots && activeHotspot && (
+            <div className="rounded-xl bg-slate-900/90 border border-slate-700 px-4 py-3 text-white flex flex-wrap items-center justify-between gap-2">
+              <div className="space-y-0.5">
+                <div className="text-sm font-bold text-teal-300">{activeHotspot.labelFa}</div>
+                <div className="text-xs text-slate-200">{activeHotspot.descriptionFa}</div>
+              </div>
+              <span dir="ltr" className="text-xs text-teal-400 font-semibold">
+                {activeHotspot.labelEn}
+              </span>
+            </div>
+          )}
         </div>
       )}
     </div>
   );
 };
+

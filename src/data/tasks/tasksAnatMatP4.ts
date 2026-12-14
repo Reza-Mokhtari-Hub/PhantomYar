@@ -1032,7 +1032,7 @@ export const TASKS_ANAT_MAT_P4: PracticalTask[] = [
     keywords: ['آلژینات', 'سینرزیس', 'ایمبیبیشن', 'ضدعفونی قالب', 'Syneresis', 'Imbibition'],
     relatedTaskIds: ['mat-alginate-gypsum', 'mat-gypsum-base-trimming'],
     referenceIds: ['ref-phillips-13e', 'ref-pmc-haralur-2012', 'ref-cdc-dental-2016'],
-    images: ['img-p4-mat-alginate-putty-consistency', 'img-p4-mat-gypsum-stone-cast', 'img-mat-gypsum-alginate-svg'],
+    images: ['img-cand-127-mat-alginate-disinfection', 'img-b7-127-mat-alginate-mixing', 'img-p4-mat-alginate-putty-consistency', 'img-p4-mat-gypsum-stone-cast', 'img-mat-gypsum-alginate-svg'],
     contentStatus: 'needs-review',
     verificationStatus: 'source-verified',
     imageStatus: 'image-integrated',

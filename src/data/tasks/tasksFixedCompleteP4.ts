@@ -431,7 +431,7 @@ export const TASKS_FIXED_COMPLETE_P4: PracticalTask[] = [
       },
     ],
     keywords: ['زیرکونیا', 'Zirconia', 'چمفر', 'J-Shape', 'CAD/CAM', 'همگرایی'],
-    images: ['img-p4-fp-zirconia-bridge-connector', 'img-fp-finish-lines-svg', 'img-fp-path-taper-svg'],
+    images: ['img-b7-030-zirconia-posterior-prep', 'img-p4-fp-zirconia-bridge-connector', 'img-fp-finish-lines-svg', 'img-fp-path-taper-svg'],
     referenceIds: ['ref-rosenstiel-6e', 'ref-shillingburg-4e'],
     relatedTaskIds: ['fp-posterior-pfm-crown', 'fp-partial-coverage-onlay', 'fp-impressions-retraction-cord'],
     contentStatus: 'needs-review',

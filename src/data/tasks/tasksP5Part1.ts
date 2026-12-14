@@ -104,7 +104,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'op-cc-del-1', title: 'دندان مولر ترمیم‌شده با آمالگام کمپلکس', description: 'تحویل در حالت کانتور و کاروینگ کامل.', requiredCount: 1, criteria: ['حفظ آناتومی کاسپ بازسازی‌شده'], isMandatory: true, relatedStepIds: ['op-cc-step-3'] },
     ],
-    images: ['img-p5-wm-op-amalgam-clinical', 'img-p5-svg-op-amalgam-carve'],
+    images: ['img-cand-011-op-cuspal-capping', 'img-p5-wm-op-amalgam-clinical', 'img-p5-svg-op-amalgam-carve'],
     referenceIds: ['ref-sturdevant-7e', 'ref-summitt-4e'],
     relatedTaskIds: ['op-class-ii-proximal-box', 'op-amalgam-polishing-carving'],
     contentStatus: 'needs-review',
@@ -728,7 +728,7 @@ export const TASKS_P5_PART_1: PracticalTask[] = [
     deliverables: [
       { id: 'rpd-fin-del-1', title: 'پروتز پارسیل تکمیل و پرداخت‌شده روی کست', description: 'تحویل نمونه نهایی آماده ارزیابی نشست و پرداخت.', requiredCount: 1, criteria: ['حفظ هندسه کلاسپ و صافی آکریلیک'], isMandatory: true, relatedStepIds: ['rpd-fin-step-3'] },
     ],
-    images: ['img-p5-wm-rpd-lingual-bar', 'img-rpd-metal-framework'],
+    images: ['img-cand-056-rpd-polishing', 'img-p5-wm-rpd-lingual-bar', 'img-rpd-metal-framework'],
     referenceIds: ['ref-mccracken-13e', 'ref-craig-14e'],
     relatedTaskIds: ['rpd-wax-pattern-evaluation', 'cd-flasking-acryl-processing'],
     contentStatus: 'needs-review',

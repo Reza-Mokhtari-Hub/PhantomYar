@@ -1,48 +1,104 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Manual Glide Path & Rotary NiTi Crown-Down Sequence">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Manual Glide Path &amp; Rotary NiTi Crown-Down Sequence">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Manual Glide Path & Rotary NiTi Crown-Down Sequence</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">آماده‌سازی مسیر لغزش (Glide Path) و تکنیک کرون‌داون NiTi</text>
-  <g transform="translate(0,0)">
-    
-      <rect x="170" y="100" width="120" height="250" rx="14" fill="#EFF6FF" stroke="#0F2544" stroke-width="2"/>
-      <polygon points="215,115 245,115 234,210 226,210" fill="#0F766E" opacity="0.6"/>
-      <rect x="340" y="100" width="120" height="250" rx="14" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
-      <line x1="400" y1="115" x2="400" y2="335" stroke="#0F2544" stroke-width="2"/>
-      <rect x="510" y="100" width="120" height="250" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
-      <polygon points="550,115 590,115 574,335 566,335" fill="#F97316" opacity="0.65"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Manual Glide Path &amp; Rotary NiTi Crown-Down Sequence</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">گلایدپث دستی و شکل‌دهی مرحله‌ای Crown-Down با NiTi</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Step 1: Coronal Flaring -->
+    <rect x="44" y="84" width="218" height="278" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+    <text x="153" y="108" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F2544">1. Coronal Flaring</text>
+    <path d="M112 125 L194 125 L172 342 Q153 354 134 342 Z" fill="url(#gradDentin)" stroke="#0F2544" stroke-width="2"/>
+    <polygon points="135,125 171,125 161,218 145,218" fill="#0F766E" opacity="0.72"/>
+    <path d="M148 218 L158 218 L154 338 L152 338 Z" fill="#FCA5A5"/>
+    <!-- Step 2: Manual Glide Path -->
+    <rect x="291" y="84" width="218" height="278" rx="12" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5"/>
+    <text x="400" y="108" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F766E">2. Manual Glide Path (#10/#15)</text>
+    <path d="M359 125 L441 125 L419 342 Q400 354 381 342 Z" fill="url(#gradDentin)" stroke="#0F2544" stroke-width="2"/>
+    <polygon points="382,125 418,125 408,218 392,218" fill="#CCFBF1"/>
+    <line x1="400" y1="120" x2="400" y2="335" stroke="#0F2544" stroke-width="2"/>
+    <circle cx="400" cy="335" r="4" fill="#D97706"/>
+    <!-- Step 3: Rotary NiTi Apical Shaping -->
+    <rect x="538" y="84" width="218" height="278" rx="12" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+    <text x="647" y="108" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B45309">3. Continuous Taper + NaOCl</text>
+    <path d="M606 125 L688 125 L666 342 Q647 354 628 342 Z" fill="url(#gradDentin)" stroke="#0F2544" stroke-width="2"/>
+    <polygon points="622,125 672,125 653,335 641,335" fill="#D97706" opacity="0.65"/>
+    <!-- Arrows between steps -->
+    <line x1="264" y1="225" x2="288" y2="225" stroke="#0F2544" stroke-width="2.5" marker-end="url(#arrNavy)"/>
+    <line x1="511" y1="225" x2="535" y2="225" stroke="#0F766E" stroke-width="2.5" marker-end="url(#arrTeal)"/>
     
   </g>
-  
-    <g transform="translate(240,125)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(400,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(560,300)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Coronal Flare — فلر کرونال با Orifice Opener</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Reproducible Glide Path — مسیر لغزش (#10 / #15 K-File)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Continuous Tapered Shaping — تراش مخروطی مداوم (.04/.06)</text>
-    </g>
+  <g transform="translate(153,175)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(400,265)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(647,295)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Coronal Flaring — گشادسازی یک‌سوم کرونال</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Manual Glide Path (#10/#15) — ایجاد مسیر دستی با …</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">NiTi Apical Shaping &amp; NaOCl — شکل‌دهی روتاری + شس…</text>
+  </g>
 </svg>

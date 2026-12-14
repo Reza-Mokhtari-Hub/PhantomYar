@@ -1,83 +1,144 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Preclinical Rotary Bur Silhouettes (#330, #245, #556, Round, Chamfer)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Preclinical Rotary Bur Silhouettes (#330, #245, #556, Round, Chamfer, Shoulder)">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Preclinical Rotary Bur Silhouettes (#330, #245, #556, Round, Chamfer)</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">پروفیل و هندسه فرزهای رایج در آزمایشگاه فانتوم</text>
-  <g transform="translate(0,0)">
-    
-      <g fill="#334155" stroke="#0F2544" stroke-width="1.5">
-        <rect x="131" y="240" width="8" height="120" fill="#CBD5E1"/>
-        <path d="M126 205 Q125 235 131 240 L139 240 Q145 235 144 205 Q141 190 135 190 Q129 190 126 205 Z"/>
-        <rect x="251" y="240" width="8" height="120" fill="#CBD5E1"/>
-        <path d="M245 170 L248 240 L262 240 L265 170 Q255 155 245 170 Z"/>
-        <rect x="371" y="240" width="8" height="120" fill="#CBD5E1"/>
-        <rect x="366" y="165" width="18" height="75" rx="2"/>
-        <rect x="491" y="240" width="8" height="120" fill="#CBD5E1"/>
-        <circle cx="495" cy="195" r="18"/>
-        <rect x="611" y="240" width="8" height="120" fill="#CBD5E1"/>
-        <path d="M604 165 Q615 145 626 165 L622 240 L608 240 Z" fill="#0F766E"/>
-        <rect x="716" y="240" width="8" height="120" fill="#CBD5E1"/>
-        <polygon points="710,160 730,160 725,240 715,240" fill="#D97706"/>
-      </g>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Preclinical Rotary Bur Silhouettes (#330, #245, #556, Round, Chamfer, Shoulder)</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">پروفیل و هندسه فرزهای رایج در آزمایشگاه فانتوم</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Labels under shanks -->
+    <!-- 1. #330 Pear -->
+    <rect x="116" y="230" width="8" height="120" fill="url(#gradMetal)" stroke="#475569" stroke-width="1"/>
+    <path d="M113 196 C110 218 113 228 116 230 L124 230 C127 228 130 218 127 196 C125 186 115 186 113 196 Z" fill="#1E293B" stroke="#0F2544" stroke-width="1.5"/>
+    <text x="120" y="368" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">#330 Pear</text>
+    <!-- 2. #245 Long Pear -->
+    <rect x="226" y="230" width="8" height="120" fill="url(#gradMetal)" stroke="#475569" stroke-width="1"/>
+    <path d="M222 158 C220 205 223 226 226 230 L234 230 C237 226 240 205 238 158 C236 148 224 148 222 158 Z" fill="#1E293B" stroke="#0F2544" stroke-width="1.5"/>
+    <text x="230" y="368" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">#245 (3mm)</text>
+    <!-- 3. #556 Straight Cross-cut Fissure -->
+    <rect x="336" y="230" width="8" height="120" fill="url(#gradMetal)" stroke="#475569" stroke-width="1"/>
+    <rect x="330" y="150" width="20" height="80" rx="2" fill="#334155" stroke="#0F2544" stroke-width="1.5"/>
+    <g stroke="#CBD5E1" stroke-width="1.3">
+      <line x1="331" y1="162" x2="349" y2="162"/><line x1="331" y1="174" x2="349" y2="174"/><line x1="331" y1="186" x2="349" y2="186"/><line x1="331" y1="198" x2="349" y2="198"/><line x1="331" y1="210" x2="349" y2="210"/>
+    </g>
+    <text x="340" y="368" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">#556 Fissure</text>
+    <!-- 4. Round Carbide -->
+    <rect x="446" y="218" width="8" height="132" fill="url(#gradMetal)" stroke="#475569" stroke-width="1"/>
+    <circle cx="450" cy="196" r="20" fill="#334155" stroke="#0F2544" stroke-width="1.5"/>
+    <path d="M435 186 Q450 198 465 186 M435 205 Q450 193 465 205" fill="none" stroke="#CBD5E1" stroke-width="1.3"/>
+    <text x="450" y="368" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">Round #2/#4</text>
+    <!-- 5. Round-End Taper Diamond (Chamfer) -->
+    <rect x="556" y="230" width="8" height="120" fill="url(#gradMetal)" stroke="#475569" stroke-width="1"/>
+    <path d="M551 148 C553 136 567 136 569 148 L566 230 L554 230 Z" fill="#0F766E" stroke="#0F2544" stroke-width="1.5"/>
+    <rect x="553" y="230" width="14" height="8" fill="#2563EB"/>
+    <text x="560" y="368" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">Chamfer Dia.</text>
+    <!-- 6. Flat-End Taper Diamond (Shoulder) -->
+    <rect x="666" y="230" width="8" height="120" fill="url(#gradMetal)" stroke="#475569" stroke-width="1"/>
+    <polygon points="658,144 682,144 676,230 664,230" fill="#D97706" stroke="#0F2544" stroke-width="1.5"/>
+    <rect x="663" y="230" width="14" height="8" fill="#DC2626"/>
+    <text x="670" y="368" text-anchor="middle" font-size="11" font-weight="700" fill="#B45309">Shoulder Dia.</text>
     
   </g>
-  
-    <g transform="translate(136,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(256,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(376,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-    <g transform="translate(496,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
-    </g>
-    <g transform="translate(616,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
-    </g>
-    <g transform="translate(720,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">6</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">#330 Pear Bur (0.8×1.6mm) — فرز گلابی #330</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">#245 Pear Bur (0.8×3.0mm) — فرز #245</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">#556 Straight Fissure — فیشور استوانه‌ای #556</text>
-    </g><g transform="translate(415,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Round Carbide Bur — فرز روند (#2 / #4)</text>
-    </g><g transform="translate(30,463)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">5</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Round-End Taper Diamond — الماسه تورپدو چمفر</text>
-    </g><g transform="translate(415,463)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">6</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Flat-End Taper Diamond — الماسه فلت‌اند شولدر</text>
-    </g>
+  <g transform="translate(120,208)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(230,190)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(340,190)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <g transform="translate(450,196)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  </g>
+  <g transform="translate(560,184)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+  </g>
+  <g transform="translate(670,184)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">6</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,408)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">#330 Pear Bur — فرز گلابی ۳۳۰</text>
+  </g>
+  <g transform="translate(402,408)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">#245 Pear Bur — فرز گلابی بلند ۲۴۵</text>
+  </g>
+  <g transform="translate(26,436)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">#556 Fissure — فیشور استوانه‌ای ۵۵۶</text>
+  </g>
+  <g transform="translate(402,436)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Round Bur — فرز روند کارباید</text>
+  </g>
+  <g transform="translate(26,464)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">5</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Chamfer Diamond — الماسه تورپدو چمفر</text>
+  </g>
+  <g transform="translate(402,464)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">6</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Shoulder Diamond — الماسه فلت‌اند شولدر</text>
+  </g>
 </svg>

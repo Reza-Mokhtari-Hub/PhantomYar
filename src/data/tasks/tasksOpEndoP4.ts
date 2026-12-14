@@ -436,7 +436,7 @@ export const TASKS_OP_ENDO_P4: PracticalTask[] = [
       },
     ],
     keywords: ['حفاظت پالپ', 'کلسیم هیدروکساید', 'دایکال', 'گلاس آینومر', 'لاینر و بیس', 'RDT'],
-    images: ['img-p4-op-pulp-protection-liners'],
+    images: ['img-cand-239-mat-dycal-liner', 'img-cand-008-op-gic-base', 'img-p4-op-pulp-protection-liners'],
     referenceIds: ['ref-sturdevant-7e', 'ref-phillips-13e'],
     relatedTaskIds: ['op-caries-diagnostic-removal', 'op-class-ii-proximal-box', 'op-posterior-composite-prep'],
     contentStatus: 'needs-review',

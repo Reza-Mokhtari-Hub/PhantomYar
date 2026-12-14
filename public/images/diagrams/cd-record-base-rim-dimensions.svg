@@ -32,7 +32,7 @@
   <rect class="bg" width="960" height="560" rx="16"/>
   <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
   <text x="922" y="43" text-anchor="end" class="h1">ابعاد استاندارد ریم مومی اکلوژن (Occlusal Rim) در فک بالا و پایین</text>
-  <text x="922" y="64" text-anchor="end" class="sub">Standard Maxillary & Mandibular Occlusal Wax Rim Dimensions (mm)</text>
+  <text x="922" y="64" text-anchor="end" class="sub">Standard Maxillary &amp; Mandibular Occlusal Wax Rim Dimensions (mm)</text>
   <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
   
         <rect class="panel" x="24" y="96" width="444" height="418" rx="14"/>

@@ -1,46 +1,104 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Primary vs Permanent Molar Pulp & Cervical Morphology">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Primary vs Permanent Molar Anatomy &amp; Cervical Constriction">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Primary vs Permanent Molar Pulp & Cervical Morphology</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">تفاوت‌های ساختاری مولر شیری با مولر دائمی</text>
-  <g transform="translate(0,0)">
-    
-      <path d="M220 140 Q290 115 360 140 Q370 190 340 220 L375 340 L345 340 L290 250 L235 340 L205 340 L240 220 Q210 190 220 140 Z" fill="#FEF9C3" stroke="#0F2544" stroke-width="2.5"/>
-      <path d="M245 145 L335 145 L320 205 L260 205 Z" fill="#F87171" stroke="#B91C1C"/>
-      <circle cx="290" cy="310" r="24" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
-      <path d="M490 115 Q570 95 640 115 L635 230 L610 345 L585 345 L570 255 L545 345 L520 345 L495 230 Z" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Primary vs Permanent Molar Anatomy &amp; Cervical Constriction</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">تفاوت آناتومی مولر شیری و دائمی (تنگی سرویکال، عاج نازک و واگرایی ریشه)</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Left: Primary Molar with Premolar Bud -->
+    <rect x="44" y="84" width="340" height="278" rx="12" fill="#FFFDFD" stroke="#0F766E" stroke-width="1.6"/>
+    <text x="214" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F766E">Primary Molar (دندان شیری)</text>
+    <!-- Crown & widely flared roots -->
+    <path d="M135,138 C122,162 128,195 148,205 L105,332 Q115,342 128,332 L175,245 L252,245 L298,332 Q312,342 322,332 L278,205 C298,195 304,162 290,138 Q250,126 212,135 Q175,126 135,138 Z" fill="url(#gradEnamel)" stroke="#334155" stroke-width="2"/>
+    <!-- Thin dentin & large high pulp chamber -->
+    <path d="M148,150 Q212,142 276,150 L264,205 L298,325 L260,242 L166,242 L128,325 L162,205 Z" fill="url(#gradDentin)" stroke="#CA8A04" stroke-width="1"/>
+    <path d="M168,162 Q180,152 195,168 Q212,175 232,168 Q248,152 258,162 L245,210 L180,210 Z" fill="url(#gradPulp)" stroke="#E11D48" stroke-width="1.5"/>
+    <!-- Developing permanent premolar bud tucked inside flared roots -->
+    <ellipse cx="212" cy="296" rx="34" ry="26" fill="#E0F2FE" stroke="#0284C7" stroke-width="2" stroke-dasharray="4,2"/>
+    <text x="212" y="300" text-anchor="middle" font-size="10" font-weight="700" fill="#0369A1">Permanent Bud</text>
+    <!-- Arrows pointing to thin wall & cervical constriction -->
+    <text x="58" y="212" font-size="10" font-weight="700" fill="#DC2626">Cervical Waist</text>
+
+    <!-- Right: Permanent Molar comparison -->
+    <rect x="416" y="84" width="340" height="278" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="586" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F2544">Permanent Molar (دندان دائمی)</text>
+    <path d="M510,132 L662,132 L658,202 L646,332 Q630,340 618,332 L600,245 L572,245 L554,332 Q540,340 526,332 L514,202 Z" fill="url(#gradEnamel)" stroke="#334155" stroke-width="2"/>
+    <path d="M532,158 L640,158 L636,204 L628,322 L592,240 L580,240 L544,322 L536,204 Z" fill="url(#gradDentin)" stroke="#CA8A04" stroke-width="1"/>
+    <path d="M558,176 L614,176 L610,218 L562,218 Z" fill="url(#gradPulp)" stroke="#E11D48" stroke-width="1.5"/>
+    <text x="586" y="352" text-anchor="middle" font-size="10.5" fill="#475569">Thicker enamel/dentin &amp; deeper pulp</text>
     
   </g>
-  
-    <g transform="translate(272,140)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(224,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(288,310)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Thin Enamel/Dentin Over Pulp Horn — مینا و عاج نازک (~۱mm)</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Marked Cervical Constriction — تنگی برجسته سرویکال (Cervical Constriction)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Flared Roots Enclosing Permanent Bud — ریشه‌های واگرا و باریک</text>
-    </g>
+  <g transform="translate(182,152)">
+    <circle r="13" fill="#DC2626" opacity="0.22"/>
+    <circle r="9.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(146,205)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(296,305)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#DC2626"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Thin Enamel &amp; High Horn — مینا و عاج نازک (~۱mm)</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Cervical Constriction — تنگی برجسته سرویکال</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Flared Roots + Bud — ریشه‌های واگرا و جوانه دائمی</text>
+  </g>
 </svg>

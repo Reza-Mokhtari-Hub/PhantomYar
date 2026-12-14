@@ -32,7 +32,7 @@
   <rect class="bg" width="960" height="560" rx="16"/>
   <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
   <text x="922" y="43" text-anchor="end" class="h1">پروتکل حفاظت پالپ: ضخامت باقی‌مانده عاج (RDT) و انتخاب Liner / Base</text>
-  <text x="922" y="64" text-anchor="end" class="sub">Pulp Protection Protocol by Remaining Dentin Thickness (RDT): Ca(OH)2, RMGI & Bond</text>
+  <text x="922" y="64" text-anchor="end" class="sub">Pulp Protection Protocol by Remaining Dentin Thickness (RDT): Ca(OH)2, RMGI &amp; Bond</text>
   <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
   
         <rect class="panel" x="24" y="96" width="292" height="418" rx="14"/>

@@ -1,39 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Simple Interrupted Suture Bite Depth & Knot Placement">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Simple Interrupted Suturing: 3–4mm Bite, Depth &amp; Lateral Knot">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Simple Interrupted Suture Bite Depth & Knot Placement</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">هندسه بخیه منقطع ساده و جای‌گذاری گره در کنار خط برش</text>
-  <g transform="translate(0,0)">
-    
-      <rect x="180" y="140" width="440" height="200" rx="14" fill="#FFE4E6" stroke="#E11D48" stroke-width="2"/>
-      <line x1="400" y1="140" x2="400" y2="340" stroke="#DC2626" stroke-width="3"/>
-      <path d="M315 215 Q400 185 485 215" fill="none" stroke="#0F2544" stroke-width="4"/>
-      <path d="M315 275 Q400 245 485 275" fill="none" stroke="#0F2544" stroke-width="4"/>
-      <circle cx="485" cy="215" r="7" fill="#0F766E"/>
-      <circle cx="485" cy="275" r="7" fill="#0F766E"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Simple Interrupted Suturing: 3–4mm Bite, Depth &amp; Lateral Knot</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">مکانیک بخیه ساده منفرد (فاصله ۳–۴mm، عبور عمود و گره جانبی)</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Soft tissue flap edges cross-section -->
+    <rect x="60" y="255" width="680" height="90" rx="8" fill="url(#gradBone)" stroke="#D97706" stroke-width="1.4"/>
+    <!-- Left tissue edge -->
+    <path d="M60,185 L370,185 L370,255 L60,255 Z" fill="url(#gradGingiva)" stroke="#BE123C" stroke-width="1.8"/>
+    <!-- Right tissue edge -->
+    <path d="M390,185 L700,185 L700,255 L390,255 Z" fill="url(#gradGingiva)" stroke="#BE123C" stroke-width="1.8"/>
+    <!-- Incision gap -->
+    <line x1="380" y1="168" x2="380" y2="262" stroke="#DC2626" stroke-width="2" stroke-dasharray="4,3"/>
+    <text x="380" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#DC2626">Incision Line</text>
+    <!-- Suture loop passing deep and lateral knot -->
+    <path d="M250,185 C250,242 290,248 380,248 C470,248 510,242 510,185 Q490,145 380,145 Q270,145 250,185 Z" fill="none" stroke="#0F2544" stroke-width="3.6"/>
+    <!-- Lateral Surgeon's Knot positioned away from incision -->
+    <circle cx="250" cy="176" r="8" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.8"/>
+    <line x1="242" y1="172" x2="215" y2="155" stroke="#0F2544" stroke-width="2.5"/>
+    <line x1="242" y1="180" x2="215" y2="195" stroke="#0F2544" stroke-width="2.5"/>
+    <!-- 3-4mm bite indicators -->
+    <line x1="390" y1="175" x2="510" y2="175" stroke="#0F766E" stroke-width="2" marker-start="url(#arrTeal)" marker-end="url(#arrTeal)"/>
+    <text x="450" y="168" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">3–4 mm Bite</text>
+    <text x="200" y="140" font-size="11" font-weight="700" fill="#0F766E">Knot Lateral to Incision</text>
+    <text x="530" y="218" font-size="11" fill="#881337">Deeper bite &gt; superficial</text>
+    <text x="530" y="234" font-size="10.5" fill="#881337">(Everts wound margins)</text>
     
   </g>
-  
-    <g transform="translate(304,200)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(496,190)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">3–4mm Margin Bite & Perpendicular Entry — فاصله ۳–۴ mm و عبور عمود</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Knot Positioned Lateral to Incision — استقرار گره در سمت جانبی برش</text>
-    </g>
+  <g transform="translate(450,175)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(250,176)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">3–4mm Margin Bite — فاصله ۳–۴ میلی‌متری و عبور عم…</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Lateral Knot — استقرار گره در سمت جانبی برش</text>
+  </g>
 </svg>

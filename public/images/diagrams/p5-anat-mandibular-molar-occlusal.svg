@@ -1,65 +1,128 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Mandibular First Molar 5-Cusp Y-Groove Pattern">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Mandibular First Molar 5-Cusp Y-Groove Pattern (#36 / #19)">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Mandibular First Molar 5-Cusp Y-Groove Pattern</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">الگوی پنج‌کاسپی و شیار Y شکل مولر اول پایین (#36/#19)</text>
-  <g transform="translate(0,0)">
-    
-      <path d="M210 135 Q410 105 590 155 Q605 250 565 330 Q395 360 220 320 Q195 230 210 135 Z" fill="#FFFBEB" stroke="#0F2544" stroke-width="3"/>
-      <path d="M235 230 L340 228 L420 240 L530 225" fill="none" stroke="#0F766E" stroke-width="3"/>
-      <line x1="340" y1="228" x2="325" y2="128" stroke="#0F766E" stroke-width="2.5"/>
-      <line x1="485" y1="230" x2="535" y2="145" stroke="#0F766E" stroke-width="2.5"/>
-      <line x1="420" y1="240" x2="425" y2="338" stroke="#D97706" stroke-width="3"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Mandibular First Molar 5-Cusp Y-Groove Pattern (#36 / #19)</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">الگوی پنج‌کاسپی و شیار Y شکل مولر اول پایین (#۳۶)</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <text x="400" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">BUCCAL (باکال — ۳ کاسپ)</text>
+    <text x="400" y="368" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">LINGUAL (لینگوال — ۲ کاسپ)</text>
+    <text x="148" y="232" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">MESIAL</text>
+    <text x="652" y="232" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">DISTAL</text>
+    <!-- Pentagonal outline (broader buccally, tapering lingually) -->
+    <path d="M210 142 C255 112 340 112 395 122 C445 114 505 122 548 152 C590 182 592 238 560 288 C516 334 445 344 395 338 C310 346 238 332 208 282 C192 235 190 178 210 142 Z" fill="#FFFBEB" stroke="#0F2544" stroke-width="3"/>
+    <!-- Inner occlusal table -->
+    <path d="M236 164 C272 138 345 140 392 146 C440 140 492 148 525 170 C556 196 558 238 532 272 C494 310 438 318 395 314 C320 320 260 306 234 268 C220 230 220 192 236 164 Z" fill="#FEF9C3" stroke="#CA8A04" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <!-- Y-pattern developmental grooves -->
+    <path d="M242 225 L348 225 L412 242 L488 224 L545 230" fill="none" stroke="#0F766E" stroke-width="3" stroke-linecap="round"/>
+    <!-- MB groove -->
+    <line x1="348" y1="225" x2="342" y2="128" stroke="#0F766E" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- DB groove -->
+    <line x1="488" y1="224" x2="528" y2="146" stroke="#0F766E" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Lingual groove forming the Y -->
+    <line x1="412" y1="242" x2="412" y2="334" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+    <!-- Pits -->
+    <circle cx="412" cy="242" r="5" fill="#0F2544"/>
+    <circle cx="270" cy="225" r="3.5" fill="#0F2544"/>
+    <circle cx="518" cy="227" r="3.5" fill="#0F2544"/>
+    <text x="275" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">MB</text>
+    <text x="425" y="175" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">DB</text>
+    <text x="540" y="200" text-anchor="middle" font-size="10.5" font-weight="700" fill="#D97706">Distal</text>
+    <text x="310" y="295" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">ML Cusp</text>
+    <text x="485" y="295" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">DL Cusp</text>
     
   </g>
-  
-    <g transform="translate(256,150)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(416,140)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(544,175)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-    <g transform="translate(288,300)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
-    </g>
-    <g transform="translate(480,300)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">MB Cusp — مزیوباکال</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">DB Cusp — دیستوباکال</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Distal Cusp — کاسپ دیستال</text>
-    </g><g transform="translate(415,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">ML Cusp — مزیولینگوال</text>
-    </g><g transform="translate(30,463)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">5</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">DL Cusp — دیستولینگوال</text>
-    </g>
+  <g transform="translate(272,152)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(425,148)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(555,186)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <g transform="translate(308,282)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  </g>
+  <g transform="translate(486,282)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,408)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Mesiobuccal Cusp — کاسپ مزیوباکال</text>
+  </g>
+  <g transform="translate(402,408)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Distobuccal Cusp — کاسپ دیستوباکال</text>
+  </g>
+  <g transform="translate(26,436)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Distal Cusp (5th) — کاسپ دیستال (پنجم)</text>
+  </g>
+  <g transform="translate(402,436)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Mesiolingual Cusp — کاسپ مزیولینگوال</text>
+  </g>
+  <g transform="translate(26,464)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">5</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Distolingual Cusp — کاسپ دیستولینگوال</text>
+  </g>
 </svg>

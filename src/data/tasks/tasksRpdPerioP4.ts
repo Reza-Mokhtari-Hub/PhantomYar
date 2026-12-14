@@ -856,7 +856,7 @@ export const TASKS_RPD_PERIO_P4: PracticalTask[] = [
       },
     ],
     keywords: ['اکسپلورر پریو', 'ODU 11/12', 'جرم زیرلثه ای', 'حس لامسه', 'CEJ'],
-    images: ['img-p4-inst-explorer-perio-probe-pair', 'img-perio-anatomy-svg'],
+    images: ['img-cand-060-calculus-typodont', 'img-p4-inst-explorer-perio-probe-pair', 'img-perio-anatomy-svg'],
     referenceIds: ['ref-carranza-13e'],
     relatedTaskIds: ['perio-anatomy-charting', 'perio-subgingival-root-planing', 'perio-furcation-mobility-assessment'],
     contentStatus: 'needs-review',

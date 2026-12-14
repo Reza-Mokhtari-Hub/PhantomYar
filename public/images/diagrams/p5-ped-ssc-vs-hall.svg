@@ -1,38 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Conventional SSC Preparation vs Hall Technique Seal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Pediatric Stainless Steel Crown: Conventional Prep vs Hall Technique">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Conventional SSC Preparation vs Hall Technique Seal</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">روکش SSC مرسوم در برابر تکنیک بیولوژیک هال (Hall Technique)</text>
-  <g transform="translate(0,0)">
-    
-      <rect x="135" y="120" width="220" height="220" rx="14" fill="#EFF6FF" stroke="#0F2544" stroke-width="2"/>
-      <path d="M190 175 L300 175 L300 285 L190 285 Z" fill="#94A3B8" stroke="#0F2544" stroke-width="3"/>
-      <rect x="445" y="120" width="220" height="220" rx="14" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
-      <path d="M500 165 L610 165 L610 285 L500 285 Z" fill="#CBD5E1" stroke="#0F766E" stroke-width="3"/>
-      <ellipse cx="555" cy="200" rx="22" ry="12" fill="#92400E"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Pediatric Stainless Steel Crown: Conventional Prep vs Hall Technique</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">تاج پیش‌ساخته اطفال (SSC): تراش متداول در برابر تکنیک بیولوژیک هال</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Left: Conventional SSC -->
+    <rect x="44" y="84" width="340" height="278" rx="12" fill="#EFF6FF" stroke="#0F2544" stroke-width="1.5"/>
+    <text x="214" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F2544">Conventional SSC Preparation</text>
+    <!-- Reduced tooth stump -->
+    <path d="M150,180 L278,180 L272,272 L156,272 Z" fill="url(#gradDentin)" stroke="#CA8A04" stroke-width="1.5"/>
+    <path d="M178,205 L250,205 L245,255 L183,255 Z" fill="url(#gradPulp)" opacity="0.8"/>
+    <!-- SSC metallic shell over reduced crown -->
+    <path d="M138,266 L142,158 Q214,148 286,158 L290,266" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+    <!-- Reduction arrows -->
+    <line x1="214" y1="138" x2="214" y2="176" stroke="#0F2544" stroke-width="2" marker-end="url(#arrNavy)"/>
+    <text x="214" y="132" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F2544">1.0–1.5 mm Occlusal + Slice</text>
+    <text x="214" y="315" text-anchor="middle" font-size="10.5" fill="#475569">Requires local anesthesia &amp; bur prep</text>
+
+    <!-- Right: Hall Technique -->
+    <rect x="416" y="84" width="340" height="278" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+    <text x="586" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F766E">Hall Technique (No Caries Removal)</text>
+    <!-- Unprepared intact crown with sealed carious lesion -->
+    <path d="M510,162 Q586,152 662,162 L652,272 L520,272 Z" fill="url(#gradEnamel)" stroke="#334155" stroke-width="1.8"/>
+    <!-- Sealed occlusal carious lesion -->
+    <ellipse cx="586" cy="182" rx="34" ry="18" fill="#78350F" opacity="0.82"/>
+    <text x="586" y="186" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">Sealed Caries</text>
+    <!-- GIC luting cement layer + SSC -->
+    <path d="M500,266 L505,148 Q586,138 667,148 L672,266" fill="none" stroke="#94A3B8" stroke-width="8"/>
+    <path d="M506,264 L510,154 Q586,144 662,154 L666,264" fill="none" stroke="#FEF08A" stroke-width="3.5"/>
+    <text x="586" y="315" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">Zero drilling · GIC Seal starves biofilm</text>
     
   </g>
-  
-    <g transform="translate(256,200)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(544,200)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Conventional SSC Prep — تراش استاندارد SSC (۱.۰–۱.۵mm اکلوزال)</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Hall Technique Biological Seal — تکنیک هال (بدون تراش + سمان GIC)</text>
-    </g>
+  <g transform="translate(214,158)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(586,152)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Conventional Prep — تراش استاندارد ۱.۰–۱.۵ mm</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Hall Biological Seal — تکنیک هال (بدون تراش + GIC)</text>
+  </g>
 </svg>

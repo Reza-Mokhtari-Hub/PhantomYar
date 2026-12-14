@@ -161,7 +161,7 @@ export const TASKS_PED_ORTHO: PracticalTask[] = [
       },
     ],
     keywords: ['دندان شیری', 'فرز 330', 'T-Band', 'کلاس II کودکان', 'Primary Molar'],
-    images: ['img-ped-primary-chart-svg', 'img-ped-ssc-space-svg', 'img-op-class-ii-box-svg'],
+    images: ['img-cand-079-ped-molar-morphology', 'img-ped-primary-chart-svg', 'img-ped-ssc-space-svg', 'img-op-class-ii-box-svg'],
     referenceIds: ['ref-mcdonald-11e', 'ref-wheelers-11e', 'ref-sturdevant-7e'],
     relatedTaskIds: ['ped-ssc-crown-prep', 'ped-pulp-space-maintainer', 'op-class-ii-proximal-box'],
     contentStatus: 'needs-review',

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Spaulding Classification & Instrument Reprocessing Workflow (CDC Guidance)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Spaulding Classification &amp; Instrument Reprocessing Workflow (CDC Guidance)">
   <defs>
     <style>
       .bg { fill: #F8FAFC; }
@@ -29,7 +29,7 @@
   <rect class="bg" width="960" height="560" rx="16"/>
   <rect x="18" y="16" width="924" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
   <text x="922" y="44" text-anchor="end" class="h1">طبقه‌بندی اسپالدینگ و گردش کار پاکسازی تا استریلیزاسیون در محیط آموزشی</text>
-  <text x="922" y="65" text-anchor="end" class="sub">Spaulding Classification & Instrument Reprocessing Workflow (CDC Guidance)</text>
+  <text x="922" y="65" text-anchor="end" class="sub">Spaulding Classification &amp; Instrument Reprocessing Workflow (CDC Guidance)</text>
   <text x="34" y="52" class="note">PhantomYar Educational Diagram</text>
   
       <rect class="panel" x="28" y="96" width="904" height="185"/>

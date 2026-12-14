@@ -1,48 +1,106 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Working Length Reference & Apical Constriction (CDJ)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Working Length Reference &amp; Apical Constriction (CDJ)">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Working Length Reference & Apical Constriction (CDJ)</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">طول کارکرد (Working Length) و اناتومی آپیکال</text>
-  <g transform="translate(0,0)">
-    
-      <path d="M350 95 L450 95 L430 345 Q400 365 370 345 Z" fill="#FEF9C3" stroke="#0F2544" stroke-width="2.5"/>
-      <path d="M385 95 L415 95 L404 300 L408 345 L392 345 L396 300 Z" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.5"/>
-      <rect x="385" y="98" width="30" height="10" rx="3" fill="#D97706"/>
-      <line x1="400" y1="68" x2="400" y2="302" stroke="#0F2544" stroke-width="3"/>
-      <line x1="440" y1="300" x2="520" y2="300" stroke="#0F766E" stroke-width="2" stroke-dasharray="4 3"/>
-      <line x1="435" y1="345" x2="520" y2="345" stroke="#DC2626" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Working Length Reference &amp; Apical Constriction (CDJ)</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">طول کارکرد (Working Length) و آناتومی آپیکال</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Root longitudinal cross section -->
+    <path d="M320 92 L480 92 L455 322 Q435 368 400 368 Q365 368 345 322 Z" fill="url(#gradDentin)" stroke="#0F2544" stroke-width="2.5"/>
+    <!-- Cementum apical thickness -->
+    <path d="M348 295 L345 322 Q365 368 400 368 Q435 368 455 322 L452 295 Q428 318 400 316 Q372 318 348 295 Z" fill="#FDE68A" stroke="#CA8A04" stroke-width="1.8"/>
+    <!-- Root canal lumen narrowing to CDJ then widening to apical foramen -->
+    <path d="M376 92 L424 92 L408 302 L416 355 L392 355 L392 302 Z" fill="url(#gradPulp)" stroke="#BE123C" stroke-width="1.5"/>
+    <!-- K-file + Rubber Stopper at reference cusp -->
+    <line x1="295" y1="94" x2="505" y2="94" stroke="#0F2544" stroke-width="2" stroke-dasharray="5 3"/>
+    <text x="200" y="98" font-size="10.5" font-weight="700" fill="#0F2544">Occlusal Reference</text>
+    <rect x="382" y="96" width="36" height="12" rx="3" fill="#D97706" stroke="#0F2544" stroke-width="1.5"/>
+    <line x1="400" y1="74" x2="400" y2="302" stroke="#0F2544" stroke-width="3.5"/>
+    <!-- Measurement bracket WL -->
+    <line x1="290" y1="96" x2="290" y2="302" stroke="#0F766E" stroke-width="2.5"/>
+    <line x1="282" y1="302" x2="440" y2="302" stroke="#0F766E" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="278" y="205" text-anchor="end" font-size="11.5" font-weight="700" fill="#0F766E">Working Length</text>
+    <!-- 0.5-1.0mm short of radiographic apex -->
+    <line x1="468" y1="302" x2="535" y2="302" stroke="#0F766E" stroke-width="1.8"/>
+    <line x1="455" y1="352" x2="535" y2="352" stroke="#DC2626" stroke-width="1.8"/>
+    <line x1="448" y1="368" x2="535" y2="368" stroke="#64748B" stroke-width="1.5"/>
+    <text x="542" y="306" font-size="10.5" font-weight="700" fill="#0F766E">Apical Constriction (CDJ)</text>
+    <text x="542" y="330" font-size="10" fill="#475569">0.5 – 1.0 mm short</text>
+    <text x="542" y="355" font-size="10.5" font-weight="700" fill="#DC2626">Major Foramen</text>
+    <text x="542" y="372" font-size="10" fill="#64748B">Anatomic Apex</text>
     
   </g>
-  
-    <g transform="translate(400,100)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(400,300)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(400,345)">
-      <circle r="13" fill="#DC2626" opacity="0.18"/>
-      <circle r="9" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Occlusal Reference & Silicone Stopper — نقطه مرجع کرونال و استاپر</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Apical Constriction (0.5–1mm short) — تنگی آپیکال (Minor Foramen)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#DC2626"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Radiographic Apex — فورامن ماژور و اپکس رادیوگرافیک</text>
-    </g>
+  <g transform="translate(400,102)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(400,302)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(404,352)">
+    <circle r="13" fill="#DC2626" opacity="0.22"/>
+    <circle r="9.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Coronal Reference &amp; Stop — نقطه مرجع تاجی و استاپر</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Apical Constriction (CDJ) — تنگی آپیکال (نقطه پای…</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#DC2626"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Major Apical Foramen — فورامن آپیکال اصلی</text>
+  </g>
 </svg>

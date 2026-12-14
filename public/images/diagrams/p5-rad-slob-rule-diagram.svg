@@ -1,48 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Clark’s Rule / SLOB Localization Diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="SLOB / Buccal Object Rule (Same Lingual, Opposite Buccal)">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Clark’s Rule / SLOB Localization Diagram</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">قانون SLOB (Same Lingual, Opposite Buccal) در مکان‌یابی باکولینگوال</text>
-  <g transform="translate(0,0)">
-    
-      <circle cx="400" cy="180" r="18" fill="#D97706" stroke="#0F2544" stroke-width="2"/>
-      <circle cx="400" cy="270" r="18" fill="#0F766E" stroke="#0F2544" stroke-width="2"/>
-      <rect x="170" y="130" width="60" height="45" rx="6" fill="#0F2544"/>
-      <line x1="230" y1="152" x2="585" y2="310" stroke="#D97706" stroke-width="2" stroke-dasharray="5 3"/>
-      <line x1="230" y1="152" x2="585" y2="230" stroke="#0F766E" stroke-width="2" stroke-dasharray="5 3"/>
-      <rect x="585" y="120" width="16" height="230" fill="#64748B"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">SLOB / Buccal Object Rule (Same Lingual, Opposite Buccal)</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">قانون SLOB در رادیوگرافی (هم‌جهت لینگوال، خلاف‌جهت باکال)</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Buccal side top, Lingual/Film side bottom -->
+    <text x="54" y="102" font-size="11" font-weight="700" fill="#64748B">MESIAL ←</text>
+    <text x="746" y="102" text-anchor="end" font-size="11" font-weight="700" fill="#64748B">→ DISTAL</text>
+
+    <!-- Initial Cone directly above objects (x=400, y=95) -->
+    <rect x="348" y="84" width="104" height="36" rx="8" fill="#E2E8F0" stroke="#64748B" stroke-width="1.6"/>
+    <text x="400" y="106" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">0° Beam</text>
+    <line x1="400" y1="120" x2="400" y2="332" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="4,3"/>
+
+    <!-- Mesially shifted cone (x=250, y=92) -->
+    <rect x="192" y="84" width="116" height="36" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+    <text x="250" y="106" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">Mesial Shift</text>
+    <line x1="342" y1="102" x2="314" y2="102" stroke="#1D4ED8" stroke-width="2.5" marker-end="url(#arrNavy)"/>
+
+    <!-- Objects at x=400: Buccal at y=188, Lingual at y=274 -->
+    <!-- Ray 1: from (250,120) through Buccal (400,188): dy=68, dx=150 -> at y=332, dy=212 -> dx=467 -> x=717 -->
+    <line x1="250" y1="120" x2="678" y2="332" stroke="#DC2626" stroke-width="2.2" stroke-dasharray="5,3"/>
+    <!-- Ray 2: from (250,120) through Lingual (400,274): dy=154, dx=150 -> at y=332, dy=212 -> dx=206 -> x=456 -->
+    <line x1="250" y1="120" x2="456" y2="332" stroke="#0F766E" stroke-width="2.2" stroke-dasharray="5,3"/>
+
+    <!-- Receptor Film at y=332 -->
+    <rect x="120" y="332" width="600" height="14" rx="4" fill="#1E293B"/>
+    <text x="140" y="364" font-size="10.5" font-weight="700" fill="#0F2544">Radiographic Film Receptor</text>
+
+    <!-- Projections on film -->
+    <circle cx="456" cy="339" r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="456" y="366" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">Lingual moves MESIAL (Same)</text>
+    <circle cx="678" cy="339" r="9" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="668" y="366" text-anchor="middle" font-size="10.5" font-weight="700" fill="#DC2626">Buccal moves DISTAL (Opposite)</text>
+
+    <!-- Actual object pins -->
+    <circle cx="400" cy="192" r="14" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="422" y="196" font-size="11" font-weight="700" fill="#DC2626">Buccal Object</text>
+    <circle cx="400" cy="274" r="14" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="380" y="278" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">Lingual Object</text>
     
   </g>
-  
-    <g transform="translate(208,160)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(416,175)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(416,275)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Tube Shifted Mesially — جابه‌جایی تیوب به سمت مزیال</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Buccal Object -> Moves Opposite — شیء باکال (Opposite / دیستال)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Lingual Object -> Moves Same — شیء لینگوال (Same / مزیال)</text>
-    </g>
+  <g transform="translate(250,102)">
+    <circle r="13" fill="#1D4ED8" opacity="0.22"/>
+    <circle r="9.5" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(678,339)">
+    <circle r="13" fill="#DC2626" opacity="0.22"/>
+    <circle r="9.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(456,339)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#1D4ED8"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Mesial Tube Shift — جابه‌جایی تیوب به سمت مزیال</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#DC2626"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Buccal -&gt; Opposite — شیء باکال (حرکت خلاف جهت)</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Lingual -&gt; Same — شیء لینگوال (حرکت هم‌جهت)</text>
+  </g>
 </svg>

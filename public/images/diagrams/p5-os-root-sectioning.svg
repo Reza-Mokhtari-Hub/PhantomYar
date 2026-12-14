@@ -1,53 +1,107 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Multi-Rooted Tooth Sectioning & Alveoloplasty Principles">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Surgical Molar Sectioning, Individual Elevation &amp; Bone Smoothing">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Multi-Rooted Tooth Sectioning & Alveoloplasty Principles</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">جداسازی ریشه‌های مولر واگرا (Root Sectioning) و حذف لبه تیز استخوان</text>
-  <g transform="translate(0,0)">
-    
-      <rect x="70" y="105" width="205" height="250" rx="14" fill="#EFF6FF" stroke="#0F2544" stroke-width="2"/>
-      <rect x="298" y="105" width="205" height="250" rx="14" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
-      <rect x="526" y="105" width="205" height="250" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
-      <text x="172" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#0F2544">Furcation Cut Line</text>
-      <text x="400" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#0F766E">Individual Root Elevation</text>
-      <text x="628" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#D97706">Bone File Smoothing</text>
-      <line x1="275" y1="225" x2="298" y2="225" stroke="#334155" stroke-width="3"/>
-      <line x1="503" y1="225" x2="526" y2="225" stroke="#334155" stroke-width="3"/>
-      <circle cx="172" cy="270" r="34" fill="#FFFFFF" stroke="#0F2544" stroke-width="2.5"/>
-      <rect x="366" y="236" width="68" height="68" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.5"/>
-      <polygon points="628,232 666,304 590,304" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Surgical Molar Sectioning, Individual Elevation &amp; Bone Smoothing</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">تکنیک تقسیم ریشه مولر، الویشن جداگانه و تسطیح استخوان آلوئولار</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Step 1: Molar sectioned cleanly through furcation -->
+    <rect x="34" y="88" width="232" height="270" rx="12" fill="#EFF6FF" stroke="#0F2544" stroke-width="1.5"/>
+    <text x="150" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#0F2544">1. Furcation Sectioning</text>
+    <path d="M84,155 L216,155 L210,210 L195,315 Q180,322 172,305 L162,235 L138,235 L128,305 Q120,322 105,315 L90,210 Z" fill="url(#gradEnamel)" stroke="#334155" stroke-width="2"/>
+    <line x1="150" y1="128" x2="150" y2="248" stroke="#DC2626" stroke-width="4" stroke-dasharray="6,3"/>
+    <text x="150" y="342" text-anchor="middle" font-size="10" fill="#DC2626">Avoid lingual plate perforation</text>
+
+    <!-- Step 2: Individual Root Elevation -->
+    <rect x="284" y="88" width="232" height="270" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+    <text x="400" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#0F766E">2. Individual Elevation</text>
+    <path d="M322,226 L372,226 L372,330 L322,330 Z" fill="url(#gradBone)" stroke="#D97706" stroke-width="1.2"/>
+    <path d="M430,226 L480,226 L480,330 L430,330 Z" fill="url(#gradBone)" stroke="#D97706" stroke-width="1.2"/>
+    <path d="M352,182 L392,182 L386,302 Q370,312 358,302 Z" fill="url(#gradDentin)" stroke="#B45309" stroke-width="1.8"/>
+    <path d="M412,202 L450,202 L444,308 Q430,318 418,308 Z" fill="url(#gradDentin)" stroke="#B45309" stroke-width="1.8"/>
+    <line x1="372" y1="176" x2="372" y2="128" stroke="#0F766E" stroke-width="3" marker-end="url(#arrTeal)"/>
+    <text x="400" y="344" text-anchor="middle" font-size="10" fill="#0F766E">Lift each root along path of exit</text>
+
+    <!-- Step 3: Bone File Smoothing -->
+    <rect x="534" y="88" width="232" height="270" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+    <text x="650" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#B45309">3. Bone File Smoothing</text>
+    <path d="M565,246 L615,246 L622,285 L650,235 L678,285 L685,246 L735,246 L735,332 L565,332 Z" fill="url(#gradBone)" stroke="#D97706" stroke-width="1.8"/>
+    <line x1="600" y1="226" x2="700" y2="226" stroke="#0F2544" stroke-width="5" stroke-linecap="round"/>
+    <text x="650" y="212" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F2544">Pull-Stroke Bone File</text>
+    <text x="650" y="344" text-anchor="middle" font-size="10" fill="#B45309">Remove sharp crestal spicules</text>
     
   </g>
-  
-    <g transform="translate(184,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(400,225)">
-      <circle r="13" fill="#D97706" opacity="0.18"/>
-      <circle r="9" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(616,225)">
-      <circle r="13" fill="#0F2544" opacity="0.18"/>
-      <circle r="9" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Furcation Cut Line — Furcation Cut Line</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#D97706"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Individual Root Elevation — Individual Root Elevation</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F2544"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Bone File Smoothing — Bone File Smoothing</text>
-    </g>
+  <g transform="translate(150,192)">
+    <circle r="13" fill="#DC2626" opacity="0.22"/>
+    <circle r="9.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(372,162)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(650,226)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#DC2626"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Furcation Cut Line — برش دقیق در ناحیه فورکیشن</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Individual Elevation — الویشن مجزای هر ریشه</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Bone File Smoothing — تسطیح لبه‌های تیز استخوان</text>
+  </g>
 </svg>

@@ -1,61 +1,121 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Preclinical Endodontic Procedural Errors Map">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Preclinical Endodontic Procedural Errors Map</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">خطاهای تکنیکی درمان ریشه (Ledge, Zip, Perforation, Overfill)</text>
-  <g transform="translate(0,0)">
-    
-      <g fill="#FEF9C3" stroke="#0F2544" stroke-width="2">
-        <path d="M130 110 L215 110 L195 250 Q180 320 140 340 L125 320 Q150 270 130 110 Z"/>
-        <path d="M285 110 L370 110 L350 250 Q335 320 295 340 L280 320 Q305 270 285 110 Z"/>
-        <path d="M440 110 L525 110 L505 250 Q490 320 450 340 L435 320 Q460 270 440 110 Z"/>
-        <path d="M595 110 L680 110 L660 250 Q645 320 605 340 L590 320 Q615 270 595 110 Z"/>
-      </g>
-      <path d="M172 115 L178 225 L195 232" fill="none" stroke="#DC2626" stroke-width="4"/>
-      <polygon points="325,295 345,335 295,338" fill="#D97706"/>
-      <rect x="462" y="195" width="38" height="12" fill="#DC2626"/>
-      <path d="M635 115 L635 370" stroke="#F97316" stroke-width="6"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Preclinical Endodontic Procedural Errors Map</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">نقشه خطاهای پره‌کلینیک اندودانتیکس (لج، زیپ، پرفوریشن و شکست فایل)</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- 4 curved roots side-by-side -->
+    <!-- 1. Ledge -->
+    <g transform="translate(56,0)">
+      <path d="M55 96 L125 96 L108 242 Q94 316 54 342 L38 326 Q65 280 55 96 Z" fill="url(#gradDentin)" stroke="#0F2544" stroke-width="2"/>
+      <path d="M84 96 L75 232 Q68 292 48 326" fill="none" stroke="#FCA5A5" stroke-width="6"/>
+      <path d="M84 96 L94 232 L106 238" fill="none" stroke="#DC2626" stroke-width="4"/>
+      <text x="82" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#DC2626">Ledge</text>
+    </g>
+    <!-- 2. Zip & Elbow -->
+    <g transform="translate(232,0)">
+      <path d="M55 96 L125 96 L108 242 Q94 316 54 342 L38 326 Q65 280 55 96 Z" fill="url(#gradDentin)" stroke="#0F2544" stroke-width="2"/>
+      <path d="M84 96 L78 240 L60 296 L72 330 L42 332 Z" fill="#EF4444" opacity="0.75"/>
+      <text x="82" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#D97706">Zipping &amp; Elbow</text>
+    </g>
+    <!-- 3. Strip Perforation -->
+    <g transform="translate(408,0)">
+      <path d="M35 96 L145 96 L132 340 L108 340 L92 225 L68 340 L44 340 Z" fill="url(#gradDentin)" stroke="#0F2544" stroke-width="2"/>
+      <path d="M62 96 L64 235 L95 258" fill="none" stroke="#DC2626" stroke-width="6"/>
+      <circle cx="96" cy="258" r="8" fill="#DC2626"/>
+      <text x="90" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#B91C1C">Strip Perforation</text>
+    </g>
+    <!-- 4. Separated Instrument -->
+    <g transform="translate(584,0)">
+      <path d="M55 96 L125 96 L108 242 Q94 316 54 342 L38 326 Q65 280 55 96 Z" fill="url(#gradDentin)" stroke="#0F2544" stroke-width="2"/>
+      <path d="M84 96 L75 232 Q68 292 48 326" fill="none" stroke="#FCA5A5" stroke-width="6"/>
+      <path d="M72 252 Q66 292 50 322" fill="none" stroke="#0F2544" stroke-width="5" stroke-linecap="round"/>
+      <text x="82" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#0F2544">Separated File</text>
+    </g>
     
   </g>
-  
-    <g transform="translate(176,225)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(328,300)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(480,210)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-    <g transform="translate(632,340)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Canal Ledge — ایجاد پله (Ledge)</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Apical Transportation / Zip — زیپ‌شدگی آپیکال (Apical Zip)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Strip Perforation — پرفوراسیون (Strip / Furcation)</text>
-    </g><g transform="translate(415,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Overfill / Extrusion — اورفیل (Overextension)</text>
-    </g>
+  <g transform="translate(160,236)">
+    <circle r="13" fill="#DC2626" opacity="0.22"/>
+    <circle r="9.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(292,310)">
+    <circle r="13" fill="#D97706" opacity="0.22"/>
+    <circle r="9.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(504,258)">
+    <circle r="13" fill="#B91C1C" opacity="0.22"/>
+    <circle r="9.5" fill="#B91C1C" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <g transform="translate(648,286)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#DC2626"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Ledge Formation — ایجاد لج در دیواره بیرونی</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#D97706"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Apical Zip &amp; Elbow — زیپ آپیکال (ساعت‌شنی)</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#B91C1C"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Furcation Strip Perforation — پرفوریشن ناحیه خطر …</text>
+  </g>
+  <g transform="translate(402,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Separated File — شکستن ابزار در کانال</text>
+  </g>
 </svg>

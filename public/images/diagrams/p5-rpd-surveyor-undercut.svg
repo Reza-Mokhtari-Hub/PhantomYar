@@ -1,46 +1,117 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Dental Surveyor Analysis, Survey Line & 0.01" Undercut Gauge">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Dental Surveyor, Survey Line &amp; 0.01&quot; Retentive Undercut">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Dental Surveyor Analysis, Survey Line & 0.01" Undercut Gauge</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">تحلیل کست با سرویور نی و گیج آندرکات ۰.۰۱ اینچ</text>
-  <g transform="translate(0,0)">
-    
-      <path d="M350 340 L350 220 C340 165 375 130 415 130 C455 130 485 170 475 225 L475 340 Z" fill="#FEF9C3" stroke="#0F2544" stroke-width="2.5"/>
-      <line x1="335" y1="90" x2="335" y2="310" stroke="#334155" stroke-width="5"/>
-      <line x1="340" y1="205" x2="480" y2="205" stroke="#DC2626" stroke-width="3" stroke-dasharray="6 3"/>
-      <circle cx="348" cy="245" r="7" fill="#0F766E"/>
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Dental Surveyor, Survey Line &amp; 0.01&quot; Retentive Undercut</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">میله سرویور، خط سرو (Height of Contour) و ناحیه آندرکات ۰.۰۱ اینچ</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
+    <!-- Surveyor base & vertical arm -->
+    <rect x="115" y="328" width="250" height="22" rx="6" fill="#334155"/>
+    <rect x="90" y="96" width="22" height="240" rx="4" fill="#64748B"/>
+    <rect x="90" y="90" width="265" height="18" rx="4" fill="#475569"/>
+    <!-- Analyzing / Carbon rod -->
+    <rect x="312" y="108" width="10" height="162" fill="url(#gradMetal)" stroke="#1E293B" stroke-width="1.4"/>
+    <polygon points="312,270 322,270 317,282" fill="#0F2544"/>
+    <!-- Tilted Cast base -->
+    <g transform="rotate(-6 260 280)">
+      <path d="M170,290 L355,290 L368,325 L155,325 Z" fill="#E2E8F0" stroke="#64748B" stroke-width="1.6"/>
+      <!-- Abutment molar/premolar crown -->
+      <path d="M235,288 C230,248 212,226 218,195 C224,174 290,174 298,196 C305,224 288,248 282,288 Z" fill="url(#gradEnamel)" stroke="#334155" stroke-width="2"/>
+      <!-- Survey line (Height of Contour) -->
+      <path d="M216,204 Q258,215 300,204" fill="none" stroke="#DC2626" stroke-width="3" stroke-dasharray="6,3"/>
+      <!-- Gingival tissue ridge -->
+      <path d="M175,288 Q210,276 235,288 L282,288 Q312,275 352,288" fill="url(#gradGingiva)" stroke="#BE123C" stroke-width="1.4"/>
+    </g>
+    <!-- Enlarged right inset showing Undercut Gauge 0.01" -->
+    <rect x="440" y="92" width="318" height="258" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="458" y="116" font-size="12" font-weight="700" fill="#0F2544">0.01" Undercut Gauge Detail</text>
+    <!-- Magnified buccal tooth contour -->
+    <path d="M510,140 C555,140 592,168 592,205 C592,240 558,266 555,315 L495,315 L495,140 Z" fill="url(#gradEnamel)" stroke="#334155" stroke-width="2"/>
+    <line x1="495" y1="205" x2="602" y2="205" stroke="#DC2626" stroke-width="2.6" stroke-dasharray="5,3"/>
+    <text x="498" y="198" font-size="10.5" font-weight="700" fill="#DC2626">Survey Line (HOC)</text>
+    <!-- Gauge shank + lip -->
+    <rect x="615" y="128" width="12" height="175" fill="url(#gradMetal)" stroke="#334155" stroke-width="1.5"/>
+    <rect x="572" y="256" width="43" height="10" rx="2" fill="#0F766E"/>
+    <line x1="592" y1="205" x2="592" y2="275" stroke="#0F2544" stroke-width="1.2" stroke-dasharray="3,2"/>
+    <!-- Retentive clasp arm resting in undercut -->
+    <path d="M515,180 Q568,186 584,225 Q589,246 572,258" fill="none" stroke="#0F766E" stroke-width="6" stroke-linecap="round"/>
+    <text x="635" y="258" font-size="11" font-weight="700" fill="#0F766E">0.01" (0.25mm)</text>
+    <text x="635" y="274" font-size="10" fill="#475569">Retentive Tip</text>
+    <text x="458" y="156" font-size="10.5" fill="#64748B">Supra-bulge (Reciprocal)</text>
+    <text x="458" y="290" font-size="10.5" fill="#0F766E">Infra-bulge (Retentive)</text>
     
   </g>
-  
-    <g transform="translate(320,125)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(416,210)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(368,275)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Vertical Analyzing / Carbon Rod — میله عمودی سرویور</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Survey Line — خط سرو (Height of Contour)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Retentive Terminal Undercut (0.01") — ناحیه آندرکات ۰.۰۱ اینچ</text>
-    </g>
+  <g transform="translate(317,178)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(260,209)">
+    <circle r="13" fill="#DC2626" opacity="0.22"/>
+    <circle r="9.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(574,256)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Analyzing Rod — میله عمودی سرویور</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#DC2626"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Survey Line — خط سرو (Height of Contour)</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">0.01&quot; Undercut — ناحیه آندرکات ۰.۰۱ اینچ</text>
+  </g>
 </svg>

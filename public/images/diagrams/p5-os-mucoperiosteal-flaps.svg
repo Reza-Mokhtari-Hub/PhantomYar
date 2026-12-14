@@ -1,48 +1,134 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Mucoperiosteal Flap Designs & Vascular Base Width">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Surgical Mucoperiosteal Flap Designs (Envelope, Triangular, Trapezoidal)">
+  <defs>
+    <linearGradient id="gradEnamel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gradDentin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gradPulp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="gradGingiva" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="gradBone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
   <rect width="800" height="500" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
-  <rect x="0" y="0" width="800" height="56" rx="16" fill="#0F2544"/>
-  <rect x="0" y="40" width="800" height="16" fill="#0F2544"/>
-  <text x="24" y="27" font-family="system-ui, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Mucoperiosteal Flap Designs & Vascular Base Width</text>
-  <text x="776" y="34" text-anchor="end" font-family="system-ui, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#5EEAD4" direction="rtl">انواع طراحی فلاپ موکوپریوستئال (Envelope, Triangular, Trapezoidal)</text>
-  <g transform="translate(0,0)">
+  <rect x="0" y="0" width="800" height="58" rx="16" fill="#0F2544"/>
+  <rect x="0" y="42" width="800" height="16" fill="#0F2544"/>
+  <text x="20" y="23" font-family="system-ui, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Surgical Mucoperiosteal Flap Designs (Envelope, Triangular, Trapezoidal)</text>
+  <text x="780" y="46" text-anchor="end" font-family="Tahoma, system-ui, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4" direction="rtl">طراحی فلاپ‌های جراحی دهان (پاکتی، مثلثی و ذوزنقه‌ای)</text>
+  <rect x="16" y="66" width="768" height="316" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g id="diagram-layer">
+
     
-      <rect x="85" y="135" width="190" height="190" rx="12" fill="#FFE4E6" stroke="#0F2544" stroke-width="1.5"/>
-      <path d="M110 185 L250 185" stroke="#DC2626" stroke-width="3.5" stroke-dasharray="6 3"/>
-      <rect x="305" y="135" width="190" height="190" rx="12" fill="#FFE4E6" stroke="#0F2544" stroke-width="1.5"/>
-      <path d="M350 285 L365 185 L470 185" fill="none" stroke="#DC2626" stroke-width="3.5" stroke-dasharray="6 3"/>
-      <rect x="525" y="135" width="190" height="190" rx="12" fill="#FFE4E6" stroke="#0F2544" stroke-width="1.5"/>
-      <path d="M550 285 L575 185 L665 185 L690 285" fill="none" stroke="#DC2626" stroke-width="3.5" stroke-dasharray="6 3"/>
+        <rect x="34" y="86" width="232" height="274" rx="12" fill="#FFFDFD" stroke="#CBD5E1" stroke-width="1.5"/>
+        <text x="150" y="110" text-anchor="middle" font-size="12" font-weight="700" fill="#0F2544">1. Envelope Flap</text>
+        <!-- Four anterior/premolar crowns + roots hint in bone -->
+        <rect x="62" y="130" width="38" height="46" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <rect x="108" y="128" width="40" height="48" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <rect x="156" y="130" width="38" height="46" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <rect x="202" y="134" width="36" height="42" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <!-- Scalloped gingiva -->
+        <path d="M50,178 Q81,168 104,178 Q128,165 152,178 Q175,168 198,178 Q220,170 248,178 L248,336 L50,336 Z" fill="url(#gradGingiva)" stroke="#BE123C" stroke-width="1.2"/>
+        <!-- Mucogingival line -->
+        <line x1="52" y1="226" x2="246" y2="226" stroke="#9F1239" stroke-width="1" stroke-dasharray="3,3"/>
+        
+        <rect x="284" y="86" width="232" height="274" rx="12" fill="#FFFDFD" stroke="#CBD5E1" stroke-width="1.5"/>
+        <text x="400" y="110" text-anchor="middle" font-size="12" font-weight="700" fill="#0F2544">2. Triangular Flap</text>
+        <!-- Four anterior/premolar crowns + roots hint in bone -->
+        <rect x="312" y="130" width="38" height="46" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <rect x="358" y="128" width="40" height="48" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <rect x="406" y="130" width="38" height="46" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <rect x="452" y="134" width="36" height="42" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <!-- Scalloped gingiva -->
+        <path d="M300,178 Q331,168 354,178 Q378,165 402,178 Q425,168 448,178 Q470,170 498,178 L498,336 L300,336 Z" fill="url(#gradGingiva)" stroke="#BE123C" stroke-width="1.2"/>
+        <!-- Mucogingival line -->
+        <line x1="302" y1="226" x2="496" y2="226" stroke="#9F1239" stroke-width="1" stroke-dasharray="3,3"/>
+        
+        <rect x="534" y="86" width="232" height="274" rx="12" fill="#FFFDFD" stroke="#CBD5E1" stroke-width="1.5"/>
+        <text x="650" y="110" text-anchor="middle" font-size="12" font-weight="700" fill="#0F2544">3. Trapezoidal Flap</text>
+        <!-- Four anterior/premolar crowns + roots hint in bone -->
+        <rect x="562" y="130" width="38" height="46" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <rect x="608" y="128" width="40" height="48" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <rect x="656" y="130" width="38" height="46" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <rect x="702" y="134" width="36" height="42" rx="8" fill="url(#gradEnamel)" stroke="#475569" stroke-width="1.5"/>
+        <!-- Scalloped gingiva -->
+        <path d="M550,178 Q581,168 604,178 Q628,165 652,178 Q675,168 698,178 Q720,170 748,178 L748,336 L550,336 Z" fill="url(#gradGingiva)" stroke="#BE123C" stroke-width="1.2"/>
+        <!-- Mucogingival line -->
+        <line x1="552" y1="226" x2="746" y2="226" stroke="#9F1239" stroke-width="1" stroke-dasharray="3,3"/>
+        
+    <!-- Panel 1 incision: Sulcular only -->
+    <path d="M62,178 Q81,168 104,178 Q128,165 152,178 Q175,168 198,178" fill="none" stroke="#0F2544" stroke-width="3.2" stroke-dasharray="6,3"/>
+    <text x="150" y="295" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F2544">Sulcular incision only (Best blood supply)</text>
+
+    <!-- Panel 2 incision: Sulcular + 1 mesial vertical release -->
+    <path d="M312,178 Q331,168 354,178 Q378,165 402,178 Q425,168 448,178" fill="none" stroke="#0F766E" stroke-width="3.2" stroke-dasharray="6,3"/>
+    <path d="M312,178 L302,300" fill="none" stroke="#0F766E" stroke-width="3.4" stroke-dasharray="6,3"/>
+    <text x="400" y="325" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F766E">1 Divergent Vertical Release</text>
+
+    <!-- Panel 3 incision: Sulcular + 2 divergent releases (Broad Base) -->
+    <path d="M562,178 Q581,168 604,178 Q628,165 652,178 Q675,168 698,178" fill="none" stroke="#DC2626" stroke-width="3.2" stroke-dasharray="6,3"/>
+    <path d="M562,178 L548,300" fill="none" stroke="#DC2626" stroke-width="3.4" stroke-dasharray="6,3"/>
+    <path d="M698,178 L714,300" fill="none" stroke="#DC2626" stroke-width="3.4" stroke-dasharray="6,3"/>
+    <text x="650" y="325" text-anchor="middle" font-size="10.5" font-weight="600" fill="#DC2626">Base Wider Than Apex (Broad Base)</text>
     
   </g>
-  
-    <g transform="translate(176,210)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
-    </g>
-    <g transform="translate(400,210)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
-    </g>
-    <g transform="translate(624,210)">
-      <circle r="13" fill="#0F766E" opacity="0.18"/>
-      <circle r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
-      <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
-    </g>
-  <rect x="18" y="394" width="764" height="94" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-  <g transform="translate(30,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Envelope Flap (Sulcular Only) — فلاپ پاکتی (Envelope)</text>
-    </g><g transform="translate(415,415)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Triangular Flap (1 Vertical Release) — فلاپ مثلثی (یک رلیز عمودی)</text>
-    </g><g transform="translate(30,439)">
-      <circle cx="8" cy="-4" r="7" fill="#0F766E"/>
-      <text x="8" y="-1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
-      <text x="22" y="-1" font-family="system-ui, Tahoma, sans-serif" font-size="11" fill="#0F2544">Trapezoidal Flap (Broad Base) — فلاپ ذوزنقه‌ای (دو رلیز واگرا)</text>
-    </g>
+  <g transform="translate(132,174)">
+    <circle r="13" fill="#0F2544" opacity="0.22"/>
+    <circle r="9.5" fill="#0F2544" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <g transform="translate(308,240)">
+    <circle r="13" fill="#0F766E" opacity="0.22"/>
+    <circle r="9.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <g transform="translate(706,240)">
+    <circle r="13" fill="#DC2626" opacity="0.22"/>
+    <circle r="9.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+    <text y="3.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+  <rect x="16" y="390" width="768" height="98" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(26,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F2544"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Envelope Flap — فلاپ پاکتی (بدون رلیز عمودی)</text>
+  </g>
+  <g transform="translate(402,414)">
+    <circle cx="8" cy="-4" r="7.5" fill="#0F766E"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Triangular Flap — فلاپ مثلثی (یک رلیز عمودی)</text>
+  </g>
+  <g transform="translate(26,450)">
+    <circle cx="8" cy="-4" r="7.5" fill="#DC2626"/>
+    <text x="8" y="-0.8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="21" y="-1" font-family="Tahoma, system-ui, sans-serif" font-size="10.8" fill="#0F2544">Trapezoidal Base — فلاپ ذوزنقه‌ای (قاعده پهن)</text>
+  </g>
 </svg>
