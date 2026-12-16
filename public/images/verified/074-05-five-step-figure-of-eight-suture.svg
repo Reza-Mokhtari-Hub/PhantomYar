@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Figure-of-Eight Socket Retention Suture Sequence (A→B→C→D Crossover Lock)">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.6; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.6; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.6; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.6; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.6; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 15px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 11.8px; font-weight: 700; fill: #0F2544; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+      .num { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="24" width="184" height="22" rx="6" fill="#0F2544"/>
+  <text x="120" y="39" text-anchor="middle" class="badge">FACULTY REVIEW DRAFT (074)</text>
+  <text x="926" y="38" text-anchor="end" class="h1">الگوی ۵ مرحله‌ای بخیه هشت (Figure-of-Eight) برای ثبات پک هموستاتیک</text>
+  <text x="926" y="59" text-anchor="end" class="sub">Figure-of-Eight Socket Retention Suture Sequence (A→B→C→D Crossover Lock)</text>
+  
+  <rect class="panel" x="22" y="90" width="916" height="446" rx="12"/>
+  <text x="916" y="122" text-anchor="end" class="lbl">ترتیب عبور سوزن ۳-۰ غیرقابل جذب / قابل جذب روی حفره کشیده‌شده</text>
+  <text x="916" y="140" text-anchor="end" class="en">Four-Point Corner Passage Creating Protective X-Bridge Over Absorbable Packing</text>
+  <!-- Occlusal diagram -->
+  <ellipse cx="260" cy="315" rx="115" ry="72" fill="#FDA4AF" stroke="#9F1239" stroke-width="2"/>
+  <ellipse cx="260" cy="315" rx="68" ry="42" fill="#9F1239"/>
+  <circle cx="205" cy="258" r="14" fill="#0F2544"/><text x="205" y="263" text-anchor="middle" class="num">1</text>
+  <circle cx="315" cy="372" r="14" fill="#0D9488"/><text x="315" y="377" text-anchor="middle" class="num">2</text>
+  <circle cx="315" cy="258" r="14" fill="#2563EB"/><text x="315" y="263" text-anchor="middle" class="num">3</text>
+  <circle cx="205" cy="372" r="14" fill="#D97706"/><text x="205" y="377" text-anchor="middle" class="num">4</text>
+  <line x1="205" y1="258" x2="315" y2="372" stroke="#FFFFFF" stroke-width="3.5"/>
+  <line x1="315" y1="258" x2="205" y2="372" stroke="#FFFFFF" stroke-width="3.5"/>
+  <text x="260" y="422" text-anchor="middle" class="en-b">MB(1) → DL(2) → DB(3) → ML(4) → Tie</text>
+
+  <rect x="440" y="166" width="470" height="338" rx="10" class="teal-soft"/>
+  <text x="894" y="196" text-anchor="end" class="lbl">۵ گام اجرای دقیق بخیه Figure-of-Eight:</text>
+  <text x="894" y="226" text-anchor="end" class="lbl-sm">گام ۱: ورود سوزن از مزیوباکال (MB) لثه با فاصله حداقل ۳ میلی‌متر از لبه برش.</text>
+  <text x="894" y="254" text-anchor="end" class="lbl-sm">گام ۲: عبور مورب از فراز حفره و خروج در ناحیه دیستولینگوال (DL).</text>
+  <text x="894" y="282" text-anchor="end" class="lbl-sm">گام ۳: انتقال سوزن از سطح به دیستوباکال (DB) و عبور مجدد از مخاط.</text>
+  <text x="894" y="310" text-anchor="end" class="lbl-sm">گام ۴: عبور مورب دوم روی حفره و خروج در مزیولینگوال (ML) تا ضربدر X کامل شود.</text>
+  <text x="894" y="338" text-anchor="end" class="lbl-sm">گام ۵: گره‌زدن جراحی ۲-۱-۱ در سمت باکال بدون کشش بیش‌ازحد و پاره کردن پاپیلا.</text>
+  <text x="894" y="380" text-anchor="end" class="lbl" style="fill:#0F2544">هدف کلیدی:</text>
+  <text x="894" y="406" text-anchor="end" class="lbl-sm">نزدیک‌کردن نسبی لبه‌ها و قفل کردن ژلفوم در جای خود بدون انسداد کامل درناژ.</text>
+  <text x="480" y="564" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار — مرجع استاندارد پره‌کلینیک و کنترل کیفیت</text>
+</svg>

@@ -892,7 +892,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     steps: [
       { id: 'ic-pep-step-1', order: 1, titleFa: 'اجرای تکنیک اسکوپ یک‌دستی (One-Handed Scoop Technique)', titleEn: 'One-Handed Scoop Recapping Execution', explanation: 'درپوش سوزن را روی سطح صاف میز بگذارید، با یک دست سرنگ را هدایت کرده تا نوک سوزن وارد درپوش شود و با تکیه درپوش به لبه یا بلندکردن به سمت بالا آن را قفل کنید.', substeps: ['قفل‌کردن نهایی درپوش فقط از پایه پایینی آن پس از پوشش کامل نوک.'], importantNotes: ['دست غیرعامل هرگز نباید هم‌تراز درپوش روی میز قرار گیرد یا به سمت نوک سوزن برود.'], qualityChecks: ['انجام ۵ مرتبه اسکوپ یک‌دستی پی‌درپی بدون هیچ تماس دست دوم.'], imageIds: ['img-p5-svg-ic-sharps'], referenceIds: ['ref-cdc-osha-sharps'] },
       { id: 'ic-pep-step-2', order: 2, titleFa: 'خارج‌سازی تیغ بیستوری با هموستات و کنترل حد ۳/۴ سطل زباله تیز', titleEn: 'Hemostat Blade Removal & Sharps Fill-Line Audit', explanation: 'پشت تیغ بیستوری را با سوزن‌گیر گرفته، زبانه را کمی بالا بیاورید و در جهت دور از بدن تا انداختن مستقیم داخل سطل Sharps بکشید.', substeps: ['کنترل علامت حداکثر خط پرشدگی (سه چهارم حجم) سطل زباله‌های تیز پیش از انداختن.'], importantNotes: ['فشردن زباله داخل سطل تیز با دست یا انداختن سوزن داخل کیسه زباله عفونی معمولی خطای حیاتی است.'], qualityChecks: ['جداسازی کنترل‌شده تیغ بدون استفاده از انگشتان و کنترل سطح <۷۵٪ سطل.'], imageIds: ['img-p4-inst-mayo-hegar-needle-holder'], referenceIds: ['ref-cdc-dental-2016'] },
-      { id: 'ic-pep-step-3', order: 3, titleFa: 'شبیه‌سازی سناریوی واکنش فوری پس از مواجهه (PEP Flowchart)', titleEn: 'Post-Exposure Prophylaxis (PEP) Response Drill', explanation: 'در سناریوی تمرینی: شستشوی آرام با آب و صابون (بدون فشردن خشن یا مالیدن وایتکس)، ثبت فوری گزارش سرپرست بخش، ارجاع آزمایشگاهی منبع و پیگیری PEP ظرف ۲ ساعت را ترتیب‌گذاری کنید.', substeps: ['توضیح تفاوت مراقبت شستشوی مخاط چشم (شستشو ۱۵ دقیقه‌ای با سرم فیزیولوژی/چشم‌شوی) با زخم پوستی.'], importantNotes: ['فشردن شدید زخم برای خونریزی یا مالیدن مواد سوزاننده مانند هیپوکلریت سبب آسیب بیشتر بافتی می‌شود.'], qualityChecks: ['توالی ۱۰۰٪ درست و دقیق مراحل واکنش اورژانسی CDC.'], imageIds: ['img-p4-ic-hand-hygiene-6-steps'], referenceIds: ['ref-cdc-hand-hygiene-dental'] },
+      { id: 'ic-pep-step-3', order: 3, titleFa: 'شبیه‌سازی سناریوی واکنش فوری پس از مواجهه (PEP Flowchart)', titleEn: 'Post-Exposure Prophylaxis (PEP) Response Drill', explanation: 'در سناریوی تمرینی: شستشوی آرام با آب و صابون (بدون فشردن خشن یا مالیدن وایتکس)، ثبت فوری گزارش سرپرست بخش، ارجاع آزمایشگاهی منبع و پیگیری PEP ظرف ۲ ساعت را ترتیب‌گذاری کنید.', substeps: ['توضیح تفاوت مراقبت شستشوی مخاط چشم (شستشو ۱۵ دقیقه‌ای با سرم فیزیولوژی/چشم‌شوی) با زخم پوستی.'], importantNotes: ['فشردن شدید زخم برای خونریزی یا مالیدن مواد سوزاننده مانند هیپوکلریت سبب آسیب بیشتر بافتی می‌شود.'], qualityChecks: ['توالی ۱۰۰٪ درست و دقیق مراحل واکنش اورژانسی CDC.'], imageIds: ['img-p4-ic-hand-hygiene-6-steps', 'img-m35-142-cdc-pep-flowchart'], referenceIds: ['ref-cdc-hand-hygiene-dental'] },
     ],
     checkpoints: [
       { id: 'ic-pep-cp-1', title: 'اجرای بی‌نقص اسکوپ یک‌دستی بدون دخالت دست مقابل', description: 'در تمام ۵ نوبت تکرار، دست دوم پشت یا کنار بدن باقی بماند.', relatedStepIds: ['ic-pep-step-1'], referenceIds: ['ref-cdc-osha-sharps'] },
@@ -909,7 +909,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'ic-pep-del-1', title: 'تاییدیه مهارت عملی کنترل اشیای تیز + برگه سناریوی PEP', description: 'ثبت مشاهده مستقیم مربی/هم‌تیمی در آزمایشگاه.', requiredCount: 1, criteria: ['اجرای ایمن یک‌دستی و صحت گام‌های PEP'], isMandatory: true, relatedStepIds: ['ic-pep-step-3'] },
     ],
-    images: ['img-p5-svg-ic-sharps', 'img-p4-inst-mayo-hegar-needle-holder'],
+    images: ['img-p5-svg-ic-sharps', 'img-p4-inst-mayo-hegar-needle-holder', 'img-m35-142-cdc-pep-flowchart', 'img-p2-142-cdc-stop-sticks-poster', 'img-p2-142-sharps-container-photo', 'img-p2-142-cdc-pep-2h-svg'],
     referenceIds: ['ref-cdc-osha-sharps', 'ref-cdc-dental-2016', 'ref-cdc-hand-hygiene-dental'],
     relatedTaskIds: ['ic-sharps-waste-management', 'os-asepsis-instruments'],
     contentStatus: 'needs-review',
@@ -1023,7 +1023,7 @@ export const TASKS_P5_PART_2: PracticalTask[] = [
     deliverables: [
       { id: 'erg-alt-del-1', title: 'فرم ارزیابی پوسچر نشسته و ایستاده تکمیل‌شده توسط هم‌گروهی', description: 'گزارش اصلاحات پوسچر در آزمایشگاه.', requiredCount: 1, criteria: ['حفظ محور خنثی در هر دو حالت'], isMandatory: true, relatedStepIds: ['erg-alt-step-3'] },
     ],
-    images: ['img-p5-svg-erg-posture', 'img-p5-svg-erg-clock'],
+    images: ['img-b8-152-seated-ergonomic-posture', 'img-b9-152-standing-dental-posture', 'img-b9-152-seated-standing-comparison', 'img-p5-svg-erg-posture', 'img-p5-svg-erg-clock'],
     referenceIds: ['ref-pmc-talpos-2022', 'ref-pmc-khan-2013', 'ref-modern-dental-14e'],
     relatedTaskIds: ['erg-operator-stool-calibration', 'erg-posture-clock-zones'],
     contentStatus: 'needs-review',

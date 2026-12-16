@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="CDC/NIOSH Needle-Stick Post-Exposure Emergency Steps: Wash → Report → &lt;2h PEP → Follow-Up">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.6; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.6; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.6; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.6; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.6; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 15px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 11.8px; font-weight: 700; fill: #0F2544; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+      .num { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="24" width="184" height="22" rx="6" fill="#0F2544"/>
+  <text x="120" y="39" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">پروتکل اورژانس CDC پس از فرورفتن سوزن آلوده (پنجره طلایی کمتر از ۲ ساعت PEP)</text>
+  <text x="926" y="59" text-anchor="end" class="sub">CDC/NIOSH Needle-Stick Post-Exposure Emergency Steps: Wash → Report → &lt;2h PEP → Follow-Up</text>
+  
+  <rect class="panel" x="22" y="90" width="916" height="446" rx="12"/>
+  <text x="916" y="122" text-anchor="end" class="lbl">اقدامات فوری گام‌به‌گام به محض آسیب پوستی با سوزن یا تیغ جراحی آلوده</text>
+  <text x="916" y="140" text-anchor="end" class="en">Never Squeeze Wound or Apply Bleach/Caustics • Start HIV PEP Within 2 Hours (Max 72h)</text>
+
+  <rect x="40" y="168" width="198" height="236" rx="10" class="teal-soft"/>
+  <rect x="52" y="180" width="24" height="24" rx="12" fill="#0D9488"/><text x="64" y="196" text-anchor="middle" class="num">1</text>
+  <text x="226" y="198" text-anchor="end" class="lbl">شستشوی فوری</text>
+  <text x="226" y="230" text-anchor="end" class="lbl-sm">• شستشو با آب روان و صابون</text>
+  <text x="226" y="252" text-anchor="end" class="lbl-sm">• مخاط/چشم: سالین فراوان</text>
+  <text x="226" y="280" text-anchor="end" class="lbl-sm" style="fill:#BE123C">✗ فشار یا دوشیدن زخم ممنوع</text>
+  <text x="226" y="302" text-anchor="end" class="lbl-sm" style="fill:#BE123C">✗ وایتکس و ضدعفونی قوی ممنوع</text>
+  <text x="139" y="382" text-anchor="middle" class="en">0–5 Minutes Immediate Care</text>
+
+  <rect x="254" y="168" width="198" height="236" rx="10" class="blue-soft"/>
+  <rect x="266" y="180" width="24" height="24" rx="12" fill="#2563EB"/><text x="278" y="196" text-anchor="middle" class="num">2</text>
+  <text x="440" y="198" text-anchor="end" class="lbl">گزارش و آزمایش پایه</text>
+  <text x="440" y="230" text-anchor="end" class="lbl-sm">• اطلاع فوری به سوپروایزر</text>
+  <text x="440" y="252" text-anchor="end" class="lbl-sm">• ثبت نوع سوزن/عمق/بیمار</text>
+  <text x="440" y="274" text-anchor="end" class="lbl-sm">• آزمایش فوری HBV, HCV, HIV</text>
+  <text x="440" y="296" text-anchor="end" class="lbl-sm">  برای فرد و بیمار منبع</text>
+  <text x="353" y="382" text-anchor="middle" class="en">Baseline Serology &amp; Incident Form</text>
+
+  <rect x="468" y="168" width="224" height="236" rx="10" class="rose-soft"/>
+  <rect x="480" y="180" width="24" height="24" rx="12" fill="#E11D48"/><text x="492" y="196" text-anchor="middle" class="num">3</text>
+  <text x="680" y="198" text-anchor="end" class="lbl">پروفیلاکسی PEP (&lt;2h)</text>
+  <text x="680" y="230" text-anchor="end" class="lbl-sm">• شروع داروی HIV PEP ایده‌آل</text>
+  <text x="680" y="252" text-anchor="end" class="lbl-sm">  ظرف ۱ تا ۲ ساعت (حداکثر ۷۲ساعت)</text>
+  <text x="680" y="274" text-anchor="end" class="lbl-sm">• ارزیابی تیتر آنتی‌بادی هپاتیت B</text>
+  <text x="680" y="296" text-anchor="end" class="lbl-sm">  و تزریق HBIG/واکسن در صورت نیاز</text>
+  <text x="580" y="382" text-anchor="middle" class="en-b" style="fill:#BE123C">28-Day Antiretroviral Course</text>
+
+  <rect x="708" y="168" width="208" height="236" rx="10" class="amber-soft"/>
+  <rect x="720" y="180" width="24" height="24" rx="12" fill="#D97706"/><text x="732" y="196" text-anchor="middle" class="num">4</text>
+  <text x="904" y="198" text-anchor="end" class="lbl">پیگیری سرولوژیک</text>
+  <text x="904" y="230" text-anchor="end" class="lbl-sm">• آزمایش‌های تکرارشونده در:</text>
+  <text x="904" y="254" text-anchor="end" class="lbl-sm">  ۶ هفته، ۳ ماه و ۶ ماه</text>
+  <text x="904" y="278" text-anchor="end" class="lbl-sm">• پایش عوارض دارویی و HCV RNA</text>
+  <text x="812" y="382" text-anchor="middle" class="en">6w / 3m / 6m Lab Schedule</text>
+
+  <rect x="40" y="422" width="876" height="94" rx="10" class="slate-soft"/>
+  <text x="900" y="450" text-anchor="end" class="lbl">پیشگیری مهندسی در یونیت (Stop Sticks):</text>
+  <text x="900" y="476" text-anchor="end" class="lbl-sm">هرگز درپوش سرسوزن را با دو دست نبندید (تنها تکنیک Scoop یک‌دستی مجاز است) و بلافاصله پس از کار سرسوزن را در باکس زرد ایمن شارپس بیندازید.</text>
+  <text x="480" y="564" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار — مرجع استاندارد پره‌کلینیک و کنترل کیفیت</text>
+</svg>

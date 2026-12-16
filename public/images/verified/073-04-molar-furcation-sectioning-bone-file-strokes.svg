@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Mandibular Buccolingual vs. Maxillary Y Sectioning + Pull-Stroke Only Bone Filing">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.6; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.6; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.6; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.6; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.6; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 15px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 11.8px; font-weight: 700; fill: #0F2544; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+      .num { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="24" width="184" height="22" rx="6" fill="#0F2544"/>
+  <text x="120" y="39" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">صفحات سکشن ریشه مولر بالا/پایین و هموارسازی با سوهان استخوان میلر ۴۵</text>
+  <text x="926" y="59" text-anchor="end" class="sub">Mandibular Buccolingual vs. Maxillary Y Sectioning + Pull-Stroke Only Bone Filing</text>
+  
+  <rect class="panel" x="22" y="90" width="450" height="446" rx="12"/>
+  <text x="454" y="122" text-anchor="end" class="lbl">صفحات سکشن ریشه مولرها (Sectioning Planes)</text>
+  <text x="454" y="140" text-anchor="end" class="en">Controlled Fissure Bur Cuts Through Furcation — Spare Plates</text>
+  <!-- Mandibular molar occlusal -->
+  <rect x="78" y="168" width="140" height="118" rx="28" fill="#FEF9C3" stroke="#334155" stroke-width="2"/>
+  <line x1="148" y1="162" x2="148" y2="292" stroke="#E11D48" stroke-width="3.5" stroke-dasharray="6 4"/>
+  <text x="148" y="308" text-anchor="middle" class="en-b">Mandibular (M / D)</text>
+  <!-- Maxillary molar occlusal -->
+  <rect x="275" y="168" width="140" height="118" rx="28" fill="#FEF9C3" stroke="#334155" stroke-width="2"/>
+  <path d="M 345 162 L 345 227 L 270 268 M 345 227 L 420 268" stroke="#E11D48" stroke-width="3.5" stroke-dasharray="6 4" fill="none"/>
+  <text x="345" y="308" text-anchor="middle" class="en-b">Maxillary Y (MB/DB/P)</text>
+
+  <rect x="40" y="330" width="414" height="190" rx="10" class="teal-soft"/>
+  <text x="440" y="356" text-anchor="end" class="lbl">قواعد ایمنی سکشن با فرز فیشور جراحی:</text>
+  <text x="440" y="382" text-anchor="end" class="lbl-sm">۱. شستشوی مداوم با نرمال‌سالین سرد استریل حین برش (پیشگیری از نکروز حرارتی).</text>
+  <text x="440" y="406" text-anchor="end" class="lbl-sm">۲. عمق برش از سه چهارم تاج تا فورکیشن؛ تکمیل جداسازی با الواتور مستقیم.</text>
+  <text x="440" y="430" text-anchor="end" class="lbl-sm">۳. هرگز کورتکس لینگوال یا کف سینوس ماگزیلاری را با نوک فرز سوراخ نکنید.</text>
+  <text x="440" y="454" text-anchor="end" class="lbl-sm">۴. خروج هر ریشه در مسیر مستقل با آسیب حداقل به تیغه استخوانی باکال.</text>
+
+  <rect class="panel" x="488" y="90" width="450" height="446" rx="12"/>
+  <text x="920" y="122" text-anchor="end" class="lbl">آلوئولوپلاستی و جهت حرکت سوهان استخوان میلر ۴۵</text>
+  <text x="920" y="140" text-anchor="end" class="en">Miller #45 Serrated Working Ends: PULL STROKE ONLY</text>
+  <!-- Bone ledge + pull arrow -->
+  <path d="M 535 268 Q 620 220 715 245 Q 800 225 885 268 L 885 315 L 535 315 Z" fill="#FEF3C7" stroke="#92400E" stroke-width="2"/>
+  <path d="M 595 190 L 685 234" stroke="#0F2544" stroke-width="7" stroke-linecap="round"/>
+  <line x1="680" y1="220" x2="600" y2="180" stroke="#0D9488" stroke-width="3" marker-end="url(#arrT)"/>
+  <text x="720" y="198" class="en-b" style="fill:#0D9488">PULL STROKE ONLY</text>
+  <text x="720" y="216" class="en" style="fill:#E11D48">NEVER PUSH (Burnishes bone!)</text>
+
+  <rect x="506" y="330" width="414" height="190" rx="10" class="amber-soft"/>
+  <text x="906" y="356" text-anchor="end" class="lbl">پروتکل هموارسازی ریج پس از کشیدن:</text>
+  <text x="906" y="382" text-anchor="end" class="lbl-sm">۱. تراش لبه‌های تیز سپتوم و برجستگی‌های استخوانی با رانژور (Rongeur).</text>
+  <text x="906" y="406" text-anchor="end" class="lbl-sm">۲. سوهان‌کشی یک‌طرفه کششی (Pull stroke) از عمق به سطح تا حذف تمام زوائد.</text>
+  <text x="906" y="430" text-anchor="end" class="lbl-sm">۳. بازبینی لمسی با انگشت دستکش‌دار روی فلپ بسته‌شده برای کشف تیزی پنهان.</text>
+  <text x="906" y="454" text-anchor="end" class="lbl-sm">۴. شستشوی کامل حفره از براده‌های استخوان پیش از بخیه و هموستاز.</text>
+  <text x="480" y="564" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار — مرجع استاندارد پره‌کلینیک و کنترل کیفیت</text>
+</svg>

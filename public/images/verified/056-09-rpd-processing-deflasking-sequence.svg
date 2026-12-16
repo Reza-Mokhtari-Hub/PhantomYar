@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Co-Cr RPD Flask Investing, Heat-Cure Acrylic Packing &amp;amp; Clasp-Safe Deflasking">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .enamel { fill: #F8FAFC; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.6; }
+      .bone { fill: #FEF3C7; stroke: #92400E; stroke-width: 1.6; }
+      .metal { fill: #CBD5E1; stroke: #334155; stroke-width: 1.8; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "Liberation Sans", sans-serif; font-size: 10.5px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "Liberation Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="23" width="182" height="22" rx="6" fill="#0F2544"/>
+  <text x="119" y="38" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">مراحل آزمایشگاهی پخت آکریل و دیفلسکینگ پارشل کروم‌کبالت</text>
+  <text x="926" y="60" text-anchor="end" class="sub">Co-Cr RPD Flask Investing, Heat-Cure Acrylic Packing &amp; Clasp-Safe Deflasking</text>
+  
+  <rect class="panel" x="22" y="92" width="218" height="430" rx="12"/>
+  <rect class="panel" x="254" y="92" width="218" height="430" rx="12"/>
+  <rect class="panel" x="486" y="92" width="218" height="430" rx="12"/>
+  <rect class="panel" x="718" y="92" width="220" height="430" rx="12"/>
+
+  <circle cx="131" cy="122" r="16" fill="#0D9488"/><text x="131" y="127" text-anchor="middle" class="badge" style="font-size:13px">1</text>
+  <text x="131" y="156" text-anchor="middle" class="lbl">گچ‌گذاری در مافل</text>
+  <text x="131" y="174" text-anchor="middle" class="en">Plaster Investing + Co-Cr Base</text>
+  <rect x="48" y="210" width="166" height="90" rx="8" fill="#E2E8F0" stroke="#475569" stroke-width="2"/>
+  <path d="M 62 290 Q 131 235 200 290 Z" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/>
+  <path d="M 78 265 Q 131 245 184 265" stroke="#64748B" stroke-width="4" fill="none"/>
+  <rect x="86" y="236" width="16" height="18" rx="3" fill="#FFFFFF" stroke="#334155"/>
+  <rect x="160" y="236" width="16" height="18" rx="3" fill="#FFFFFF" stroke="#334155"/>
+  <rect x="74" y="248" width="114" height="14" rx="4" fill="#FDA4AF" opacity="0.85"/>
+  <text x="131" y="340" text-anchor="middle" class="lbl-sm">ثبت کست و اسکلت فلزی با پوشش</text>
+  <text x="131" y="360" text-anchor="middle" class="lbl-sm">محافظ کلسپ‌ها در گچ نیمه اول</text>
+  <text x="131" y="395" text-anchor="middle" class="en">Protect clasps in Type III stone</text>
+  <text x="131" y="413" text-anchor="middle" class="en">before second pour</text>
+
+  <circle cx="363" cy="122" r="16" fill="#0D9488"/><text x="363" y="127" text-anchor="middle" class="badge" style="font-size:13px">2</text>
+  <text x="363" y="156" text-anchor="middle" class="lbl">موم‌زدایی و جداساز</text>
+  <text x="363" y="174" text-anchor="middle" class="en">Boil-Out &amp; Separating Medium</text>
+  <rect x="280" y="205" width="166" height="44" rx="6" fill="#CBD5E1" stroke="#475569" stroke-width="1.8"/>
+  <rect x="280" y="266" width="166" height="44" rx="6" fill="#CBD5E1" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 300 288 Q 363 272 426 288" stroke="#0F2544" stroke-width="3.5" fill="none"/>
+  <rect x="295" y="218" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#334155"/>
+  <rect x="415" y="218" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#334155"/>
+  <line x1="363" y1="252" x2="363" y2="264" stroke="#0D9488" stroke-width="2" marker-end="url(#arrT)"/>
+  <text x="363" y="340" text-anchor="middle" class="lbl-sm">خارج‌سازی موم با آب جوش و</text>
+  <text x="363" y="360" text-anchor="middle" class="lbl-sm">اعمال جداکننده فقط روی دیواره گچ</text>
+  <text x="363" y="395" text-anchor="middle" class="en">Keep retention mesh &amp; teeth</text>
+  <text x="363" y="413" text-anchor="middle" class="en">free of separating film</text>
+
+  <circle cx="595" cy="122" r="16" fill="#0D9488"/><text x="595" y="127" text-anchor="middle" class="badge" style="font-size:13px">3</text>
+  <text x="595" y="156" text-anchor="middle" class="lbl">پکینگ دوغابی و پخت حرارتی</text>
+  <text x="595" y="174" text-anchor="middle" class="en">Dough-Stage Packing &amp; Heat Cure</text>
+  <rect x="515" y="205" width="160" height="96" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="535" y="232" width="120" height="44" rx="6" fill="#94A3B8" stroke="#334155" stroke-width="2"/>
+  <rect x="545" y="246" width="100" height="16" rx="3" fill="#FB7185"/>
+  <text x="595" y="222" text-anchor="middle" class="en-b">74°C 8h + 100°C 1h</text>
+  <text x="595" y="340" text-anchor="middle" class="lbl-sm">پرس آزمایشی با سلفون، برش فلاش،</text>
+  <text x="595" y="360" text-anchor="middle" class="lbl-sm">بستن کامل مافل و پخت در حمام آبی</text>
+  <text x="595" y="395" text-anchor="middle" class="en">Trial closure removes excess flash</text>
+  <text x="595" y="413" text-anchor="middle" class="en">before controlled curing bath</text>
+
+  <circle cx="828" cy="122" r="16" fill="#0D9488"/><text x="828" y="127" text-anchor="middle" class="badge" style="font-size:13px">4</text>
+  <text x="828" y="156" text-anchor="middle" class="lbl">دیفلسکینگ و پرداخت محافظتی</text>
+  <text x="828" y="174" text-anchor="middle" class="en">Clasp-Safe Deflasking &amp; Polish</text>
+  <path d="M 755 275 Q 828 242 901 275" stroke="#334155" stroke-width="4" fill="none"/>
+  <path d="M 760 278 C 785 256, 870 256, 895 278 L 890 296 C 865 280, 790 280, 765 296 Z" fill="#FDA4AF" stroke="#9F1239" stroke-width="1.6"/>
+  <rect x="772" y="238" width="16" height="20" rx="3" fill="#FFFFFF" stroke="#334155"/>
+  <rect x="868" y="238" width="16" height="20" rx="3" fill="#FFFFFF" stroke="#334155"/>
+  <path d="M 752 246 Q 742 260 755 274" stroke="#E11D48" stroke-width="2.5" fill="none"/>
+  <text x="828" y="220" text-anchor="middle" class="en" style="fill:#E11D48;font-weight:700">Zero force on Co-Cr clasps!</text>
+  <text x="828" y="340" text-anchor="middle" class="lbl-sm">شکستن بخش‌به‌بخش گچ دور کلسپ‌ها</text>
+  <text x="828" y="360" text-anchor="middle" class="lbl-sm">با اره گچ‌بر بدون دفرمه‌کردن فلز</text>
+  <text x="828" y="395" text-anchor="middle" class="en">Section stone with plaster saw;</text>
+  <text x="828" y="413" text-anchor="middle" class="en">finish flange &amp; polish high shine</text>
+
+  <text x="480" y="566" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — مرجع تصویری راهنما)</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Non-Graphic Elliptical Excisional Biopsy Simulation Pad (3:1 Length-to-Width) &amp;amp; 10% Formalin Fixation">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .enamel { fill: #F8FAFC; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.6; }
+      .bone { fill: #FEF3C7; stroke: #92400E; stroke-width: 1.6; }
+      .metal { fill: #CBD5E1; stroke: #334155; stroke-width: 1.8; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "Liberation Sans", sans-serif; font-size: 10.5px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "Liberation Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="23" width="182" height="22" rx="6" fill="#0F2544"/>
+  <text x="119" y="38" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">الگوی بیوپسی اکسیزیونال بیضوی روی پد شبیه‌ساز و تثبیت فرمالین</text>
+  <text x="926" y="60" text-anchor="end" class="sub">Non-Graphic Elliptical Excisional Biopsy Simulation Pad (3:1 Length-to-Width) &amp; 10% Formalin Fixation</text>
+  
+  <rect class="panel" x="22" y="92" width="585" height="430" rx="12"/>
+  <rect class="panel" x="622" y="92" width="316" height="430" rx="12"/>
+
+  <text x="314" y="122" text-anchor="middle" class="lbl">طراحی بیضی کشیده روی پد سیلیکونی جراحی</text>
+  <text x="314" y="142" text-anchor="middle" class="en">3:1 Length-to-Width | 30° Converging Ends Prevent Dog-Ear Puckering</text>
+
+  <rect x="55" y="164" width="520" height="170" rx="16" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+  <path d="M 110 248 Q 315 178 520 248 Q 315 318 110 248 Z" fill="none" stroke="#0F2544" stroke-width="3" stroke-dasharray="6 4"/>
+  <ellipse cx="315" cy="248" rx="34" ry="20" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+  <text x="315" y="252" text-anchor="middle" class="badge" style="fill:#0F2544">LESION</text>
+  <line x1="315" y1="212" x2="315" y2="226" stroke="#0D9488" stroke-width="2"/>
+  <text x="315" y="205" text-anchor="middle" class="en-b" style="fill:#0D9488">2–3 mm Free Margin</text>
+  <text x="148" y="220" class="en-b" style="fill:#BE123C">~30° Apex</text>
+  <text x="480" y="220" class="en-b" style="fill:#BE123C">~30° Apex</text>
+  <circle cx="430" cy="248" r="5" fill="#2563EB"/>
+  <path d="M 430 248 L 458 272" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="462" y="294" text-anchor="middle" class="en-b" style="fill:#2563EB">Orientation Tag</text>
+
+  <line x1="110" y1="354" x2="520" y2="354" stroke="#0F2544" stroke-width="2"/>
+  <text x="315" y="372" text-anchor="middle" class="en-b">Length = 3 × Width (Elliptical Geometry) | Depth converges in V-wedge</text>
+
+  <rect x="38" y="392" width="552" height="114" rx="10" class="teal-soft"/>
+  <text x="574" y="418" text-anchor="end" class="lbl">اصول نمونه‌برداری شبیه‌سازی روی پد:</text>
+  <text x="574" y="440" text-anchor="end" class="lbl-sm">• برش همگرا به سمت عمق با ۲–۳ م‌م حاشیه سالم در اطراف ضایعه</text>
+  <text x="574" y="460" text-anchor="end" class="lbl-sm">• گرفتن نمونه فقط از حاشیه با پنس برای پیشگیری از له‌شدگی بافت</text>
+  <text x="574" y="480" text-anchor="end" class="lbl-sm">• نصب نخ جهت‌یابی پیش از قرارگیری در ظرف تثبیت پاتولوژی</text>
+
+  <text x="780" y="122" text-anchor="middle" class="lbl">ظرف تثبیت فرمالین ده درصد</text>
+  <text x="780" y="142" text-anchor="middle" class="en">10% Neutral Buffered Formalin</text>
+
+  <rect x="728" y="176" width="104" height="28" rx="4" fill="#1D4ED8" stroke="#1E3A8A" stroke-width="2"/>
+  <rect x="708" y="204" width="144" height="175" rx="14" fill="#EFF6FF" stroke="#334155" stroke-width="2.2"/>
+  <rect x="712" y="238" width="136" height="137" rx="10" fill="#BAE6FD" opacity="0.6"/>
+  <ellipse cx="780" cy="316" rx="22" ry="12" fill="#FDE68A" stroke="#B45309" stroke-width="1.6"/>
+  <text x="780" y="280" text-anchor="middle" class="en-b">10–20× Volume</text>
+  <text x="780" y="338" text-anchor="middle" class="en">Specimen</text>
+
+  <rect x="640" y="396" width="280" height="110" rx="10" class="amber-soft"/>
+  <text x="906" y="422" text-anchor="end" class="lbl">شرایط ثبت و انتقال نمونه:</text>
+  <text x="906" y="444" text-anchor="end" class="lbl-sm">• نسبت حجم فرمالین به بافت ۱۰ تا ۲۰ برابر</text>
+  <text x="906" y="464" text-anchor="end" class="lbl-sm">• ثبت شناسه پیش از بستن درب ظرف</text>
+  <text x="906" y="484" text-anchor="end" class="lbl-sm">• پرهیز از قراردادن در سالین یا الکل</text>
+
+  <text x="480" y="566" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — مرجع تصویری راهنما)</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Subgingival Calculus Detection: Tactile Differentiation of Calculus vs. CEJ vs. Restoration Overhang">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .enamel { fill: #F8FAFC; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.6; }
+      .bone { fill: #FEF3C7; stroke: #92400E; stroke-width: 1.6; }
+      .metal { fill: #CBD5E1; stroke: #334155; stroke-width: 1.8; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "Liberation Sans", sans-serif; font-size: 10.5px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "Liberation Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="23" width="182" height="22" rx="6" fill="#0F2544"/>
+  <text x="119" y="38" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">تشخیص لمسی جرم زیرلثه‌ای در مقایسه با طوق دندان و لبه ترمیم</text>
+  <text x="926" y="60" text-anchor="end" class="sub">Subgingival Calculus Detection: Tactile Differentiation of Calculus vs. CEJ vs. Restoration Overhang</text>
+  
+  <rect class="panel" x="22" y="92" width="295" height="430" rx="12"/>
+  <rect class="panel" x="332" y="92" width="295" height="430" rx="12"/>
+  <rect class="panel" x="642" y="92" width="296" height="430" rx="12"/>
+
+  <text x="169" y="122" text-anchor="middle" class="lbl" style="fill:#BE123C">۱. جرم زیرلثه‌ای</text>
+  <text x="169" y="142" text-anchor="middle" class="en">Hard Raised Ledge / Gritty Spicule</text>
+  <path d="M 110 170 L 220 170 L 200 320 L 145 320 Z" class="dentin"/>
+  <path d="M 110 170 Q 100 220 118 242 L 210 242 Q 225 215 220 170 Z" class="enamel"/>
+  <path d="M 92 225 Q 112 220 116 250 L 116 320 L 92 320 Z" class="gingiva"/>
+  <path d="M 118 258 C 108 262, 108 278, 120 282 Z" fill="#92400E" stroke="#451A03" stroke-width="1.5"/>
+  <path d="M 98 165 L 106 238 L 112 272" stroke="#0F2544" stroke-width="3" fill="none"/>
+  <text x="235" y="272" class="en-b" style="fill:#BE123C">Bump Outward</text>
+  <rect x="38" y="348" width="263" height="154" rx="10" class="rose-soft"/>
+  <text x="288" y="376" text-anchor="end" class="lbl">حس لمسی زیرلثه‌ای:</text>
+  <text x="288" y="400" text-anchor="end" class="lbl-sm">• برآمدگی سفت، خشن و دانه‌دار روی ریشه</text>
+  <text x="288" y="422" text-anchor="end" class="lbl-sm">• نوک قلم حین عبور به بیرون پرتاب می‌شود</text>
+  <text x="288" y="442" text-anchor="end" class="lbl-sm">• لبه برجسته در هر دو جهت حرکت</text>
+  <text x="288" y="472" text-anchor="end" class="en">Discrete hard nodular/ledge roughness;</text>
+  <text x="288" y="488" text-anchor="end" class="en">distinct from smooth root cementum.</text>
+
+  <text x="479" y="122" text-anchor="middle" class="lbl" style="fill:#0D9488">۲. مرز سمان و مینا</text>
+  <text x="479" y="142" text-anchor="middle" class="en">Normal CEJ Smooth Anatomical Step</text>
+  <path d="M 420 170 L 530 170 L 510 320 L 455 320 Z" class="dentin"/>
+  <path d="M 420 170 Q 410 220 432 242 L 520 242 Q 535 215 530 170 Z" class="enamel"/>
+  <path d="M 402 225 Q 422 220 426 250 L 426 320 L 402 320 Z" class="gingiva"/>
+  <path d="M 412 165 L 422 238 L 430 248" stroke="#0D9488" stroke-width="3" fill="none"/>
+  <text x="545" y="246" class="en-b" style="fill:#0D9488">Smooth Drop</text>
+  <rect x="348" y="348" width="263" height="154" rx="10" class="teal-soft"/>
+  <text x="598" y="376" text-anchor="end" class="lbl">حس لمسی طبیعی:</text>
+  <text x="598" y="400" text-anchor="end" class="lbl-sm">• فرورفتگی یکنواخت و صاف در طوق</text>
+  <text x="598" y="422" text-anchor="end" class="lbl-sm">• فرود آرام قلم به سمت سمان ریشه</text>
+  <text x="598" y="442" text-anchor="end" class="lbl-sm">• بدون هیچ‌گونه خشونت نقطه‌ای</text>
+  <text x="598" y="472" text-anchor="end" class="en">Follows circumferential tooth contour</text>
+  <text x="598" y="488" text-anchor="end" class="en">with zero gritty resistance.</text>
+
+  <text x="790" y="122" text-anchor="middle" class="lbl" style="fill:#D97706">۳. لبه اضافه ترمیم</text>
+  <text x="790" y="142" text-anchor="middle" class="en">Restoration Overhang Abrupt Margin Catch</text>
+  <path d="M 730 170 L 840 170 L 820 320 L 765 320 Z" class="dentin"/>
+  <path d="M 730 170 Q 720 220 740 242 L 830 242 Q 845 215 840 170 Z" class="enamel"/>
+  <path d="M 726 175 L 736 175 L 736 250 L 716 250 L 716 232 Z" fill="#64748B" stroke="#0F2544" stroke-width="1.6"/>
+  <path d="M 700 225 Q 716 220 722 256 L 722 320 L 700 320 Z" class="gingiva"/>
+  <path d="M 712 165 L 720 250 L 730 256" stroke="#D97706" stroke-width="3" fill="none"/>
+  <text x="850" y="252" class="en-b" style="fill:#D97706">Sharp Margin</text>
+  <rect x="658" y="348" width="264" height="154" rx="10" class="amber-soft"/>
+  <text x="908" y="376" text-anchor="end" class="lbl">حس لمسی ترمیم اضافی:</text>
+  <text x="908" y="400" text-anchor="end" class="lbl-sm">• پله ممتد و صیقلی در لبه پروگزیمال</text>
+  <text x="908" y="422" text-anchor="end" class="lbl-sm">• منطبق با ترمیم موجود در رادیوگرافی</text>
+  <text x="908" y="442" text-anchor="end" class="lbl-sm">• متفاوت از گره‌های منفرد جرم</text>
+  <text x="908" y="472" text-anchor="end" class="en">Smooth metallic/composite shelf catch</text>
+  <text x="908" y="488" text-anchor="end" class="en">adjacent to interproximal restoration.</text>
+
+  <text x="480" y="566" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — مرجع تصویری راهنما)</text>
+</svg>

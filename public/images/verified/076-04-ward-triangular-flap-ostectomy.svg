@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Impacted Mandibular #38/#48 Access: External Oblique Ridge Relief &amp; Buccal Trough">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.6; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.6; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.6; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.6; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.6; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 15px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 11.8px; font-weight: 700; fill: #0F2544; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+      .num { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="24" width="184" height="22" rx="6" fill="#0F2544"/>
+  <text x="120" y="39" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">فلپ مثلثی وارد (Ward Flap) و حفر استخوان باکال-دیستال (Buccal Gutter)</text>
+  <text x="926" y="59" text-anchor="end" class="sub">Impacted Mandibular #38/#48 Access: External Oblique Ridge Relief &amp; Buccal Trough</text>
+  
+  <rect class="panel" x="22" y="90" width="450" height="446" rx="12"/>
+  <text x="454" y="122" text-anchor="end" class="lbl">طراحی فلپ وارد برای دسترسی خلفی ایمن</text>
+  <text x="454" y="140" text-anchor="end" class="en">Distal Incision Laterally Along External Oblique Ridge — Never Lingual!</text>
+  <rect x="65" y="185" width="365" height="180" rx="16" fill="#FDA4AF" stroke="#9F1239" stroke-width="2"/>
+  <rect x="115" y="230" width="60" height="55" rx="10" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/><text x="145" y="262" text-anchor="middle" class="en-b">#46</text>
+  <rect x="188" y="230" width="65" height="55" rx="10" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/><text x="220" y="262" text-anchor="middle" class="en-b">#47</text>
+  <path d="M 180 345 L 188 286 L 254 286 L 365 250" stroke="#0F2544" stroke-width="4" stroke-dasharray="7 4" fill="none"/>
+  <text x="320" y="238" class="en-b" style="fill:#0F2544">BUCCAL EXTENSION</text>
+  <text x="150" y="332" class="en-b" style="fill:#0D9488">MESIAL RELIEF</text>
+  <rect x="40" y="388" width="414" height="132" rx="10" class="rose-soft"/>
+  <text x="440" y="416" text-anchor="end" class="lbl">قانون آناتومیک برش دیستال:</text>
+  <text x="440" y="442" text-anchor="end" class="lbl-sm">✗ انحراف دیستال به سمت لینگوال ممنوع (خطر برش عصب لینگوال).</text>
+  <text x="440" y="468" text-anchor="end" class="lbl-sm">✓ گسترش دیستوباکال روی خط اوبلیک خارجی، تکیه بر استخوان سالم.</text>
+
+  <rect class="panel" x="488" y="90" width="450" height="446" rx="12"/>
+  <text x="920" y="122" text-anchor="end" class="lbl">ایجاد تراف باکال-دیستال (Ostectomy Trough)</text>
+  <text x="920" y="140" text-anchor="end" class="en">Round/Fissure Bur Creates Elevation Purchase Point Only at Buccal &amp; Distal</text>
+  <rect x="510" y="168" width="406" height="164" rx="10" class="teal-soft"/>
+  <text x="900" y="198" text-anchor="end" class="lbl">اهداف استئکتومی کنترل‌شده:</text>
+  <text x="900" y="226" text-anchor="end" class="lbl-sm">۱. برداشت استخوان پوشاننده سطح اکلوزال، باکال و دیستال تاج تا عمق خط سرویکال.</text>
+  <text x="900" y="252" text-anchor="end" class="lbl-sm">۲. ایجاد گاتر باکال با عرض ۲–۳ میلی‌متر برای تکیه‌گاه الواتور و کاهش نیروهای فشاری.</text>
+  <text x="900" y="278" text-anchor="end" class="lbl-sm">۳. حفظ دیواره کورتیکال لینگوال به عنوان محافظ مکانیکی عصب لینگوال.</text>
+  <text x="900" y="304" text-anchor="end" class="lbl-sm">۴. شستشوی پیوسته سالین خنک برای ممانعت از آسیب حرارتی استخوان (>47°C).</text>
+
+  <rect x="510" y="350" width="406" height="170" rx="10" class="amber-soft"/>
+  <text x="900" y="380" text-anchor="end" class="lbl">شرایط انتخاب الواتور:</text>
+  <text x="900" y="408" text-anchor="end" class="lbl-sm">• پرهیز از تکیه دادن الواتور روی ریشه دیستال مولر دوم (#37/#47).</text>
+  <text x="900" y="434" text-anchor="end" class="lbl-sm">• با گیرکردن تاج زیر مولر دوم، به جای فشار، دندان را سکشن کنید.</text>
+  <text x="480" y="564" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار — مرجع استاندارد پره‌کلینیک و کنترل کیفیت</text>
+</svg>

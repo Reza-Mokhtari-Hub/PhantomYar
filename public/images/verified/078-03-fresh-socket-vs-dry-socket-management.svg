@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="SDCEP / NCBI NBK582137 Evidence: Warm Saline Flush Only — Do NOT Curette Dry Socket Bone">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.6; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.6; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.6; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.6; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.6; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 15px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 11.8px; font-weight: 700; fill: #0F2544; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+      .num { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="24" width="184" height="22" rx="6" fill="#0F2544"/>
+  <text x="120" y="39" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">تشخیص افتراقی و مدیریت علمی درای‌ساکت (استئیت آلوئولار) در برابر ساکت تازه</text>
+  <text x="926" y="59" text-anchor="end" class="sub">SDCEP / NCBI NBK582137 Evidence: Warm Saline Flush Only — Do NOT Curette Dry Socket Bone</text>
+  
+  <rect class="panel" x="22" y="90" width="450" height="446" rx="12"/>
+  <text x="454" y="122" text-anchor="end" class="lbl">مقایسه پاتوفیزیولوژی و نشانه بالینی</text>
+  <text x="454" y="140" text-anchor="end" class="en">Day 2–4 Fibrinolysis Clot Loss • Intense Throbbing Pain Radiating to Ear</text>
+  <!-- Fresh socket vs dry socket -->
+  <rect x="44" y="166" width="194" height="170" rx="10" class="teal-soft"/>
+  <text x="141" y="192" text-anchor="middle" class="lbl">ساکت طبیعی ✓</text>
+  <ellipse cx="141" cy="252" rx="44" ry="30" fill="#BE123C" stroke="#881337" stroke-width="2"/>
+  <text x="141" y="256" text-anchor="middle" class="badge">INTACT CLOT</text>
+  <text x="141" y="314" text-anchor="middle" class="en">Painless granulation by Day 4</text>
+
+  <rect x="256" y="166" width="198" height="170" rx="10" class="rose-soft"/>
+  <text x="355" y="192" text-anchor="middle" class="lbl" style="fill:#BE123C">درای‌ساکت ✗</text>
+  <ellipse cx="355" cy="252" rx="44" ry="30" fill="#FEF3C7" stroke="#92400E" stroke-width="2"/>
+  <text x="355" y="256" text-anchor="middle" class="en-b" style="fill:#92400E">EXPOSED BONE</text>
+  <text x="355" y="314" text-anchor="middle" class="en">Halitosis, debris, severe ache</text>
+
+  <rect x="44" y="356" width="410" height="162" rx="10" class="amber-soft"/>
+  <text x="440" y="384" text-anchor="end" class="lbl">عوامل خطر شناخته‌شده (Risk Factors):</text>
+  <text x="440" y="410" text-anchor="end" class="lbl-sm">• کشیدن تروماتیک مولر سوم پایین، سیگارکشیدن، قرص ضدبارداری خوراکی.</text>
+  <text x="440" y="434" text-anchor="end" class="lbl-sm">• شستشوی شدید و مکیدن نی در ۲۴ ساعت اول پس از جراحی.</text>
+  <text x="440" y="458" text-anchor="end" class="lbl-sm">• شروع کلاسیک درد ضربان‌دار غیرقابل کنترل با مسکن معمول در روز ۲ تا ۴.</text>
+
+  <rect class="panel" x="488" y="90" width="450" height="446" rx="12"/>
+  <text x="920" y="122" text-anchor="end" class="lbl">پروتکل علمی درمان (هشدار حیاتی درباره کورتاژ)</text>
+  <text x="920" y="140" text-anchor="end" class="en">SDCEP / NCBI Guideline: Gentle Warm Saline Irrigation + Analgesic Dressing</text>
+  <rect x="506" y="166" width="414" height="180" rx="10" class="rose-soft"/>
+  <text x="904" y="196" text-anchor="end" class="lbl" style="fill:#BE123C">✗ ممنوعیت کورتاژ تهاجمی دیواره استخوانی!</text>
+  <text x="904" y="224" text-anchor="end" class="lbl-sm">• در استئیت آلوئولار مستقر، تراشیدن و کورتاژ شدید برای «خونریزی مجدد»</text>
+  <text x="904" y="248" text-anchor="end" class="lbl-sm">  موجب تشدید درد، گسترش التهاب استخوانی و تاخیر شدید التیام می‌شود.</text>
+  <text x="904" y="274" text-anchor="end" class="lbl-sm">• کورتاژ ملایم صرفاً برای گرانولوم آپیکال ساکت تازه است.</text>
+  <text x="904" y="302" text-anchor="end" class="lbl-sm">• آنتی‌بیوتیک خوراکی در درای‌ساکت ساده بدون علائم عفونت سیستمیک نیاز نیست.</text>
+
+  <rect x="506" y="362" width="414" height="156" rx="10" class="teal-soft"/>
+  <text x="904" y="390" text-anchor="end" class="lbl">✓ اقدام صحیح بالینی و پره‌کلینیک:</text>
+  <text x="904" y="416" text-anchor="end" class="lbl-sm">۱. بی‌حسی موضعی در صورت درد شدید، شستشوی آرام با نرمال‌سالین ولرم استریل.</text>
+  <text x="904" y="440" text-anchor="end" class="lbl-sm">۲. ساکشن ملایم ذرات غذایی/بقایای نکروتیک بدون سایش کورتکس استخوان.</text>
+  <text x="904" y="464" text-anchor="end" class="lbl-sm">۳. جایگذاری پانسمان مسکن غیرچسبنده (Alvogyl یا گاز آغشته به ZOE).</text>
+  <text x="480" y="564" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار — مرجع استاندارد پره‌کلینیک و کنترل کیفیت</text>
+</svg>

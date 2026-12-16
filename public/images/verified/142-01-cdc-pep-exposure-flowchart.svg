@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Simulation Training Aid: Occupational Needlestick / Percutaneous Exposure &amp;amp; Post-Exposure Prophylaxis Workflow">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .enamel { fill: #F8FAFC; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.6; }
+      .bone { fill: #FEF3C7; stroke: #92400E; stroke-width: 1.6; }
+      .metal { fill: #CBD5E1; stroke: #334155; stroke-width: 1.8; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "Liberation Sans", sans-serif; font-size: 10.5px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "Liberation Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="23" width="182" height="22" rx="6" fill="#0F2544"/>
+  <text x="119" y="38" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">فلوچارت اقدام فوری پس از فرورفتن سرسوزن یا مواجهه شغلی</text>
+  <text x="926" y="60" text-anchor="end" class="sub">Simulation Training Aid: Occupational Needlestick / Percutaneous Exposure &amp; Post-Exposure Prophylaxis Workflow</text>
+  
+  <rect class="panel" x="22" y="92" width="286" height="175" rx="12"/>
+  <rect class="panel" x="336" y="92" width="286" height="175" rx="12"/>
+  <rect class="panel" x="650" y="92" width="288" height="175" rx="12"/>
+  <rect class="panel" x="22" y="294" width="286" height="175" rx="12"/>
+  <rect class="panel" x="336" y="294" width="286" height="175" rx="12"/>
+  <rect class="panel" x="650" y="294" width="288" height="175" rx="12"/>
+
+  <rect x="34" y="104" width="262" height="32" rx="8" fill="#0D9488"/>
+  <text x="165" y="125" text-anchor="middle" class="badge" style="font-size:11.5px">STEP 1: IMMEDIATE SKIN WASH</text>
+  <text x="296" y="160" text-anchor="end" class="lbl">شستشوی فوری با آب و صابون</text>
+  <text x="296" y="184" text-anchor="end" class="lbl-sm">• شستن محل زخم با آب جاری و صابون</text>
+  <text x="296" y="206" text-anchor="end" class="lbl-sm" style="fill:#BE123C">• هرگز محل را نفشارید یا مکش نکنید</text>
+  <text x="296" y="228" text-anchor="end" class="lbl-sm" style="fill:#BE123C">• هرگز از وایتکس یا الکل سوزاننده نزنید</text>
+  <text x="165" y="254" text-anchor="middle" class="en">Do NOT squeeze or apply caustic bleach</text>
+  <line x1="312" y1="180" x2="332" y2="180" stroke="#0D9488" stroke-width="3" marker-end="url(#arrT)"/>
+
+  <rect x="348" y="104" width="262" height="32" rx="8" fill="#0D9488"/>
+  <text x="479" y="125" text-anchor="middle" class="badge" style="font-size:11.5px">STEP 2: MUCOUS MEMBRANE FLUSH</text>
+  <text x="610" y="160" text-anchor="end" class="lbl">شستشوی چشم، بینی و مخاط دهان</text>
+  <text x="610" y="184" text-anchor="end" class="lbl-sm">• در پاشش خونی: شستشوی مداوم حداقل</text>
+  <text x="610" y="206" text-anchor="end" class="lbl-sm">  پانزده دقیقه با آب تمیز یا سالین استریل</text>
+  <text x="610" y="228" text-anchor="end" class="lbl-sm">• خارج‌کردن لنز تماسی پس از شستشو</text>
+  <text x="479" y="254" text-anchor="middle" class="en">Continuous 15-min eyewash / saline flush</text>
+  <line x1="626" y1="180" x2="646" y2="180" stroke="#0D9488" stroke-width="3" marker-end="url(#arrT)"/>
+
+  <rect x="662" y="104" width="264" height="32" rx="8" fill="#0F2544"/>
+  <text x="794" y="125" text-anchor="middle" class="badge" style="font-size:11.5px">STEP 3: SECURE SHARP &amp; SOURCE ID</text>
+  <text x="926" y="160" text-anchor="end" class="lbl">دفع ایمن وسیله و ثبت منبع مواجهه</text>
+  <text x="926" y="184" text-anchor="end" class="lbl-sm">• انداختن فوری سرسوزن در سیفتی‌باکس</text>
+  <text x="926" y="206" text-anchor="end" class="lbl-sm">• ثبت نوع ابزار، عمق جراحت و شماره</text>
+  <text x="926" y="228" text-anchor="end" class="lbl-sm">  پرونده منبع احتمالی بدون جابه‌جایی</text>
+  <text x="794" y="254" text-anchor="middle" class="en">Identify source status &amp; exposure type</text>
+  <line x1="794" y1="270" x2="794" y2="290" stroke="#0F2544" stroke-width="3" marker-end="url(#arrT)"/>
+
+  <rect x="34" y="306" width="262" height="32" rx="8" fill="#2563EB"/>
+  <text x="165" y="327" text-anchor="middle" class="badge" style="font-size:11.5px">STEP 4: IMMEDIATE REPORTING</text>
+  <text x="296" y="362" text-anchor="end" class="lbl">اطلاع فوری به سرپرست بخش</text>
+  <text x="296" y="386" text-anchor="end" class="lbl-sm">• ثبت زمان دقیق حادثه و نوع ترشحات</text>
+  <text x="296" y="408" text-anchor="end" class="lbl-sm">• توقف کار با دستکش آسیب‌دیده و تعویض</text>
+  <text x="296" y="430" text-anchor="end" class="lbl-sm">• تکمیل فرم رسمی حوادث شغلی کلینیک</text>
+  <text x="165" y="456" text-anchor="middle" class="en">File incident log immediately</text>
+  <line x1="312" y1="382" x2="332" y2="382" stroke="#2563EB" stroke-width="3" marker-end="url(#arrT)"/>
+
+  <rect x="348" y="306" width="262" height="32" rx="8" fill="#D97706"/>
+  <text x="479" y="327" text-anchor="middle" class="badge" style="font-size:11.5px">STEP 5: URGENT EVALUATION (1–2h)</text>
+  <text x="610" y="362" text-anchor="end" class="lbl">ارزیابی پزشکی اورژانسی</text>
+  <text x="610" y="386" text-anchor="end" class="lbl-sm">• آزمایش پایه فرد مواجهه‌دیده و منبع</text>
+  <text x="610" y="408" text-anchor="end" class="lbl-sm">• بررسی وضعیت هپاتیت و ویروس نقص ایمنی</text>
+  <text x="610" y="430" text-anchor="end" class="lbl-sm">• تصمیم‌گیری بالینی توسط پزشک متخصص</text>
+  <text x="479" y="456" text-anchor="middle" class="en">Baseline serology + risk stratification</text>
+  <line x1="626" y1="382" x2="646" y2="382" stroke="#D97706" stroke-width="3" marker-end="url(#arrT)"/>
+
+  <rect x="662" y="306" width="264" height="32" rx="8" fill="#E11D48"/>
+  <text x="794" y="327" text-anchor="middle" class="badge" style="font-size:11.5px">STEP 6: PEP WINDOW (&lt; 72 HOURS)</text>
+  <text x="926" y="362" text-anchor="end" class="lbl">شروع پروفیلاکسی و پیگیری منظم</text>
+  <text x="926" y="386" text-anchor="end" class="lbl-sm">• در صورت اندیکاسیون: شروع سریع ترجیحاً</text>
+  <text x="926" y="408" text-anchor="end" class="lbl-sm">  زیر دو ساعت و حداکثر تا ۷۲ ساعت اول</text>
+  <text x="926" y="430" text-anchor="end" class="lbl-sm">• تزریق ایمنوگلوبولین و واکسن هپاتیت</text>
+  <text x="794" y="456" text-anchor="middle" class="en">Follow-up serology at 6w, 3m, 6m</text>
+
+  <rect x="22" y="482" width="916" height="62" rx="10" class="amber-soft"/>
+  <text x="480" y="506" text-anchor="middle" class="lbl-sm">یادآوری مهم: این فلوچارت صرفاً کمک‌آموزشی است؛ در مواجهه واقعی پیروی از دستورالعمل کنترل عفونت دانشگاه الزامی است.</text>
+  <text x="480" y="528" text-anchor="middle" class="en">Simulation Training Aid Only — Follow Official CDC &amp; Institutional Post-Exposure Guidelines</text>
+
+  <text x="480" y="566" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — مرجع تصویری راهنما)</text>
+</svg>

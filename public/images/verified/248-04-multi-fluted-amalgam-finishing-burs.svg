@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Amalgam Finishing &amp;amp; Polishing Sequence (≥24h Post-Placement): 12/30-Fluted Carbide Burs → Silicone Points → Pumice">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .enamel { fill: #F8FAFC; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.6; }
+      .bone { fill: #FEF3C7; stroke: #92400E; stroke-width: 1.6; }
+      .metal { fill: #CBD5E1; stroke: #334155; stroke-width: 1.8; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "Liberation Sans", sans-serif; font-size: 10.5px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "Liberation Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="23" width="182" height="22" rx="6" fill="#0F2544"/>
+  <text x="119" y="38" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">توالی پرداخت و پالیش آمالگام: فرز کارباید چندتیغه، رابرپوینت و پومیس</text>
+  <text x="926" y="60" text-anchor="end" class="sub">Amalgam Finishing &amp; Polishing Sequence (≥24h Post-Placement): 12/30-Fluted Carbide Burs → Silicone Points → Pumice</text>
+  
+  <rect class="panel" x="22" y="92" width="295" height="430" rx="12"/>
+  <rect class="panel" x="332" y="92" width="295" height="430" rx="12"/>
+  <rect class="panel" x="642" y="92" width="296" height="430" rx="12"/>
+
+  <text x="169" y="122" text-anchor="middle" class="lbl">۱. فرز کارباید دوازده و سی تیغه</text>
+  <text x="169" y="142" text-anchor="middle" class="en">Multi-Fluted Finishing Burs</text>
+  <g transform="translate(86, 175)">
+    <rect x="12" y="45" width="8" height="75" fill="#94A3B8" stroke="#334155"/>
+    <path d="M 8 45 Q 16 4 24 45 Z" fill="#CBD5E1" stroke="#0F2544" stroke-width="1.8"/>
+    <line x1="12" y1="26" x2="20" y2="42" stroke="#475569"/><line x1="15" y1="20" x2="22" y2="36" stroke="#475569"/>
+    <text x="16" y="138" text-anchor="middle" class="en">Flame</text>
+  </g>
+  <g transform="translate(154, 175)">
+    <rect x="12" y="45" width="8" height="75" fill="#94A3B8" stroke="#334155"/>
+    <ellipse cx="16" cy="28" rx="12" ry="18" fill="#CBD5E1" stroke="#0F2544" stroke-width="1.8"/>
+    <line x1="8" y1="20" x2="24" y2="34" stroke="#475569"/><line x1="12" y1="14" x2="26" y2="28" stroke="#475569"/>
+    <text x="16" y="138" text-anchor="middle" class="en">Egg/Pear</text>
+  </g>
+  <g transform="translate(222, 175)">
+    <rect x="12" y="45" width="8" height="75" fill="#94A3B8" stroke="#334155"/>
+    <circle cx="16" cy="30" r="13" fill="#CBD5E1" stroke="#0F2544" stroke-width="1.8"/>
+    <line x1="8" y1="25" x2="24" y2="38" stroke="#475569"/>
+    <text x="16" y="138" text-anchor="middle" class="en">Round</text>
+  </g>
+  <rect x="34" y="346" width="271" height="156" rx="10" class="blue-soft"/>
+  <text x="292" y="374" text-anchor="end" class="lbl">هدف مرحله اول (حذف فلاش):</text>
+  <text x="292" y="398" text-anchor="end" class="lbl-sm">• تراش پله‌ها و لبه‌های اضافه با حرکت جاروبی</text>
+  <text x="292" y="418" text-anchor="end" class="lbl-sm">• دوازده تیغه برای هم‌سطح‌سازی مارجین</text>
+  <text x="292" y="440" text-anchor="end" class="lbl-sm">• سی تیغه برای صیقل اولیه سطوح اکلوزال</text>
+  <text x="169" y="476" text-anchor="middle" class="en">Wait ≥24h after placement; light touch</text>
+
+  <text x="479" y="122" text-anchor="middle" class="lbl">۲. لاستیک‌های ساینده سیلیکونی</text>
+  <text x="479" y="142" text-anchor="middle" class="en">Brownie → Greenie → Supergreenie Points</text>
+  <g transform="translate(388, 178)">
+    <rect x="14" y="45" width="7" height="72" fill="#CBD5E1" stroke="#475569"/>
+    <polygon points="8,45 27,45 20,6 15,6" fill="#78350F" stroke="#451A03" stroke-width="1.6"/>
+    <text x="18" y="135" text-anchor="middle" class="en-b" style="fill:#78350F">Brownie</text>
+  </g>
+  <g transform="translate(460, 178)">
+    <rect x="14" y="45" width="7" height="72" fill="#CBD5E1" stroke="#475569"/>
+    <polygon points="8,45 27,45 20,6 15,6" fill="#15803D" stroke="#052E16" stroke-width="1.6"/>
+    <text x="18" y="135" text-anchor="middle" class="en-b" style="fill:#15803D">Greenie</text>
+  </g>
+  <g transform="translate(532, 178)">
+    <rect x="14" y="45" width="7" height="72" fill="#CBD5E1" stroke="#475569"/>
+    <polygon points="8,45 27,45 20,6 15,6" fill="#4ADE80" stroke="#15803D" stroke-width="1.6"/>
+    <text x="18" y="135" text-anchor="middle" class="en-b" style="fill:#16A34A">Super</text>
+  </g>
+  <rect x="344" y="346" width="271" height="156" rx="10" class="teal-soft"/>
+  <text x="602" y="374" text-anchor="end" class="lbl">کنترل حرارت و ترتیب سایندگی:</text>
+  <text x="602" y="398" text-anchor="end" class="lbl-sm">• دور کند هندپیس زیر پنج‌هزار دور و منقطع</text>
+  <text x="602" y="418" text-anchor="end" class="lbl-sm">• افزایش دما به بالای شصت درجه باعث</text>
+  <text x="602" y="438" text-anchor="end" class="lbl-sm">  بیرون‌زدن بخار جیوه و آسیب پالپ می‌شود</text>
+  <text x="479" y="476" text-anchor="middle" class="en">Intermittent light strokes + air/water cool</text>
+
+  <text x="790" y="122" text-anchor="middle" class="lbl">۳. دوغاب پومیس نرم و خمیر قلع</text>
+  <text x="790" y="142" text-anchor="middle" class="en">Fine Pumice Slurry + Tin Oxide Final Gloss</text>
+  <ellipse cx="790" cy="240" rx="68" ry="38" fill="#E2E8F0" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="790" cy="236" rx="52" ry="26" fill="#F8FAFC" stroke="#94A3B8"/>
+  <text x="790" y="241" text-anchor="middle" class="en-b">Wet Pumice Slurry</text>
+  <rect x="654" y="346" width="272" height="156" rx="10" class="amber-soft"/>
+  <text x="912" y="374" text-anchor="end" class="lbl">نتیجه پالیش نهایی:</text>
+  <text x="912" y="398" text-anchor="end" class="lbl-sm">• اعمال با کاپ لاستیکی نرم و برس پروفی</text>
+  <text x="912" y="418" text-anchor="end" class="lbl-sm">• ایجاد درخشش آینه‌ای برای کاهش گیر پلاک،</text>
+  <text x="912" y="438" text-anchor="end" class="lbl-sm">  کاهش خوردگی و تطابق لبه ترمیم</text>
+  <text x="790" y="476" text-anchor="middle" class="en">Mirror surface finish (&gt;24h set alloy)</text>
+
+  <text x="480" y="566" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — مرجع تصویری راهنما)</text>
+</svg>

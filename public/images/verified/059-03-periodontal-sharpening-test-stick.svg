@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Periodontal Curette Sharpening (70°–80° / 100°–110°) &amp;amp; Plastic Test Stick Verification">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .enamel { fill: #F8FAFC; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.6; }
+      .bone { fill: #FEF3C7; stroke: #92400E; stroke-width: 1.6; }
+      .metal { fill: #CBD5E1; stroke: #334155; stroke-width: 1.8; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "Liberation Sans", sans-serif; font-size: 10.5px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "Liberation Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="23" width="182" height="22" rx="6" fill="#0F2544"/>
+  <text x="119" y="38" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">تیزکردن قلم پریودنتال با سنگ آرکانزاس و آزمون میله تست پلاستیکی</text>
+  <text x="926" y="60" text-anchor="end" class="sub">Periodontal Curette Sharpening (70°–80° / 100°–110°) &amp; Plastic Test Stick Verification</text>
+  
+  <rect class="panel" x="22" y="92" width="450" height="430" rx="12"/>
+  <rect class="panel" x="488" y="92" width="450" height="430" rx="12"/>
+
+  <text x="247" y="122" text-anchor="middle" class="lbl">تنظیم زاویه سنگ آرکانزاس و تیغه کورت</text>
+  <text x="247" y="142" text-anchor="middle" class="en">Face Parallel to Floor (0°) | Stone Angled 100°–110° to Face</text>
+
+  <line x1="70" y1="292" x2="420" y2="292" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="72" y="284" class="en">Floor / Face Plane (0°)</text>
+
+  <path d="M 160 292 L 255 292 L 245 335 Q 208 355 168 335 Z" fill="#94A3B8" stroke="#0F2544" stroke-width="2.2"/>
+  <text x="206" y="322" text-anchor="middle" class="badge">BLADE</text>
+
+  <g transform="translate(262, 175) rotate(-15)">
+    <rect x="0" y="0" width="38" height="190" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="2.2"/>
+    <text x="19" y="98" text-anchor="middle" class="en-b" transform="rotate(-90 19 98)">ARKANSAS STONE</text>
+  </g>
+  <path d="M 225 292 A 30 30 0 0 1 251 264" stroke="#0D9488" stroke-width="2.2" fill="none"/>
+  <text x="210" y="232" text-anchor="middle" class="en-b" style="fill:#0D9488">100°–110°</text>
+  <text x="210" y="248" text-anchor="middle" class="en" style="fill:#0D9488">(Face-to-Stone)</text>
+  <text x="260" y="362" class="en-b" style="fill:#0F2544">70°–80° Internal Angle</text>
+
+  <line x1="335" y1="205" x2="348" y2="265" stroke="#E11D48" stroke-width="2.6" marker-end="url(#arrR)"/>
+  <line x1="348" y1="265" x2="335" y2="205" stroke="#E11D48" stroke-width="2.6" marker-end="url(#arrR)"/>
+  <text x="362" y="232" class="lbl-sm" style="fill:#E11D48">حرکت عمودی بالا-پایین</text>
+  <text x="362" y="248" class="en" style="fill:#E11D48">Finish on downstroke!</text>
+
+  <rect x="38" y="388" width="418" height="114" rx="10" class="teal-soft"/>
+  <text x="442" y="414" text-anchor="end" class="lbl">نکات کلیدی حفظ هندسه تیغه:</text>
+  <text x="442" y="438" text-anchor="end" class="lbl-sm">• ساقه انتهایی عمود بر کف و سطح رویی تیغه موازی زمین</text>
+  <text x="442" y="458" text-anchor="end" class="lbl-sm">• زاویه سنگ ۱۰۰ تا ۱۱۰ درجه (زاویه داخلی لبه ۷۰–۸۰ درجه)</text>
+  <text x="442" y="478" text-anchor="end" class="lbl-sm">• پایان کار با ضربه رو به پایین برای حذف لبه اضافه</text>
+
+  <text x="713" y="122" text-anchor="middle" class="lbl">آزمون تیزی تیغه روی میله تست پلاستیکی</text>
+  <text x="713" y="142" text-anchor="middle" class="en">Sharp Bite vs. Dull Slip Detection (45°–80° Engagement)</text>
+
+  <rect x="545" y="250" width="330" height="44" rx="22" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <ellipse cx="875" cy="272" rx="10" ry="22" fill="#93C5FD" stroke="#2563EB" stroke-width="2"/>
+  <text x="710" y="277" text-anchor="middle" class="en-b">PLASTIC TEST STICK</text>
+
+  <path d="M 600 185 L 622 250 L 635 245 Z" fill="#0D9488"/>
+  <rect x="530" y="160" width="165" height="62" rx="8" class="teal-soft"/>
+  <text x="612" y="182" text-anchor="middle" class="lbl-sm" style="font-weight:700;fill:#0F2544">تيغه تيز ✓</text>
+  <text x="612" y="200" text-anchor="middle" class="en">Bites &amp; shaves tiny curl</text>
+  <text x="612" y="214" text-anchor="middle" class="en">with metallic "ping"</text>
+
+  <path d="M 800 185 L 785 250" stroke="#E11D48" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 785 248 L 835 248" stroke="#E11D48" stroke-width="2" marker-end="url(#arrR)"/>
+  <rect x="720" y="160" width="195" height="62" rx="8" class="rose-soft"/>
+  <text x="817" y="182" text-anchor="middle" class="lbl-sm" style="font-weight:700;fill:#BE123C">تيغه کند ✗</text>
+  <text x="817" y="200" text-anchor="middle" class="en">Skates/glides smoothly</text>
+  <text x="817" y="214" text-anchor="middle" class="en">without catching plastic</text>
+
+  <rect x="504" y="388" width="418" height="114" rx="10" class="amber-soft"/>
+  <text x="908" y="414" text-anchor="end" class="lbl">پروتکل ارزیابی پس از هر ۲ تا ۳ ضربه سنگ:</text>
+  <text x="908" y="438" text-anchor="end" class="lbl-sm">• تماس ملایم تیغه با میله استریل در زاویه کاری ۷۰–۸۰ درجه</text>
+  <text x="908" y="458" text-anchor="end" class="lbl-sm">• گیرکردن فوری بدون لغزش و برداشت تراشه ریز = تیزی مطلوب</text>
+  <text x="908" y="478" text-anchor="end" class="lbl-sm">• در صورت لغزش روی میله تست پلاستیکی، تیزکردن اصلاحی تکرار شود</text>
+
+  <text x="480" y="566" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — مرجع تصویری راهنما)</text>
+</svg>

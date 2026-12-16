@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="USAF §8.56–8.57 RPD Flasking, Boil-Out, Trial Pack &amp; Clasp-Safe Deflasking">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.6; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.6; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.6; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.6; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.6; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 15px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 11.8px; font-weight: 700; fill: #0F2544; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+      .num { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="24" width="184" height="22" rx="6" fill="#0F2544"/>
+  <text x="120" y="39" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">مراحل مفل‌گذاری، موم‌شویی، پکینگ و دفلاسکینگ پروتز پارسیل (RPD)</text>
+  <text x="926" y="59" text-anchor="end" class="sub">USAF §8.56–8.57 RPD Flasking, Boil-Out, Trial Pack &amp; Clasp-Safe Deflasking</text>
+  
+  <rect class="panel" x="22" y="90" width="296" height="215" rx="12"/>
+  <rect x="34" y="102" width="26" height="26" rx="13" fill="#0F2544"/><text x="47" y="119" text-anchor="middle" class="num">1</text>
+  <text x="304" y="118" text-anchor="end" class="lbl">مفل‌گذاری دو یا سه‌مرحله‌ای</text>
+  <text x="304" y="135" text-anchor="end" class="en">Flasking &amp; Metal Clasp Protection</text>
+  <rect x="65" y="160" width="210" height="72" rx="8" fill="#E2E8F0" stroke="#334155" stroke-width="1.8"/>
+  <path d="M 85 215 Q 170 185 255 215 L 255 228 L 85 228 Z" fill="#FEF3C7" stroke="#92400E" stroke-width="1.5"/>
+  <path d="M 105 202 Q 170 175 235 202" fill="none" stroke="#475569" stroke-width="4"/>
+  <rect x="125" y="182" width="90" height="20" rx="5" fill="#FDA4AF" stroke="#BE123C" stroke-width="1.4"/>
+  <text x="170" y="254" text-anchor="middle" class="en">Rest seats &amp; clasps fully covered in stone</text>
+  <text x="304" y="286" text-anchor="end" class="lbl-sm">کلاسپ‌ها و رست‌ها در گچ سخت محصور می‌شوند</text>
+
+  <rect class="panel" x="332" y="90" width="296" height="215" rx="12"/>
+  <rect x="344" y="102" width="26" height="26" rx="13" fill="#0F2544"/><text x="357" y="119" text-anchor="middle" class="num">2</text>
+  <text x="614" y="118" text-anchor="end" class="lbl">موم‌شویی و لایه جداساز فویل</text>
+  <text x="614" y="135" text-anchor="end" class="en">Boil-Out (71–100°C) &amp; Tinfoil Substitute</text>
+  <path d="M 415 210 L 545 210 L 530 245 L 430 245 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <path d="M 450 158 Q 456 175 450 192 M 480 154 Q 486 172 480 192 M 510 158 Q 516 175 510 192" stroke="#0D9488" stroke-width="2.2" fill="none" marker-end="url(#arrT)"/>
+  <text x="480" y="266" text-anchor="middle" class="en">Flush teeth &amp; mesh retention; 2 coats separator</text>
+  <text x="614" y="286" text-anchor="end" class="lbl-sm">شستشوی کامل چربی موم و اعمال دو لایه جداکننده</text>
+
+  <rect class="panel" x="642" y="90" width="296" height="215" rx="12"/>
+  <rect x="654" y="102" width="26" height="26" rx="13" fill="#0F2544"/><text x="667" y="119" text-anchor="middle" class="num">3</text>
+  <text x="924" y="118" text-anchor="end" class="lbl">پکینگ آزمایشی (Trial Pack)</text>
+  <text x="924" y="135" text-anchor="end" class="en">Dough Stage Packing + Cellophane Sheet</text>
+  <rect x="690" y="162" width="200" height="32" rx="6" fill="#F1F5F9" stroke="#475569" stroke-width="1.6"/>
+  <rect x="684" y="196" width="212" height="10" rx="3" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.3"/>
+  <rect x="710" y="208" width="160" height="22" rx="8" fill="#FDA4AF" stroke="#BE123C" stroke-width="1.6"/>
+  <text x="790" y="254" text-anchor="middle" class="en">Trim flash cleanly until zero excess</text>
+  <text x="924" y="286" text-anchor="end" class="lbl-sm">حذف اضافات آکریل خمیری با ورق سلفون مرطوب</text>
+
+  <rect class="panel" x="22" y="322" width="450" height="216" rx="12"/>
+  <rect x="34" y="334" width="26" height="26" rx="13" fill="#0D9488"/><text x="47" y="351" text-anchor="middle" class="num">4</text>
+  <text x="456" y="350" text-anchor="end" class="lbl">پخت حرارتی آهسته و خنک‌سازی تدریجی</text>
+  <text x="456" y="367" text-anchor="end" class="en">74°C × 8h Polymerization + Slow Bench Cooling</text>
+  <rect x="44" y="384" width="406" height="78" rx="8" class="teal-soft"/>
+  <text x="438" y="408" text-anchor="end" class="lbl-sm">• کنترل دمای حمام آب (۷۴ درجه) برای پیشگیری از تخلخل گازی</text>
+  <text x="438" y="430" text-anchor="end" class="lbl-sm">• سردشدن تدریجی در دمای محیط پیش از بازکردن مفل (جلوگیری از تاب‌خوردگی)</text>
+  <text x="438" y="452" text-anchor="end" class="lbl-sm">• ممنوعیت شوک حرارتی آب سرد مستقیم روی مفل داغ</text>
+  <text x="247" y="510" text-anchor="middle" class="en-b">Zero Steam Porosity • Minimal Dimensional Distortion</text>
+
+  <rect class="panel" x="488" y="322" width="450" height="216" rx="12"/>
+  <rect x="500" y="334" width="26" height="26" rx="13" fill="#E11D48"/><text x="513" y="351" text-anchor="middle" class="num">5</text>
+  <text x="922" y="350" text-anchor="end" class="lbl">دفلاسکینگ ایمن بدون خم‌شدن کلاسپ‌ها</text>
+  <text x="922" y="367" text-anchor="end" class="en">Clasp-Safe Deflasking &amp; Laboratory Remount</text>
+  <rect x="510" y="384" width="406" height="78" rx="8" class="rose-soft"/>
+  <text x="904" y="408" text-anchor="end" class="lbl-sm">• جداسازی گچ با اره دستی و پنس گچ‌شکن در بخش‌های غیربحرانی</text>
+  <text x="904" y="430" text-anchor="end" class="lbl-sm">• واردنکردن هیچ‌گونه اهرم روی بازوهای کلاسپ و کانکتور اصلی فلزی</text>
+  <text x="904" y="452" text-anchor="end" class="lbl-sm">• بررسی اکلوژن، برش فلش و پولیش نهایی با پامیس مرطوب و روژ</text>
+  <text x="713" y="510" text-anchor="middle" class="en-b">Verify Fit on Master Cast Before Delivery</text>
+  <text x="480" y="564" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار — مرجع استاندارد پره‌کلینیک و کنترل کیفیت</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Extraction Socket Hemostasis: Gauze Compression, Gelatin Sponge &amp;amp; Figure-of-Eight Suture Stabilization">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .enamel { fill: #F8FAFC; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.6; }
+      .bone { fill: #FEF3C7; stroke: #92400E; stroke-width: 1.6; }
+      .metal { fill: #CBD5E1; stroke: #334155; stroke-width: 1.8; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "Liberation Sans", sans-serif; font-size: 10.5px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "Liberation Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="23" width="182" height="22" rx="6" fill="#0F2544"/>
+  <text x="119" y="38" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">هموستاز ساکت دندانی: پک گاز، ژلفوم و بخیه شکل هشت</text>
+  <text x="926" y="60" text-anchor="end" class="sub">Extraction Socket Hemostasis: Gauze Compression, Gelatin Sponge &amp; Figure-of-Eight Suture Stabilization</text>
+  
+  <rect class="panel" x="22" y="92" width="295" height="430" rx="12"/>
+  <rect class="panel" x="332" y="92" width="295" height="430" rx="12"/>
+  <rect class="panel" x="642" y="92" width="296" height="430" rx="12"/>
+
+  <text x="169" y="122" text-anchor="middle" class="lbl">۱. فشار مستقیم گاز مرطوب استریل</text>
+  <text x="169" y="142" text-anchor="middle" class="en">Moist Folded Gauze Bite Pressure</text>
+  <path d="M 75 265 L 125 265 L 135 350 L 205 350 L 215 265 L 265 265 L 265 375 L 75 375 Z" class="bone"/>
+  <path d="M 135 265 L 135 348 L 205 348 L 205 265 Z" fill="#FCA5A5" opacity="0.7"/>
+  <rect x="115" y="195" width="110" height="58" rx="14" fill="#FFFFFF" stroke="#475569" stroke-width="2.2"/>
+  <line x1="125" y1="212" x2="215" y2="212" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="125" y1="226" x2="215" y2="226" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="125" y1="240" x2="215" y2="240" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="170" y1="158" x2="170" y2="190" stroke="#0D9488" stroke-width="3" marker-end="url(#arrT)"/>
+  <text x="169" y="410" text-anchor="middle" class="lbl-sm">گاز تاشده مرطوب مستقیماً روی</text>
+  <text x="169" y="432" text-anchor="middle" class="lbl-sm">ساکت برای ۲۰ تا ۳۰ دقیقه فشار ثابت</text>
+  <text x="169" y="465" text-anchor="middle" class="en">Prevents dry gauze adhesion to clot</text>
+
+  <text x="479" y="122" text-anchor="middle" class="lbl">۲. جایگذاری اسفنج ژلاتینی</text>
+  <text x="479" y="142" text-anchor="middle" class="en">Absorbable Hemostatic Gelfoam</text>
+  <path d="M 385 265 L 435 265 L 445 350 L 515 350 L 525 265 L 575 265 L 575 375 L 385 375 Z" class="bone"/>
+  <rect x="448" y="274" width="64" height="64" rx="10" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-dasharray="4 2"/>
+  <circle cx="465" cy="295" r="3" fill="#CA8A04"/><circle cx="495" cy="292" r="3" fill="#CA8A04"/>
+  <circle cx="478" cy="316" r="3" fill="#CA8A04"/><circle cx="496" cy="322" r="3" fill="#CA8A04"/>
+  <text x="480" y="250" text-anchor="middle" class="en-b" style="fill:#92400E">Gelatin Sponge</text>
+  <text x="479" y="410" text-anchor="middle" class="lbl-sm">داربست فیبرینی تثبیت لخته</text>
+  <text x="479" y="432" text-anchor="middle" class="lbl-sm">بدون فشار بیش‌ازحد تا سطح کرست</text>
+  <text x="479" y="465" text-anchor="middle" class="en">Supports clot inside socket walls</text>
+
+  <text x="790" y="122" text-anchor="middle" class="lbl">۳. بخیه ضربدری شکل هشت</text>
+  <text x="790" y="142" text-anchor="middle" class="en">Figure-of-Eight Suture: 1 → 2 → 3 → 4</text>
+  <rect x="695" y="180" width="190" height="165" rx="22" class="gingiva"/>
+  <ellipse cx="790" cy="262" rx="46" ry="34" fill="#FEF08A" stroke="#9F1239" stroke-width="2"/>
+  <line x1="726" y1="215" x2="854" y2="309" stroke="#0F2544" stroke-width="3.5"/>
+  <line x1="854" y1="215" x2="726" y2="309" stroke="#0F2544" stroke-width="3.5"/>
+  <circle cx="726" cy="215" r="9" fill="#0D9488"/><text x="726" y="219" text-anchor="middle" class="badge">1</text>
+  <circle cx="854" cy="215" r="9" fill="#0D9488"/><text x="854" y="219" text-anchor="middle" class="badge">2</text>
+  <circle cx="726" cy="309" r="9" fill="#0D9488"/><text x="726" y="313" text-anchor="middle" class="badge">3</text>
+  <circle cx="854" cy="309" r="9" fill="#0D9488"/><text x="854" y="313" text-anchor="middle" class="badge">4</text>
+  <circle cx="716" cy="222" r="5" fill="#E11D48"/>
+  <text x="790" y="410" text-anchor="middle" class="lbl-sm">ضربدر نخ روی دهانه ساکت باعث</text>
+  <text x="790" y="432" text-anchor="middle" class="lbl-sm">نگهداری ژلفوم و تقریب پاپیلا می‌شود</text>
+  <text x="790" y="465" text-anchor="middle" class="en">Knot positioned laterally off margin</text>
+
+  <text x="480" y="566" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — مرجع تصویری راهنما)</text>
+</svg>

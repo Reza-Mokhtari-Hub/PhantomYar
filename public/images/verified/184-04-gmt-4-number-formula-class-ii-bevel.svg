@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Gingival Margin Trimmer 4-Number Formula (W – Cutting Edge Angle – L – Blade Angle) &amp; Class II Bevel">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.6; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.6; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.6; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.6; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.6; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 15px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 11.8px; font-weight: 700; fill: #0F2544; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+      .num { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="24" width="184" height="22" rx="6" fill="#0F2544"/>
+  <text x="120" y="39" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">فرمول ۴ عددی G.V. Black مارژینال تریمر و بول دیوار لثه‌ای حفره کلاس II</text>
+  <text x="926" y="59" text-anchor="end" class="sub">Gingival Margin Trimmer 4-Number Formula (W – Cutting Edge Angle – L – Blade Angle) &amp; Class II Bevel</text>
+  
+  <rect class="panel" x="22" y="90" width="450" height="446" rx="12"/>
+  <text x="454" y="122" text-anchor="end" class="lbl">رمزگشایی فرمول ۴ عددی بلک روی دسته GMT</text>
+  <text x="454" y="140" text-anchor="end" class="en">Only Hand Instrument With Second Number (Primary Cutting Edge Angle ≠ 90°)</text>
+  <!-- 4-number formula boxes -->
+  <rect x="42" y="168" width="94" height="86" rx="8" class="blue-soft"/><text x="89" y="206" text-anchor="middle" class="h1">10</text><text x="89" y="232" text-anchor="middle" class="en">Width (1.0mm)</text>
+  <rect x="148" y="168" width="94" height="86" rx="8" class="rose-soft"/><text x="195" y="206" text-anchor="middle" class="h1" style="fill:#BE123C">95 / 80</text><text x="195" y="232" text-anchor="middle" class="en">Edge Angle</text>
+  <rect x="254" y="168" width="94" height="86" rx="8" class="teal-soft"/><text x="301" y="206" text-anchor="middle" class="h1" style="fill:#0D9488">7</text><text x="301" y="232" text-anchor="middle" class="en">Length (7mm)</text>
+  <rect x="360" y="168" width="94" height="86" rx="8" class="amber-soft"/><text x="407" y="206" text-anchor="middle" class="h1" style="fill:#B45309">14</text><text x="407" y="232" text-anchor="middle" class="en">Blade Angle</text>
+
+  <rect x="42" y="276" width="412" height="242" rx="10" class="slate-soft"/>
+  <text x="440" y="306" text-anchor="end" class="lbl">تمایز قطعی GMT مزیال از GMT دیستال:</text>
+  <text x="440" y="334" text-anchor="end" class="lbl-sm">• عدد دوم ۹۵ یا ۱۰۰ درجه ← مزیال (Mesial GMT):</text>
+  <text x="440" y="356" text-anchor="end" class="lbl-sm">  نقطه تیز لبه برش از دسته دورتر است (برای جعبه مزیال حفره کلاس II).</text>
+  <text x="440" y="388" text-anchor="end" class="lbl-sm">• عدد دوم ۷۵ تا ۸۵ درجه ← دیستال (Distal GMT):</text>
+  <text x="440" y="410" text-anchor="end" class="lbl-sm">  نقطه تیز لبه برش به دسته نزدیک‌تر است (برای جعبه دیستال حفره کلاس II).</text>
+  <text x="440" y="446" text-anchor="end" class="lbl-sm" style="fill:#0D9488">• اگر لبه انحنای تیغه با زاویه محور تیغه همخوان نباشد، مینای لثه‌ای خرد می‌شود نه بول!</text>
+
+  <rect class="panel" x="488" y="90" width="450" height="446" rx="12"/>
+  <text x="920" y="122" text-anchor="end" class="lbl">حذف منشورهای فاقد تکیه‌گاه عاجی در کف جینجیوال</text>
+  <text x="920" y="140" text-anchor="end" class="en">20°–30° Gingival Cavosurface Bevel Prevents Post-Restorative Marginal Chipping</text>
+  <!-- Class II gingival box schematic -->
+  <path d="M 550 185 L 675 185 L 675 305 L 770 305 L 770 355 L 550 355 Z" fill="#FEF9C3" stroke="#A16207" stroke-width="2"/>
+  <path d="M 730 305 L 770 326 L 770 305 Z" fill="#0D9488"/>
+  <path d="M 738 220 L 728 282 L 758 312" fill="none" stroke="#0F2544" stroke-width="5" stroke-linecap="round"/>
+  <text x="778" y="318" class="en-b" style="fill:#0D9488">Gingival Bevel</text>
+  <text x="615" y="255" text-anchor="middle" class="en-b">AXIAL WALL</text>
+  <text x="650" y="340" text-anchor="middle" class="en-b">GINGIVAL FLOOR</text>
+
+  <rect x="510" y="376" width="406" height="142" rx="10" class="teal-soft"/>
+  <text x="900" y="404" text-anchor="end" class="lbl">روش صحیح حرکت پاندولی افقی:</text>
+  <text x="900" y="430" text-anchor="end" class="lbl-sm">• تراش کف جینجیوال با حرکت جانبی-تراشنده ملایم در جهت عرضی جعبه.</text>
+  <text x="900" y="454" text-anchor="end" class="lbl-sm">• کاربرد دیگر: گرد کردن زاویه خطی پالپو-آگزیال در آماده‌سازی آمالگام (کاهش تمرکز تنش).</text>
+  <text x="900" y="478" text-anchor="end" class="lbl-sm">• در ترمیم کامپوزیت نیز برای شکستن لبه‌های تیز مینای سرویکال (در صورت وجود مینا) به‌کار می‌رود.</text>
+  <text x="480" y="564" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار — مرجع استاندارد پره‌کلینیک و کنترل کیفیت</text>
+</svg>

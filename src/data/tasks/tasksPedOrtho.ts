@@ -68,7 +68,7 @@ export const TASKS_PED_ORTHO: PracticalTask[] = [
         ],
         importantNotes: ['در مولر اول شیری پایین، شاخ پالپ مزیوباکال بسیار بزرگ و نزدیک سطح است؛ ایستموس را عمیق یا پهن به سمت باکال نبرید.'],
         qualityChecks: ['شماره‌گذاری درست و آگاهی کامل از مرز خطر شاخ پالپ.'],
-        imageIds: ['img-ped-primary-chart-svg'],
+        imageIds: ['img-ped-primary-chart-svg', 'img-m35-079-primary-max-1st-molar-specimen'],
         referenceIds: ['ref-mcdonald-11e'],
       },
       {
@@ -100,7 +100,7 @@ export const TASKS_PED_ORTHO: PracticalTask[] = [
         ],
         importantNotes: ['در دندان شیری به دلیل انحنای شدید سطح سرویکال، از پخ‌زدن (Bevel) در کف جینجیوال هنگام ترمیم آمالگام پرهیز کنید؛ مینای لبه جینجیوال باید حمایت عاجی داشته باشد.'],
         qualityChecks: ['کف جینجیوال در حد زیر تماس (بدون ورود عمیق به سرویکس)، همگرایی ملایم دیواره‌ها و سلامت دندان کناری.'],
-        imageIds: ['img-op-class-ii-box-svg'],
+        imageIds: ['img-op-class-ii-box-svg', 'img-m35-079-primary-class2-columbia', 'img-m35-079-primary-class2-clinical'],
         referenceIds: ['ref-mcdonald-11e', 'ref-sturdevant-7e'],
       },
       {
@@ -161,7 +161,7 @@ export const TASKS_PED_ORTHO: PracticalTask[] = [
       },
     ],
     keywords: ['دندان شیری', 'فرز 330', 'T-Band', 'کلاس II کودکان', 'Primary Molar'],
-    images: ['img-cand-079-ped-molar-morphology', 'img-ped-primary-chart-svg', 'img-ped-ssc-space-svg', 'img-op-class-ii-box-svg'],
+    images: ['img-cand-079-ped-molar-morphology', 'img-b9-079-primary-max-1st-molar', 'img-b9-079-primary-molars-set', 'img-ped-primary-chart-svg', 'img-ped-ssc-space-svg', 'img-op-class-ii-box-svg', 'img-m35-079-primary-max-1st-molar-specimen', 'img-m35-079-primary-class2-columbia', 'img-m35-079-primary-class2-clinical'],
     referenceIds: ['ref-mcdonald-11e', 'ref-wheelers-11e', 'ref-sturdevant-7e'],
     relatedTaskIds: ['ped-ssc-crown-prep', 'ped-pulp-space-maintainer', 'op-class-ii-proximal-box'],
     contentStatus: 'needs-review',

@@ -778,7 +778,7 @@ export const TASKS_RPD_PERIO_P4: PracticalTask[] = [
         ],
         importantNotes: ['در صورت انتخاب سر اشتباه، نوک تیز مستقیم در بافت نرم لثه فرو می‌رود و بخش صاف پشت قوس اصلاً ریشه را لمس نمی‌کند.'],
         qualityChecks: ['در همه کوادرانت‌ها انتهای صحیح ابزار انتخاب شده و شفت موازی دندان است.'],
-        imageIds: ['img-p4-inst-explorer-perio-probe-pair'],
+        imageIds: ['img-p4-inst-explorer-perio-probe-pair', 'img-m35-060-odu-11-12-geometry'],
         referenceIds: ['ref-carranza-13e'],
       },
       {
@@ -794,7 +794,7 @@ export const TASKS_RPD_PERIO_P4: PracticalTask[] = [
         ],
         importantNotes: ['فشار زیاد دست بر اکسپلورر باعث بی‌حسی گیرنده‌های لمسی انگشت شده و جرم‌های ریز حس نمی‌شوند.'],
         qualityChecks: ['نقشه جرم‌های پنهان ثبت‌شده پس از بلندکردن لثه مصنوعی با واقعیت مدل بالای ۸۵٪ منطبق است.'],
-        imageIds: ['img-p4-inst-explorer-perio-probe-pair', 'img-perio-anatomy-svg'],
+        imageIds: ['img-p4-inst-explorer-perio-probe-pair', 'img-perio-anatomy-svg', 'img-m35-060-subgingival-tactile-detection'],
         referenceIds: ['ref-carranza-13e'],
       },
       {
@@ -856,7 +856,7 @@ export const TASKS_RPD_PERIO_P4: PracticalTask[] = [
       },
     ],
     keywords: ['اکسپلورر پریو', 'ODU 11/12', 'جرم زیرلثه ای', 'حس لامسه', 'CEJ'],
-    images: ['img-cand-060-calculus-typodont', 'img-p4-inst-explorer-perio-probe-pair', 'img-perio-anatomy-svg'],
+    images: ['img-cand-060-calculus-typodont', 'img-b11-060-periodontal-pocket-anatomy', 'img-b11-060-subgingival-calculus-root', 'img-p4-inst-explorer-perio-probe-pair', 'img-perio-anatomy-svg', 'img-m35-060-odu-11-12-geometry', 'img-m35-060-subgingival-tactile-detection', 'img-p2-060-odu-explorer-full', 'img-p2-060-odu-adaptation-svg'],
     referenceIds: ['ref-carranza-13e'],
     relatedTaskIds: ['perio-anatomy-charting', 'perio-subgingival-root-planing', 'perio-furcation-mobility-assessment'],
     contentStatus: 'needs-review',

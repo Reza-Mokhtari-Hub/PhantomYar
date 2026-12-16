@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Sequential Amalgam Finishing &amp; Polishing: Burnish → ≥24h → 12-Fluted → 30-Fluted → Shofu/Pumice → Tin Oxide">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.6; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.6; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.6; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.6; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.6; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 15px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 11.8px; font-weight: 700; fill: #0F2544; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+      .num { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="24" width="184" height="22" rx="6" fill="#0F2544"/>
+  <text x="120" y="39" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">پروتکل ترتیبی فینیشینگ و پولیش آمالگام پس از ۲۴ ساعت (کنترل حرارت &lt;65°C)</text>
+  <text x="926" y="59" text-anchor="end" class="sub">Sequential Amalgam Finishing &amp; Polishing: Burnish → ≥24h → 12-Fluted → 30-Fluted → Shofu/Pumice → Tin Oxide</text>
+  
+  <rect class="panel" x="22" y="90" width="916" height="446" rx="12"/>
+  <text x="916" y="122" text-anchor="end" class="lbl">توالی کاهش زبری سطح بدون بالا بردن دمای آمالگام (پیشگیری از خروج بخار جیوه و نکروز پالپ)</text>
+  <text x="916" y="140" text-anchor="end" class="en">NEVER Polish Fresh Unset Amalgam (&lt;24h for Conventional) • Wet Intermittent Low-Speed Strokes</text>
+
+  <rect x="40" y="168" width="160" height="226" rx="10" class="slate-soft"/>
+  <text x="120" y="198" text-anchor="middle" class="en-b">STEP 1 (Day 0)</text>
+  <text x="120" y="224" text-anchor="middle" class="lbl">کنده و برنیش</text>
+  <text x="120" y="256" text-anchor="middle" class="lbl-sm">تطبیق حاشیه و</text>
+  <text x="120" y="276" text-anchor="middle" class="lbl-sm">حذف اکلوژن بلند</text>
+  <text x="120" y="346" text-anchor="middle" class="en">Pre/Post Carve</text>
+
+  <rect x="216" y="168" width="160" height="226" rx="10" class="blue-soft"/>
+  <text x="296" y="198" text-anchor="middle" class="en-b">STEP 2 (≥24h)</text>
+  <text x="296" y="224" text-anchor="middle" class="lbl">فرز ۱۲ تیغه</text>
+  <text x="296" y="256" text-anchor="middle" class="lbl-sm">فینیشینگ کاربیدی</text>
+  <text x="296" y="276" text-anchor="middle" class="lbl-sm">اصلاح فلش حاشیه</text>
+  <text x="296" y="346" text-anchor="middle" class="en">e.g. #7104 12-Blade</text>
+
+  <rect x="392" y="168" width="160" height="226" rx="10" class="teal-soft"/>
+  <text x="472" y="198" text-anchor="middle" class="en-b">STEP 3</text>
+  <text x="472" y="224" text-anchor="middle" class="lbl">فرز ۳۰ تیغه</text>
+  <text x="472" y="256" text-anchor="middle" class="lbl-sm">هموارسازی شیار و</text>
+  <text x="472" y="276" text-anchor="middle" class="lbl-sm">تکمیل آناتومی بدون خط</text>
+  <text x="472" y="346" text-anchor="middle" class="en">30-Fluted Fine Cut</text>
+
+  <rect x="568" y="168" width="168" height="226" rx="10" class="amber-soft"/>
+  <text x="652" y="198" text-anchor="middle" class="en-b">STEP 4</text>
+  <text x="652" y="224" text-anchor="middle" class="lbl">پوینت و پامیس خیس</text>
+  <text x="652" y="256" text-anchor="middle" class="lbl-sm">پوینت قهوه‌ای←سبز</text>
+  <text x="652" y="276" text-anchor="middle" class="lbl-sm">شوفو + دوغاب پامیس</text>
+  <text x="652" y="346" text-anchor="middle" class="en">Wet Brush • Slow RPM</text>
+
+  <rect x="752" y="168" width="164" height="226" rx="10" class="teal-soft"/>
+  <text x="834" y="198" text-anchor="middle" class="en-b">STEP 5</text>
+  <text x="834" y="224" text-anchor="middle" class="lbl">براق‌سازی آینه‌ای</text>
+  <text x="834" y="256" text-anchor="middle" class="lbl-sm">اکسید قلع (Tin Oxide)</text>
+  <text x="834" y="276" text-anchor="middle" class="lbl-sm">با کاپ لاستیکی نرم</text>
+  <text x="834" y="346" text-anchor="middle" class="en">Mirror Luster Finish</text>
+
+  <rect x="40" y="412" width="876" height="106" rx="10" class="rose-soft"/>
+  <text x="900" y="440" text-anchor="end" class="lbl">قانون حرارت حیاتی (&lt; 65°C / 149°F):</text>
+  <text x="900" y="466" text-anchor="end" class="lbl-sm">کارکرد خشک با دور بالا موجب ذوب سطحی فاز غنی از جیوه (γ1)، افت مقاومت خوردگی و گرمای پالپ می‌شود.</text>
+  <text x="900" y="490" text-anchor="end" class="lbl-sm">همیشه با سرعت پایین، تماس کوتاه متناوب (Brush strokes) و خنک‌سازی مرطوب کار کنید.</text>
+  <text x="480" y="564" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار — مرجع استاندارد پره‌کلینیک و کنترل کیفیت</text>
+</svg>

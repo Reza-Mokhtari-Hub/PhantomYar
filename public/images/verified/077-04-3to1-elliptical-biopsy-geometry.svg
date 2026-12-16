@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="3:1 Elliptical Excisional Biopsy Geometry: 2–3 mm Margins, ≤30° Tips &amp; Parallel to Tension Lines">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.6; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.6; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.6; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.6; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.6; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 15px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 11.8px; font-weight: 700; fill: #0F2544; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+      .num { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="24" width="184" height="22" rx="6" fill="#0F2544"/>
+  <text x="120" y="39" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">هندسه بیوپسی اکسیزیونال بیضوی ۳:۱ و زاویه ۳۰ درجه رئوس انتهایی</text>
+  <text x="926" y="59" text-anchor="end" class="sub">3:1 Elliptical Excisional Biopsy Geometry: 2–3 mm Margins, ≤30° Tips &amp; Parallel to Tension Lines</text>
+  
+  <rect class="panel" x="22" y="90" width="450" height="446" rx="12"/>
+  <text x="454" y="122" text-anchor="end" class="lbl">قانون هندسی طول به عرض (۳:۱) بدون گوش‌سگی (Dog-Ear)</text>
+  <text x="454" y="140" text-anchor="end" class="en">Length = 3 × Width | Converging Tip Angle ≤ 30° for Tension-Free Line Closure</text>
+  <!-- Ellipse biopsy illustration -->
+  <path d="M 80 265 Q 247 185 414 265 Q 247 345 80 265 Z" fill="#FFE4E6" stroke="#E11D48" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <ellipse cx="247" cy="265" rx="36" ry="26" fill="#BE123C"/>
+  <text x="247" y="269" text-anchor="middle" class="badge">LESION</text>
+  <!-- Dimension bars -->
+  <line x1="80" y1="365" x2="414" y2="365" stroke="#0F2544" stroke-width="2"/>
+  <text x="247" y="384" text-anchor="middle" class="en-b">LENGTH = 3 × WIDTH (L = 3W)</text>
+  <line x1="247" y1="205" x2="247" y2="325" stroke="#0D9488" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="295" y="195" class="en-b" style="fill:#0D9488">2–3 mm Normal Margin</text>
+  <text x="88" y="238" class="en-b" style="fill:#E11D48">≤30°</text>
+  <text x="390" y="238" class="en-b" style="fill:#E11D48">≤30°</text>
+
+  <rect x="40" y="404" width="414" height="116" rx="10" class="teal-soft"/>
+  <text x="440" y="430" text-anchor="end" class="lbl-sm">• هم‌راستایی محور طولی بیضی با خطوط کشش پوست یا جهت الیاف عضلانی زیرین.</text>
+  <text x="440" y="454" text-anchor="end" class="lbl-sm">• زاویه همگرایی ۳۰ درجه در دو سر برش مانع چین‌خوردگی انتهایی (Dog-ear) می‌شود.</text>
+  <text x="440" y="478" text-anchor="end" class="lbl-sm">• برش یک‌ضربه همگرا در عمق زیرضایعه به شکل ناو (V-shaped base).</text>
+
+  <rect class="panel" x="488" y="90" width="450" height="446" rx="12"/>
+  <text x="920" y="122" text-anchor="end" class="lbl">روش دست‌ورزی غیرتروماتیک و ترمیم خطی</text>
+  <text x="920" y="140" text-anchor="end" class="en">Never Crush Lesion With Forceps • Traction Suture / Healthy Margin Hold</text>
+  <rect x="510" y="166" width="406" height="168" rx="10" class="rose-soft"/>
+  <text x="900" y="196" text-anchor="end" class="lbl">حفاظت از ساختار پاتولوژیک نمونه:</text>
+  <text x="900" y="224" text-anchor="end" class="lbl-sm">✗ فشار پنس روی مرکز ضایعه ممنوع (مصنوع له‌شدگی / Crush artifact).</text>
+  <text x="900" y="250" text-anchor="end" class="lbl-sm">✓ پنس آدسون فقط لبه سالم را بگیرد، یا از نخ کششی استفاده شود.</text>
+  <text x="900" y="276" text-anchor="end" class="lbl-sm">✗ در برش ضایعه از کوتر الکتریکی یا لیزر حرارتی حاشیه نزدیک پرهیز کنید.</text>
+
+  <rect x="510" y="352" width="406" height="168" rx="10" class="blue-soft"/>
+  <text x="900" y="382" text-anchor="end" class="lbl">آندرمین (Undermining) و بستن خطی زخم:</text>
+  <text x="900" y="410" text-anchor="end" class="lbl-sm">• آزادسازی حاشیه مخاطی با قیچی کند متزنبام در صورت نیاز به کاهش تنش.</text>
+  <text x="900" y="436" text-anchor="end" class="lbl-sm">• بخیه‌های تک‌نخی منقطع با شروع از مرکز بیضی (تقسیم دقیق طول زخم).</text>
+  <text x="900" y="462" text-anchor="end" class="lbl-sm">• بررسی عدم هم‌پوشانی لبه یا باقی‌ماندن حفره مرده زیرمخاطی.</text>
+  <text x="480" y="564" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار — مرجع استاندارد پره‌کلینیک و کنترل کیفیت</text>
+</svg>

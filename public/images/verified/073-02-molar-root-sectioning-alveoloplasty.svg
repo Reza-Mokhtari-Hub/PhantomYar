@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Molar Crown/Root Sectioning (#702 Surgical Fissure Bur) &amp;amp; Pull-Stroke Bone File Alveoloplasty">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .enamel { fill: #F8FAFC; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.6; }
+      .bone { fill: #FEF3C7; stroke: #92400E; stroke-width: 1.6; }
+      .metal { fill: #CBD5E1; stroke: #334155; stroke-width: 1.8; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "Liberation Sans", sans-serif; font-size: 10.5px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "Liberation Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="23" width="182" height="22" rx="6" fill="#0F2544"/>
+  <text x="119" y="38" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">سکشن‌کردن ریشه مولر و صاف‌سازی استخوان با سوهان آلوئولوپلاستی</text>
+  <text x="926" y="60" text-anchor="end" class="sub">Molar Crown/Root Sectioning (#702 Surgical Fissure Bur) &amp; Pull-Stroke Bone File Alveoloplasty</text>
+  
+  <rect class="panel" x="22" y="92" width="450" height="430" rx="12"/>
+  <rect class="panel" x="488" y="92" width="450" height="430" rx="12"/>
+
+  <text x="247" y="122" text-anchor="middle" class="lbl">الف) سکشن‌کردن ریشه‌های واگرای مولر</text>
+  <text x="247" y="142" text-anchor="middle" class="en">Sectioning Multi-Rooted Molar into Independent Mesial &amp; Distal Units</text>
+
+  <rect x="65" y="270" width="360" height="120" rx="10" class="bone"/>
+  <path d="M 155 185 L 335 185 L 325 268 L 295 365 L 265 365 L 245 275 L 225 365 L 195 365 L 165 268 Z" class="enamel"/>
+  <rect x="240" y="160" width="10" height="125" fill="#FFE4E6" stroke="#E11D48" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <rect x="241" y="150" width="8" height="45" fill="#475569"/>
+  <text x="260" y="172" class="en-b" style="fill:#E11D48">#702 Surgical Bur + Saline</text>
+  <line x1="205" y1="230" x2="150" y2="215" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arrT)"/>
+  <line x1="285" y1="230" x2="340" y2="215" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arrT)"/>
+  <text x="115" y="206" class="en-b" style="fill:#0D9488">Mesial</text>
+  <text x="348" y="216" class="en-b" style="fill:#0D9488">Distal</text>
+
+  <rect x="38" y="406" width="418" height="98" rx="10" class="teal-soft"/>
+  <text x="442" y="432" text-anchor="end" class="lbl">اصول فنی برش ریشه:</text>
+  <text x="442" y="454" text-anchor="end" class="lbl-sm">• برش عمودی تا فورکاسیون همراه با شستشوی مداوم سالین</text>
+  <text x="442" y="476" text-anchor="end" class="lbl-sm">• جداسازی کامل با الواتور مستقیم پیش از خروج هر ریشه</text>
+
+  <text x="713" y="122" text-anchor="middle" class="lbl">ب) آلوئولوپلاستی با سوهان استخوانی میلر</text>
+  <text x="713" y="142" text-anchor="middle" class="en">Unidirectional Pull-Stroke Smoothing of Sharp Interseptal Bone Margins</text>
+
+  <path d="M 540 310 L 580 265 L 605 282 L 625 258 L 650 280 L 680 264 L 740 272 L 850 272 L 850 375 L 540 375 Z" class="bone"/>
+  <path d="M 565 268 Q 630 272 695 272" stroke="#0D9488" stroke-width="3" stroke-dasharray="5 3" fill="none"/>
+  <text x="615" y="242" text-anchor="middle" class="lbl-sm" style="fill:#BE123C">لبه‌های تیز استخوانی</text>
+  <text x="780" y="256" text-anchor="middle" class="lbl-sm" style="fill:#0D9488">کانتور صاف و گردشده</text>
+
+  <path d="M 625 268 L 760 202 L 875 182" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <line x1="780" y1="224" x2="860" y2="205" stroke="#E11D48" stroke-width="2.8" marker-end="url(#arrR)"/>
+  <text x="820" y="242" text-anchor="middle" class="en-b" style="fill:#E11D48">PULL STROKE ONLY</text>
+
+  <rect x="504" y="406" width="418" height="98" rx="10" class="amber-soft"/>
+  <text x="908" y="432" text-anchor="end" class="lbl">قانون ایمنی سوهان استخوانی:</text>
+  <text x="908" y="454" text-anchor="end" class="lbl-sm">• دندانه‌های عرضی سوهان تنها در حرکت کششی کار می‌کنند</text>
+  <text x="908" y="476" text-anchor="end" class="lbl-sm">• حرکت فشاری رفت‌وبرگشتی باعث خردشدن استخوان می‌شود</text>
+
+  <text x="480" y="566" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — مرجع تصویری راهنما)</text>
+</svg>

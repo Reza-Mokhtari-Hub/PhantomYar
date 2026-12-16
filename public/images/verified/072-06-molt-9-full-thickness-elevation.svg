@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Subperiosteal Elevation Sequence: #15 Bone-Sounding Incision → Pointed Papilla Lift → Broad Sweep">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.6; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.6; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.6; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.6; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.6; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 15px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 11.8px; font-weight: 700; fill: #0F2544; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif; font-size: 9.5px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+      .num { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="24" width="184" height="22" rx="6" fill="#0F2544"/>
+  <text x="120" y="39" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">طراحی فلپ موکوپریوستئال و مراحل بالا بردن تمام‌ضخامت با مولت ۹ (Molt #9)</text>
+  <text x="926" y="59" text-anchor="end" class="sub">Subperiosteal Elevation Sequence: #15 Bone-Sounding Incision → Pointed Papilla Lift → Broad Sweep</text>
+  
+  <rect class="panel" x="22" y="90" width="450" height="446" rx="12"/>
+  <text x="454" y="122" text-anchor="end" class="lbl">توالی ۳ مرحله‌ای الویت کردن تمام‌ضخامت</text>
+  <text x="454" y="140" text-anchor="end" class="en">Clean Bone Reflection Without Periosteal Tearing</text>
+
+  <rect x="40" y="158" width="414" height="108" rx="10" class="blue-soft"/>
+  <rect x="52" y="170" width="26" height="26" rx="13" fill="#0F2544"/><text x="65" y="187" text-anchor="middle" class="num">1</text>
+  <text x="440" y="186" text-anchor="end" class="lbl">برش یکپارچه تیغه ۱۵ تا استخوان</text>
+  <text x="440" y="210" text-anchor="end" class="lbl-sm">برش عمودی بر قشر استخوان با یک ضربه قاطع و بدون دو‌پوسته‌شدن لبه مخاطی.</text>
+  <text x="90" y="246" class="en">Base of flap MUST be wider than free margin (blood supply)</text>
+
+  <rect x="40" y="280" width="414" height="114" rx="10" class="teal-soft"/>
+  <rect x="52" y="292" width="26" height="26" rx="13" fill="#0D9488"/><text x="65" y="309" text-anchor="middle" class="num">2</text>
+  <text x="440" y="308" text-anchor="end" class="lbl">آزادسازی پاپیلا با سر تیز مولت #۹</text>
+  <text x="440" y="332" text-anchor="end" class="lbl-sm">استفاده از انتهای مثلثی تیز در زاویه برش سالکولار و پاپیلای بین‌دندانی</text>
+  <text x="440" y="354" text-anchor="end" class="lbl-sm">با حرکت چرخشی ملایم (Prying motion) زیر پریوست بدون سوراخ‌کردن فلپ.</text>
+  <text x="90" y="378" class="en">Sharp pointed end elevates interdental papillae initially</text>
+
+  <rect x="40" y="408" width="414" height="114" rx="10" class="amber-soft"/>
+  <rect x="52" y="420" width="26" height="26" rx="13" fill="#D97706"/><text x="65" y="437" text-anchor="middle" class="num">3</text>
+  <text x="440" y="436" text-anchor="end" class="lbl">پیشروی کامل با سر پهن و گرد (Broad End)</text>
+  <text x="440" y="460" text-anchor="end" class="lbl-sm">قرارگیری لبه مقعر سر پهن روی استخوان با حرکت هل‌دادن (Push stroke)</text>
+  <text x="440" y="482" text-anchor="end" class="lbl-sm">برای جداسازی تمیز پریوست از کورتکس و کنارزدن ایمن فلپ حین جراحی.</text>
+  <text x="90" y="506" class="en">Concave surface toward flap; bevel rests firmly against cortical bone</text>
+
+  <rect class="panel" x="488" y="90" width="450" height="446" rx="12"/>
+  <text x="920" y="122" text-anchor="end" class="lbl">مقایسه طراحی فلپ‌ها و اصول خون‌رسانی</text>
+  <text x="920" y="140" text-anchor="end" class="en">Envelope vs. Triangular vs. Trapezoidal Broad-Base Rule</text>
+  <!-- Flap drawings -->
+  <rect x="514" y="160" width="400" height="80" rx="8" fill="#FFF1F2" stroke="#9F1239" stroke-width="1.4"/>
+  <path d="M 540 190 Q 600 182 660 190 Q 720 182 780 190 Q 840 182 890 190" stroke="#0F2544" stroke-width="3" fill="none"/>
+  <text x="900" y="222" text-anchor="end" class="lbl-sm">فلپ Envelope: فقط برش سالکولار بدون برش رهایشی عمودی (حداقل تورم)</text>
+
+  <rect x="514" y="254" width="400" height="92" rx="8" fill="#FFF1F2" stroke="#9F1239" stroke-width="1.4"/>
+  <path d="M 555 326 L 580 280 Q 650 272 720 280 Q 790 272 860 280" stroke="#0D9488" stroke-width="3" fill="none"/>
+  <text x="900" y="330" text-anchor="end" class="lbl-sm">فلپ مثلثی (3-Corner): یک برش رهایشی مزیال با زاویه باز به قاعده</text>
+
+  <rect x="514" y="360" width="400" height="96" rx="8" fill="#FFF1F2" stroke="#9F1239" stroke-width="1.4"/>
+  <path d="M 555 436 L 585 386 Q 715 376 845 386 L 875 436" stroke="#2563EB" stroke-width="3" fill="none"/>
+  <text x="900" y="440" text-anchor="end" class="lbl-sm">فلپ ذوزنقه‌ای (4-Corner): دو برش رهایشی؛ خط برش روی استخوان سالم باشد</text>
+
+  <rect x="514" y="468" width="400" height="54" rx="8" class="rose-soft"/>
+  <text x="902" y="492" text-anchor="end" class="lbl-sm">خطر برش رهایشی مستقیم روی خط میانی پاپیلا یا ریشه برجسته استخوانی ✗</text>
+  <text x="714" y="512" text-anchor="middle" class="en">End vertical incision at line angle &amp; avoid mental/lingual nerves</text>
+  <text x="480" y="564" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار — مرجع استاندارد پره‌کلینیک و کنترل کیفیت</text>
+</svg>

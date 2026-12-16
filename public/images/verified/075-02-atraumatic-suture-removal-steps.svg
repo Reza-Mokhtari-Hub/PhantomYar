@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Atraumatic Suture Removal Sequence: Swab → Hold Knot → Flush Sub-Knot Cut → Pull Through Clean Segment">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .panel { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.5; }
+      .navy { fill: #0F2544; }
+      .teal { fill: #0D9488; }
+      .teal-soft { fill: #CCFBF1; stroke: #0D9488; stroke-width: 1.8; }
+      .amber-soft { fill: #FEF3C7; stroke: #D97706; stroke-width: 1.8; }
+      .rose-soft { fill: #FFE4E6; stroke: #E11D48; stroke-width: 1.8; }
+      .blue-soft { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .slate-soft { fill: #F1F5F9; stroke: #64748B; stroke-width: 1.5; }
+      .enamel { fill: #F8FAFC; stroke: #334155; stroke-width: 2; }
+      .dentin { fill: #FEF9C3; stroke: #A16207; stroke-width: 1.6; }
+      .pulp { fill: #FECDD3; stroke: #BE123C; stroke-width: 1.5; }
+      .gingiva { fill: #FDA4AF; stroke: #9F1239; stroke-width: 1.6; }
+      .bone { fill: #FEF3C7; stroke: #92400E; stroke-width: 1.6; }
+      .metal { fill: #CBD5E1; stroke: #334155; stroke-width: 1.8; }
+      .h1 { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F2544; }
+      .sub { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0D9488; }
+      .lbl { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1E293B; }
+      .lbl-sm { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #334155; }
+      .en-b { font-family: Arial, "Liberation Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #0F2544; }
+      .en { font-family: Arial, "Liberation Sans", sans-serif; font-size: 10.5px; fill: #334155; }
+      .note { font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #64748B; }
+      .badge { font-family: Arial, "Liberation Sans", sans-serif; font-size: 9.5px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F2544"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="580" rx="16"/>
+  <rect x="18" y="14" width="924" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="28" y="23" width="182" height="22" rx="6" fill="#0F2544"/>
+  <text x="119" y="38" text-anchor="middle" class="badge">ORIGINAL DIAGRAM</text>
+  <text x="926" y="38" text-anchor="end" class="h1">مراحل چهارگانه کشیدن آسپتیک و بدون‌ترومای نخ بخیه</text>
+  <text x="926" y="60" text-anchor="end" class="sub">Atraumatic Suture Removal Sequence: Swab → Hold Knot → Flush Sub-Knot Cut → Pull Through Clean Segment</text>
+  
+  <rect class="panel" x="22" y="92" width="218" height="430" rx="12"/>
+  <rect class="panel" x="254" y="92" width="218" height="430" rx="12"/>
+  <rect class="panel" x="486" y="92" width="218" height="430" rx="12"/>
+  <rect class="panel" x="718" y="92" width="220" height="430" rx="12"/>
+
+  <circle cx="131" cy="122" r="16" fill="#0D9488"/><text x="131" y="127" text-anchor="middle" class="badge">1</text>
+  <text x="131" y="156" text-anchor="middle" class="lbl">ضدعفونی پلاک و دبری</text>
+  <text x="131" y="174" text-anchor="middle" class="en">Antiseptic Swab Clean</text>
+  <rect x="44" y="240" width="174" height="58" rx="10" class="gingiva"/>
+  <line x1="131" y1="240" x2="131" y2="298" stroke="#9F1239" stroke-width="2" stroke-dasharray="3 2"/>
+  <path d="M 96 260 Q 131 232 166 260" stroke="#0F2544" stroke-width="3" fill="none"/>
+  <circle cx="152" cy="242" r="5" fill="#0F2544"/>
+  <rect x="132" y="196" width="26" height="18" rx="9" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="131" y="340" text-anchor="middle" class="lbl-sm">تمیزکردن نخ و گره بیرونی</text>
+  <text x="131" y="360" text-anchor="middle" class="lbl-sm">با کلرهگزیدین پیش از برش</text>
+  <text x="131" y="395" text-anchor="middle" class="en">Removes biofilm trapped on</text>
+  <text x="131" y="413" text-anchor="middle" class="en">exposed suture loops</text>
+
+  <circle cx="363" cy="122" r="16" fill="#0D9488"/><text x="363" y="127" text-anchor="middle" class="badge">2</text>
+  <text x="363" y="156" text-anchor="middle" class="lbl">گرفتن ملایم گره با پنس</text>
+  <text x="363" y="174" text-anchor="middle" class="en">Lift Knot Gently with Forceps</text>
+  <rect x="276" y="248" width="174" height="54" rx="10" class="gingiva"/>
+  <path d="M 328 265 Q 363 224 398 265" stroke="#0F2544" stroke-width="3" fill="none"/>
+  <circle cx="382" cy="232" r="5" fill="#0F2544"/>
+  <path d="M 388 188 L 384 226" stroke="#475569" stroke-width="4"/>
+  <path d="M 402 188 L 386 226" stroke="#475569" stroke-width="4"/>
+  <text x="363" y="340" text-anchor="middle" class="lbl-sm">بلندکردن گره در حد ۲ م‌م تا</text>
+  <text x="363" y="360" text-anchor="middle" class="lbl-sm">بخش تمیز زیرمخاط نمایان شود</text>
+  <text x="363" y="395" text-anchor="middle" class="en">Expose clean sub-mucosal</text>
+  <text x="363" y="413" text-anchor="middle" class="en">segment flush with gingiva</text>
+
+  <circle cx="595" cy="122" r="16" fill="#E11D48"/><text x="595" y="127" text-anchor="middle" class="badge">3</text>
+  <text x="595" y="156" text-anchor="middle" class="lbl">برش هم‌سطح مخاط زیر گره</text>
+  <text x="595" y="174" text-anchor="middle" class="en">Cut Flush Close to Tissue Surface</text>
+  <rect x="508" y="248" width="174" height="54" rx="10" class="gingiva"/>
+  <path d="M 560 265 Q 595 224 630 265" stroke="#0F2544" stroke-width="3" fill="none"/>
+  <circle cx="614" cy="232" r="5" fill="#0F2544"/>
+  <line x1="615" y1="246" x2="642" y2="246" stroke="#E11D48" stroke-width="2.5" stroke-dasharray="2 2"/>
+  <text x="646" y="236" class="en-b" style="fill:#E11D48">CUT HERE</text>
+  <text x="595" y="340" text-anchor="middle" class="lbl-sm">هرگز نخ آلوده بیرونی از داخل</text>
+  <text x="595" y="360" text-anchor="middle" class="lbl-sm">کانال بافتی عبور داده نشود</text>
+  <text x="595" y="395" text-anchor="middle" class="en">Single clean snip with Iris/S13</text>
+  <text x="595" y="413" text-anchor="middle" class="en">scissors just under knot</text>
+
+  <circle cx="828" cy="122" r="16" fill="#0D9488"/><text x="828" y="127" text-anchor="middle" class="badge">4</text>
+  <text x="828" y="156" text-anchor="middle" class="lbl">کشیدن به سمت خط برش</text>
+  <text x="828" y="174" text-anchor="middle" class="en">Pull Toward Incision Line</text>
+  <rect x="742" y="248" width="172" height="54" rx="10" class="gingiva"/>
+  <line x1="828" y1="248" x2="828" y2="302" stroke="#9F1239" stroke-width="2" stroke-dasharray="3 2"/>
+  <path d="M 792 266 Q 820 228 848 228" stroke="#0F2544" stroke-width="3" fill="none"/>
+  <line x1="848" y1="224" x2="882" y2="206" stroke="#0D9488" stroke-width="3" marker-end="url(#arrT)"/>
+  <text x="828" y="340" text-anchor="middle" class="lbl-sm">کشش آرام به سمت خط زخم برای</text>
+  <text x="828" y="360" text-anchor="middle" class="lbl-sm">جلوگیری از بازشدن لبه ترمیم‌شده</text>
+  <text x="828" y="395" text-anchor="middle" class="en">Verify complete knot + loop removal</text>
+  <text x="828" y="413" text-anchor="middle" class="en">and count removed sutures</text>
+
+  <text x="480" y="566" text-anchor="middle" class="note">شماتیک آموزشی اختصاصی فانتوم‌یار (شبیه‌سازی پره‌کلینیک — مرجع تصویری راهنما)</text>
+</svg>
